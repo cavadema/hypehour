@@ -32,6 +32,7 @@ export const metadata = {
 
 const ferramentas = [
   { nome: "Janitor AI", url: "/ferramentas/janitor-ai", descricao: "Plataforma de chat com personagens de IA para roleplay e escrita criativa, com alta personalização e galeria de personagens da comunidade." },
+  { nome: "Prelulu", url: "https://prelulu.ai/pt", descricao: "Plataforma de histórias e roleplay com personagens de IA que permite conversar por mensagem, voz e videochamada ao vivo com avatares, além de criar seus próprios personagens. Disponível na web, iOS e Android." },
   { nome: "Macaron", url: "/ferramentas/macaron", descricao: "Assistente de IA pessoal com interface elegante e acesso a modelos de linguagem avançados para produtividade diária." },
   {
     nome: "Grain",

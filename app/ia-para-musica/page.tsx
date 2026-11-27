@@ -26,6 +26,11 @@ const ferramentas = [
         descricao: "Crie músicas completas com vocais e instrumentais usando IA.",
     },
     {
+        nome: "Veena",
+        url: "https://www.veena.studio/pt-br/fazer-musica-com-ia",
+        descricao: "DAW com IA no navegador, com um produtor musical integrado (CoProducer) que monta batidas, acordes, melodia e arranjo como faixas editáveis, com multipista, piano roll, mixer e exportação em WAV e stems. Plano gratuito e plano Pro pago.",
+    },
+    {
         nome: "Udio",
         url: "https://www.udio.com/",
         descricao: "Plataforma de criação musical com alta fidelidade e controle criativo.",

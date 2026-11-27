@@ -11,6 +11,7 @@ import ToolCard from "@/app/components/ToolCard";
 const ferramentas = [
   { nome: "ClipDrop", url: "/ferramentas/clipdrop", descricao: "Suite completa de ferramentas de IA para edição de imagens: remoção de fundo, upscaling, limpeza de objetos, remoção de texto e geração de imagens com Stable Diffusion." },
   { nome: "Magnific", url: "/ferramentas/magnific", descricao: "Plataforma de IA para ampliar imagens em alta resolução, reconstruindo detalhes, e também gerar imagens e vídeos." },
+  { nome: "InkDesign", url: "https://inkdesign.ai/", descricao: "Gerador de tatuagens com IA que transforma uma ideia em dois conceitos de design, com escolha de estilo e local do corpo, nomes em fontes de tatuagem e exportação em HD ou stencil para levar ao tatuador. Uma geração gratuita sem conta e créditos avulsos." },
   { nome: "Cutout.Pro", url: "/ferramentas/cutout-pro", descricao: "Plataforma de IA para remover fundo, melhorar e ampliar fotos, remover objetos e gerar retratos e vídeos, com versões web, desktop e mobile." },
   { nome: "Thumbfast", url: "/ferramentas/thumbfast", descricao: "Gerador de thumbnails profissionais para YouTube, Instagram e redes sociais com IA otimizadas para cliques." },
   { nome: "Upscayl", url: "/ferramentas/upscayl", descricao: "Upscaler de imagens com IA gratuito e open-source que aumenta a resolução em até 16x, disponível para Windows, Mac e Linux." },

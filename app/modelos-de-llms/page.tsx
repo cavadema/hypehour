@@ -15,6 +15,11 @@ const modelos = [
     descricao: "Ferramenta para comparar e escolher os melhores modelos de IA com base em performance e custo.",
   },
   {
+      nome: "QualLLM",
+      url: "https://qualllm.com/comparateur/",
+      descricao: "Comparador gratuito de LLMs de código aberto, em português do Brasil, que compara até três modelos em licença, janela de contexto e memória de vídeo (VRAM) necessária em diferentes quantizações, para quem quer rodar modelos no próprio computador.",
+  },
+  {
     nome: "ERNIE (Baidu)",
     url: "https://ernie.baidu.com/",
     descricao: "O modelo de linguagem de larga escala da Baidu com capacidades avançadas de compreensão e geração.",

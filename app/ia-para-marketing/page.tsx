@@ -236,6 +236,11 @@ const ferramentas = [
         descricao: "Ferramenta do Google Labs que cria campanhas e peças de marketing alinhadas à identidade da marca, a partir do site da empresa.",
     },
     {
+        nome: "Influence",
+        url: "https://influence.so/",
+        descricao: "Agendador de redes sociais com IA que cria campanhas em calendário, gera rascunhos a partir de um briefing e da voz da marca e permite revisar texto e mídia de cada canal antes de publicar. Assinatura paga, com teste de 7 dias que exige dados de cobrança.",
+    },
+    {
         nome: "Wispr Flow",
         url: "/ferramentas/wisprflow",
         descricao: "Ditado por voz com IA para escrever conteúdo de marketing 4x mais rápido.",

@@ -53,6 +53,11 @@ const ferramentas = [
     descricao: "Experimento do Google Labs que cria peças de marketing e conteúdo visual alinhados à identidade da marca, a partir do site da empresa."
   },
   {
+      nome: "ImageSVG",
+      url: "https://imagesvg.com/pt-BR/developers",
+      descricao: "Converte imagens PNG, JPEG ou WebP em SVG editável (logos, ícones e ilustrações planas) dentro do ChatGPT, por conexão personalizada. Exige conta ImageSVG, e o plano gratuito permite até 3 imagens por dia e 15 por mês.",
+  },
+  {
     nome: "Design Arena",
     url: "https://www.designarena.ai/",
     descricao: "Benchmark global crowdsourced para modelos de design com rankings Elo baseados em preferência humana."
