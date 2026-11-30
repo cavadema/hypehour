@@ -15,6 +15,11 @@ const newsletters = [
     descricao: "Newsletter brasileira com resumos de notícias, ferramentas e prompts práticos para produtividade com IA.",
   },
   {
+    nome: "Expert Insights",
+    url: "https://guifav.dev/blog/assinar/",
+    descricao: "Newsletter gratuita em português com os artigos de Guilherme Favaron sobre IA aplicada, dados e engenharia de software, com código, arquitetura e decisões técnicas. Um email a cada artigo novo.",
+  },
+  {
     nome: "AINews",
     url: "https://news.smol.ai/",
     descricao: "Resumos diários das principais notícias de IA para engenheiros e desenvolvedores.",
