@@ -13,7 +13,8 @@ import path from "node:path";
 const root = process.cwd();
 const appDir = path.join(root, "app");
 const outFile = path.join(root, "data", "lastmod.json");
-const git = (...args) => execFileSync("git", args, { cwd: root, encoding: "utf8" }).trim();
+const gitRaw = (...args) => execFileSync("git", args, { cwd: root, encoding: "utf8" });
+const git = (...args) => gitRaw(...args).trim();
 
 try {
   if (git("rev-parse", "--is-shallow-repository") === "true") {
@@ -25,8 +26,9 @@ try {
   process.exit(0);
 }
 
-const today = new Date().toISOString().slice(0, 10);
-const dirty = git("status", "--porcelain", "--untracked-files=all", "--", "app")
+// Data local (formato YYYY-MM-DD), a mesma base usada pelo git em %cs.
+const today = new Date().toLocaleDateString("sv-SE");
+const dirty = gitRaw("status", "--porcelain", "--untracked-files=all", "--", "app")
   .split("\n").filter(Boolean).map((l) => l.slice(3).replace(/^"|"$/g, ""));
 const isDirty = (p) => dirty.some((d) => d === p || d.startsWith(p.endsWith("/") ? p : p + "/"));
 
