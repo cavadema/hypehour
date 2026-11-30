@@ -23,6 +23,7 @@ const ferramentas = [
     { nome: "Magnific", url: "/ferramentas/magnific", descricao: "Ferramenta de geração e upscaling de imagens e vídeos com IA de ultra-alta resolução, transformando conteúdo comum em material de qualidade fotográfica e cinematográfica." },
     { nome: "2short.ai", url: "/ferramentas/2short", descricao: "Transforma vídeos longos em Shorts, TikToks e Reels com IA, escolhendo os melhores trechos a partir da fala e adicionando legendas animadas e rastreamento facial." },
     { nome: "Vidu", url: "/ferramentas/vidu", descricao: "Gerador de vídeos com IA a partir de texto, imagens e referências visuais, com modo de referências para manter personagens e objetos consistentes entre os vídeos." },
+    { nome: "BeatMV", url: "https://beatmv.ai/", descricao: "Gerador de videoclipes com IA que transforma uma música ou MP3 em vídeo sincronizado com a batida, com storyboard antes de gastar créditos e edição cena a cena. Teste grátis." },
     { nome: "PicLumen", url: "/ferramentas/piclumen", descricao: "Plataforma criativa com IA para gerar vídeos e imagens usando modelos avançados como Kling, Seedance e Seedream com múltiplos takes e áudio nativo." },
     { nome: "Fliki", url: "/ferramentas/fliki", descricao: "Gera vídeos completos com narração realista, clipes automáticos e legendas a partir de texto ou roteiro, sem precisar gravar ou editar." },
     { nome: "Vidwud", url: "/ferramentas/vidwud", descricao: "Converte imagens e textos em vídeos dinâmicos com IA, com efeitos de movimento e transformações de estilo." },

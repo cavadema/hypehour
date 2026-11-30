@@ -31,6 +31,11 @@ const ferramentas = [
         descricao: "DAW com IA no navegador, com um produtor musical integrado (CoProducer) que monta batidas, acordes, melodia e arranjo como faixas editáveis, com multipista, piano roll, mixer e exportação em WAV e stems. Plano gratuito e plano Pro pago.",
     },
     {
+        nome: "BeatMusic",
+        url: "https://beatmusic.ai/",
+        descricao: "Gerador de músicas com IA que transforma uma ideia, um clima ou a sua letra em canções com vocais, e também faz covers, instrumentais e separação de faixas. Tem plano gratuito.",
+    },
+    {
         nome: "Udio",
         url: "https://www.udio.com/",
         descricao: "Plataforma de criação musical com alta fidelidade e controle criativo.",
