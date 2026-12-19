@@ -73,6 +73,11 @@ const ferramentas = [
   { nome: "Notta", url: "https://www.notta.ai/pl/landing-page/audio-to-text", descricao: "Converte áudio em texto rapidamente com IA avançada." },
   { nome: "ScreenApp", url: "https://screenapp.io/pt/features/meeting-minutes-generator", descricao: "Gerador de atas de reunião a partir de áudio com IA." },
   { nome: "Speechma", url: "/ferramentas/speechma", descricao: "Plataforma de IA para converter texto em voz realista e transcrever áudio em texto com suporte a mais de 50 idiomas." },
+{
+    nome: "Audio Cleaner",
+    url: "https://audiocleaner.io/",
+    descricao: "Reduz ruído de fundo e eco de gravações, com comparação antes/depois e exportação em WAV ou MP3. O teste gratuito rende cerca de 1 minuto e o áudio é processado em nuvem de terceiros — evite enviar gravações sensíveis.",
+},
 ];
 
 export default function TranscreverAudio() {

@@ -28,7 +28,7 @@ const ferramentas = [
     {
         nome: "Veena",
         url: "https://www.veena.studio/pt-br/fazer-musica-com-ia",
-        descricao: "DAW com IA no navegador, com um produtor musical integrado (CoProducer) que monta batidas, acordes, melodia e arranjo como faixas editáveis, com multipista, piano roll, mixer e exportação em WAV e stems. Plano gratuito e plano Pro pago.",
+        descricao: "DAW com IA no navegador, com um produtor musical integrado (CoProducer) que monta batidas, acordes, melodia e arranjo como faixas editáveis, com multipista, piano roll, mixer e exportação em WAV e stems. Recanta a sua própria voz em mais de 700 vozes (dobra, oitava ou harmonia), tem colaboração em tempo real por link e abre no celular. Plano gratuito e Pro por US$ 20/mês.",
     },
     {
         nome: "BeatMusic",

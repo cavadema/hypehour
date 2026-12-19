@@ -104,6 +104,11 @@ const ferramentas = [
     url: "https://lp.flexge.com/exercicios-com-ia",
     descricao: "Gere exercícios e atividades automaticamente a partir de conteúdos.",
   },
+{
+    nome: "TCC Pronto",
+    url: "https://tccpronto.app/",
+    descricao: "Gera um rascunho acadêmico estruturado a partir de um tema, com sumário, citações e formatação ABNT, para o estudante revisar e editar. Prévia gratuita e pagamento único pelo documento completo. Use como apoio ao estudo e respeite as regras da sua instituição sobre o uso de IA.",
+},
 ];
 
 export const metadata = {

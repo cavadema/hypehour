@@ -45,6 +45,11 @@ const ferramentas = [
         descricao: "Automação de contabilidade e gestão de despesas com inteligência artificial.",
     },
   { nome: "Nume", url: "https://www.nume.ai/", descricao: "IA CFO que analisa dados financeiros, fornece insights em tempo real e automatiza tarefas contábeis." },
+    {
+        nome: "VoiceCalc",
+        url: "https://voicecalculator.app",
+        descricao: "Calculadora por voz gratuita no navegador, em português: fale porcentagens, descontos, gorjetas e raízes e ouça a resposta. No iPhone e iPad, a IA resolve problemas do dia a dia passo a passo, com compra única opcional e sem assinatura.",
+    },
 ];
 
 export const metadata = {
