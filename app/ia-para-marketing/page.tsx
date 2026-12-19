@@ -477,6 +477,11 @@ const ferramentas = [
         url: "https://automarticles.com/",
         descricao: "Blog profissional 100% automático com estratégia, conteúdos e relatórios de SEO.",
     },
+    {
+        nome: "NotFair",
+        url: "https://notfair.co/",
+        descricao: "Conector que liga Claude e ChatGPT às suas contas de Google Ads, Meta Ads e Analytics para analisar campanhas e propor mudanças, aplicadas só após a sua aprovação — revise cada uma, pois mexe em orçamento real. Em inglês; plano gratuito com 300 operações por mês e plano pago anual em dólar.",
+    },
 ];
 
 export const metadata = {

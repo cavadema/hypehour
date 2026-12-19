@@ -289,6 +289,11 @@ const ferramentas = [
         url: "https://www.flux-3-ai.net/",
         descricao: "Interface independente, sem vínculo com a Black Forest Labs, para criar imagens e vídeos no navegador a partir de texto ou imagens de referência, com plano gratuito de créditos iniciais.",
     },
+    {
+        nome: "Image Describer",
+        url: "https://image-describer.app",
+        descricao: "Descreve imagens com IA em vários modos — descrição geral, OCR, texto alternativo e imagem para prompt — com saída em português e sem cadastro. A interface é em inglês e a imagem é processada em serviço de terceiros: não envie conteúdo sensível e confira o resultado.",
+    },
 ];
 
 export const metadata = {

@@ -60,6 +60,8 @@ const ferramentas = [
   { nome: "Chatterbox", url: "https://www.resemble.ai/chatterbox/", descricao: "Agentes de voz em tempo real com IA para conversas naturais e interativas." },
   { nome: "Grok Voice Agent API", url: "https://x.ai/news/grok-voice-agent-api", descricao: "API da xAI para criar agentes de voz com IA." },
 
+  { nome: "Lovevoice", url: "https://lovevoice.ai/", descricao: "Gerador de voz a partir de texto ou documentos (PDF, TXT, DOC), com centenas de vozes em dezenas de idiomas, ajuste de velocidade e tom e download em MP3. Freemium com pacotes avulsos em dólar; confira o preço no checkout." },
+  { nome: "VoiceTestLab", url: "https://voicetestlab.com/", descricao: "Testes gratuitos de voz e canto no navegador — extensão vocal, tipo de voz, afinação e ouvido — processados localmente, sem cadastro. Em inglês; as funções de IA usam créditos pagos, então avalie antes de comprar." },
 ];
 
 export default function GeradorDeVozIA() {

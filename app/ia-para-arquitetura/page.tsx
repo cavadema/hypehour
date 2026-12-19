@@ -108,6 +108,11 @@ const ferramentas = [
         url: "https://arcway.ai/",
         descricao: "IA para análise e planejamento de projetos arquitetônicos.",
     },
+    {
+        nome: "3DRoomDesign.ai",
+        url: "https://3droomdesign.ai/pt/floor-plan-to-3d",
+        descricao: "Converte planta baixa 2D em modelo 3D editável no navegador, com móveis, materiais e iluminação, em português. Bom para estudar o layout, mas não substitui projeto executivo; a conversão com IA consome créditos variáveis. Editor 2D manual gratuito.",
+    },
 ];
 
 export default function IaParaArquitetura() {

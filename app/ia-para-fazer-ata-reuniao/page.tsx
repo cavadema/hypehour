@@ -53,6 +53,7 @@ const ferramentas = [
   { nome: "Granola", url: "/ferramentas/granola-ai", descricao: "Assistente de IA para transcrever, resumir e extrair insights automáticos de reuniões sem robôs." },
   { nome: "Noty", url: "https://noty.ai/", descricao: "Assistente de IA que transcreve reuniões, gera resumos e extrai tarefas automaticamente." },
   { nome: "Zoom AI Assistant", url: "https://www.zoom.com/pt/products/ai-assistant/", descricao: "Assistente de IA nativo do Zoom para transcrever reuniões, gerar atas e extrair insights." },
+  { nome: "Salvei", url: "https://salvei.ai", descricao: "Ferramenta brasileira para Mac (Apple Silicon) que grava reuniões do Meet, Zoom ou Teams sem robô na chamada e gera ata com decisões e tarefas por pessoa. Exige permissões amplas de tela e áudio — avise os participantes da gravação. Plano gratuito e Pro por R$ 79/mês." },
 ];
 
 export default function IaParaFazerAtaReuniao() {

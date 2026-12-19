@@ -129,6 +129,11 @@ const ferramentas = [
     url: "https://www.gong.io/",
     descricao: "Sistema operacional de receita com IA que captura interações, analisa conversas de vendas e otimiza forecasts e desempenho.",
   },
+{
+    nome: "Revenue Scout",
+    url: "https://revenuescout.ai/",
+    descricao: "Encontra posts públicos em redes sociais de pessoas pedindo recomendações e organiza as oportunidades para o CRM (HubSpot, Salesforce), com revisão humana antes da abordagem. Em inglês; trabalha com dados públicos de terceiros, então a abordagem é responsabilidade da sua equipe. Créditos gratuitos de boas-vindas, sem cartão.",
+},
 ];
 
 export const metadata = {
