@@ -9,7 +9,7 @@ export const faqs = [
     },
     {
         question: "O Ideogram é gratuito?",
-        answer: "Ele oferece um plano gratuito com um número limitado de gerações diárias (atualmente 10-20 créditos que recarregam). Para uso intensivo e recursos como downloads em alta resolução e modo privado, existem planos pagos."
+        answer: "Não para gerar: conta nova pode navegar e explorar a galeria gratuitamente, mas começa com zero crédito para gerar imagens. Créditos semanais gratuitos valem só para contas legadas elegíveis e criadores com selo. Para gerar, compre créditos avulsos a partir de US$ 10, sem assinatura, ou assine um plano."
     },
     {
         question: "Qual a diferença entre o Ideogram e o Midjourney?",
@@ -25,11 +25,11 @@ export const faqs = [
     },
     {
         question: "Quais são os planos de preço do Ideogram?",
-        answer: "Os planos geralmente começam em $7/mês (Basic), $16/mês (Plus) e podem chegar a $40/mês (Pro), dependendo da velocidade de geração e da quantidade de imagens privadas desejadas."
+        answer: "Créditos avulsos custam a partir de US$ 10, sem assinatura e válidos por um ano. As assinaturas mensais são Plus US$ 20/mês (2.400 créditos prioritários), Pro US$ 60/mês (7.500) e Max US$ 125/mês (16.000), com desconto no plano anual. O antigo plano Basic não é mais vendido na web."
     },
     {
         question: "Posso usar as imagens do Ideogram comercialmente?",
-        answer: "Sim, as imagens geradas em planos pagos garantem direitos comerciais. No plano gratuito, as imagens são de domínio público e podem ser usadas livremente, mas verifique sempre os termos de serviço atualizados."
+        answer: "Segundo o Ideogram, ele não reivindica a propriedade das imagens geradas, que podem ser usadas para qualquer finalidade, inclusive comercial. Atenção à privacidade: as imagens ficam públicas até você comprar créditos ou um plano; verifique sempre os termos de serviço atualizados."
     },
     {
         question: "O Ideogram consegue escrever frases longas em camisas ou placas?",
@@ -37,7 +37,7 @@ export const faqs = [
     },
     {
         question: "O que há de novo no Ideogram 2.0?",
-        answer: "A versão 2.0 trouxe melhorias significativas no realismo das fotos, controle de paleta de cores, novos estilos de design gráfico e uma precisão ainda maior no entendimento de prompts complexos."
+        answer: "A versão 2.0, hoje histórica, trouxe melhorias significativas no realismo das fotos, controle de paleta de cores, novos estilos de design gráfico e uma precisão ainda maior no entendimento de prompts complexos. O modelo atual na web é o 4.6."
     },
     {
         question: "É possível fazer upload de uma imagem e editá-la?",
@@ -45,7 +45,7 @@ export const faqs = [
     },
     {
         question: "Como faço para as minhas imagens serem privadas?",
-        answer: "O modo privado (Stealth Mode) é exclusivo para assinantes dos planos Plus e Pro. No plano Free e Basic, as criações aparecem no feed público da comunidade."
+        answer: "Imagens novas ficam privadas para quem comprou créditos avulsos ou assina Plus, Pro, Max ou Team. Sem créditos nem plano, as criações aparecem no feed público da comunidade."
     },
     {
         question: "Existe aplicativo do Ideogram para celular?",
@@ -53,15 +53,15 @@ export const faqs = [
     },
     {
         question: "Qual o melhor estilo para design de logotipos?",
-        answer: "O estilo 'Poster' ou 'Graphic' no Ideogram 2.0 é excelente para logos. Você pode especificar 'flat design', 'minimalist logo' ou 'vector style' no prompt para melhores resultados."
+        answer: "Estilos de design gráfico nos modelos atuais do Ideogram (hoje o 4.6) são excelentes para logos. Você pode especificar 'flat design', 'minimalist logo' ou 'vector style' no prompt para melhores resultados."
     },
     {
         question: "O Ideogram gera imagens fotorrealistas?",
-        answer: "Sim, especialmente com a versão 2.0. Ele possui um modo específico chamado 'Realistic' que compete diretamente com câmeras profissionais e o fotorrealismo do Midjourney."
+        answer: "Sim, os modelos atuais (hoje o 4.6) geram imagens fotorrealistas e competem com o fotorrealismo do Midjourney."
     },
     {
         question: "Como funciona o sistema de créditos?",
-        answer: "Cada imagem gerada consome créditos. No plano gratuito, você ganha créditos diários que não acumulam. Nos planos pagos, você recebe um pacote mensal de créditos 'Fast' e, em alguns casos, gerações ilimitadas em velocidade padrão."
+        answer: "Cada geração consome créditos conforme o modelo e as configurações. Assinantes recebem créditos prioritários mensais (Plus 2.400, Pro 7.500, Max 16.000), que expiram no fim do ciclo; ao acabar, dá para continuar gerando na fila lenta, sem limite. Créditos avulsos, a partir de US$ 10, valem por um ano. Conta nova não recebe créditos gratuitos para gerar."
     },
     {
         question: "Posso escolher a proporção da imagem (Aspect Ratio)?",
@@ -73,7 +73,7 @@ export const faqs = [
     },
     {
         question: "O que é o modo de renderização 'Fast' vs 'Standard'?",
-        answer: "O modo 'Fast' prioriza seus pedidos nos servidores para entrega em poucos segundos. O modo 'Standard' (disponível em planos superiores) permite continuar criando mesmo após o fim dos créditos prioritários."
+        answer: "Com créditos prioritários, a geração é imediata. Quando eles acabam, assinantes continuam gerando na fila lenta, com espera variável conforme a demanda; alguns recursos de edição exigem créditos prioritários."
     },
     {
         question: "Como aprender a criar prompts melhores no Ideogram?",
