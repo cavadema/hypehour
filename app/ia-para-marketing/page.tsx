@@ -482,6 +482,11 @@ const ferramentas = [
         url: "https://notfair.co/",
         descricao: "Conector que liga Claude e ChatGPT às suas contas de Google Ads, Meta Ads e Analytics para analisar campanhas e propor mudanças, aplicadas só após a sua aprovação — revise cada uma, pois mexe em orçamento real. Em inglês; plano gratuito com 300 operações por mês e plano pago anual em dólar.",
     },
+    {
+        nome: "FreeClipping",
+        url: "https://freeclipping.ai/",
+        descricao: "Transforma vídeo longo ou link do YouTube em até 5 clipes verticais legendados para Shorts, Reels e TikTok, com legenda no idioma falado. Primeiro vídeo grátis até 10 min, sem cadastro; depois há créditos grátis mensais, mas a exportação gratuita é 720p com marca d'água — sem marca, em 1080p, nos planos de US$ 9 ou US$ 19/mês. Use só material seu ou com permissão e baixe os clipes, que expiram em 30 dias.",
+    },
 ];
 
 export const metadata = {

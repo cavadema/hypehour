@@ -3,7 +3,7 @@ const ferramentas = [
   { nome: "DALL-E 3 (ChatGPT)", preco: "ChatGPT Plus $20/mês", gratis: "Créditos", tipo: "Geração via prompt conversacional", melhorPara: "Usuários do ChatGPT que querem gerar imagens diretamente na conversa com refinamentos iterativos" },
   { nome: "Adobe Firefly", preco: "Freemium / Creative Cloud", gratis: "Sim", tipo: "Geração integrada à suite Adobe", melhorPara: "Designers que precisam de uso comercial seguro integrado ao Photoshop e Illustrator" },
   { nome: "Stable Diffusion (SDXL)", preco: "Open-source", gratis: "Sim", tipo: "Geração local com controle total", melhorPara: "Usuários técnicos que querem rodar localmente sem custo por imagem e com total controle" },
-  { nome: "Ideogram", preco: "Freemium / A partir de $8/mês", gratis: "Sim", tipo: "Geração com tipografia integrada", melhorPara: "Imagens que precisam de texto integrado: logos, capas e pôsteres" },
+  { nome: "Ideogram", preco: "Créditos avulsos a partir de $10 / Plus $20/mês", gratis: "Não", tipo: "Geração com tipografia integrada", melhorPara: "Imagens que precisam de texto integrado: logos, capas e pôsteres" },
   { nome: "Recraft", preco: "Freemium / Pro $12/mês", gratis: "Sim", tipo: "Ilustrações, ícones e SVGs com consistência", melhorPara: "Designers de UI que precisam de assets vetoriais consistentes e exportáveis" },
   { nome: "Piclumen", preco: "Freemium / Pro a partir de $9,9/mês", gratis: "Sim", tipo: "Geração de imagens fotorrealistas", melhorPara: "Criadores de conteúdo que precisam de imagens hiper-realistas para redes sociais e marketing" },
 ];

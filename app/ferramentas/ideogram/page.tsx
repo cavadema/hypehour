@@ -79,8 +79,8 @@ export default function IdeogramPage() {
         "url": "https://ideogram.ai",
         "mainEntityOfPage": { "@id": "https://www.hypehour.com.br/ferramentas/ideogram#webpage" },
         "image": "https://www.hypehour.com.br/logo.png",
-        "featureList": ["Ideogram 2.0", "Paleta de Cores Controlada", "Editor de Texto Integrado", "Remix Social"],
-        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Plano gratuito disponível" },
+        "featureList": ["Ideogram 4.6", "Paleta de Cores Controlada", "Editor de Texto Integrado", "Remix Social"],
+        "offers": { "@type": "Offer", "price": "10", "priceCurrency": "USD", "description": "Créditos avulsos a partir de US$ 10, sem assinatura; planos Plus US$ 20/mês e Pro US$ 60/mês" },
         "creator": {
           "@type": "Organization",
           "name": "Ideogram"
@@ -119,7 +119,7 @@ export default function IdeogramPage() {
         {/* Introdução */}
         <div className="bg-white rounded-xl p-8 mb-10 border border-zinc-200 shadow">
           <p className="text-lg text-zinc-700 leading-relaxed mb-4">
-            O <strong>Ideogram</strong> surgiu como uma resposta direta a um dos maiores problemas das IAs generativas: a dificuldade em renderizar textos legíveis dentro de imagens. Com o lançamento de sua versão <strong>2.0</strong>, a ferramenta não apenas resolveu esse problema, mas se tornou a plataforma favorita de designers para criar logotipos, cartazes e artes publicitárias complexas.
+            O <strong>Ideogram</strong> surgiu como uma resposta direta a um dos maiores problemas das IAs generativas: a dificuldade em renderizar textos legíveis dentro de imagens. Com o lançamento de sua versão <strong>2.0</strong>, a ferramenta não apenas resolveu esse problema, mas se tornou a plataforma favorita de designers para criar logotipos, cartazes e artes publicitárias complexas. O modelo atual na web já é o <strong>4.6</strong>; as referências ao 2.0 nesta página são históricas.
           </p>
           <p className="text-lg text-zinc-700 leading-relaxed">
             Diferente de ferramentas que exigem interfaces complexas (como o Discord), o Ideogram oferece uma experiência web fluida, intuitiva e social, onde a função <strong>Magic Prompt</strong> ajuda até os usuários mais leigos a criarem visuais de nível profissional em segundos.
@@ -136,7 +136,7 @@ export default function IdeogramPage() {
             Uma das funcionalidades mais queridas é o Magic Prompt. Quando ativado, ele transforma pedidos simples do usuário em parágrafos técnicos detalhados, especificando estilos de iluminação, câmeras, paletas de cores e composições artísticas, garantindo que o resultado final seja rico e esteticamente agradável.
           </p>
           <p className="text-zinc-700 leading-relaxed mb-4">
-            O Ideogram opera no modelo <strong>freemium</strong>. Usuários novos recebem créditos diários gratuitos para gerar imagens. Para profissionais que precisam de downloads em alta resolução, modo de edição avançado e privacidade nas criações, a plataforma oferece planos competitivos a partir de <strong>$7 dólares</strong>.
+            Conta nova pode navegar e explorar a galeria gratuitamente, mas começa com <strong>zero crédito para gerar</strong> — créditos semanais gratuitos valem só para contas legadas elegíveis e criadores com selo. Para gerar, dá para comprar créditos avulsos a partir de <strong>US$ 10</strong>, sem assinatura, ou assinar: Plus por <strong>US$ 20/mês</strong> (2.400 créditos prioritários), Pro por <strong>US$ 60/mês</strong> (7.500) e Max por US$ 125/mês (16.000), com downloads em alta resolução e privacidade nas criações.
           </p>
           <p className="text-zinc-700 leading-relaxed">
             Enquanto outras IAs muitas vezes alucinam ao tentar escrever palavras, o Ideogram consegue renderizar frases inteiras, com fontes específicas e sem erros de ortografia, tornando-se uma ferramenta indispensável para quem trabalha com marketing digital e social media.
@@ -153,7 +153,7 @@ export default function IdeogramPage() {
               </div>
               <div>
                 <h3 className="text-xl font-semibold text-black mb-2">Acesse a plataforma</h3>
-                <p className="text-zinc-700">Entre em ideogram.ai e faça login com sua conta Google ou Apple para começar a usar seus créditos gratuitos.</p>
+                <p className="text-zinc-700">Entre em ideogram.ai e faça login com sua conta Google ou Apple para explorar a galeria; para gerar imagens, compre créditos avulsos ou assine um plano.</p>
               </div>
             </div>
             <div className="flex gap-4">
@@ -220,8 +220,8 @@ export default function IdeogramPage() {
           <h2 className="text-3xl font-bold text-black mb-6">Principais funcionalidades</h2>
           <div className="grid gap-6">
             <div className="p-6 bg-white border border-zinc-200 rounded-xl shadow-sm">
-              <h3 className="text-xl font-semibold text-black mb-3">Ideogram 2.0</h3>
-              <p className="text-zinc-700">A última geração do modelo oferece cinco estilos principais: General, Realistic, Design, 3D e Anime, cada um otimizado para uma finalidade diferente.</p>
+              <h3 className="text-xl font-semibold text-black mb-3">Ideogram 4.6</h3>
+              <p className="text-zinc-700">O modelo atual na web, sucessor das gerações 2.0 e 3.0, mantém o foco em tipografia legível e layout preciso dentro da imagem.</p>
             </div>
             <div className="p-6 bg-white border border-zinc-200 rounded-xl shadow-sm">
               <h3 className="text-xl font-semibold text-black mb-3">Paleta de Cores Controlada</h3>
@@ -246,7 +246,7 @@ export default function IdeogramPage() {
               "Líder incontestável na renderização de textos e tipografia",
               "Interface web muito mais amigável que o Discord do Midjourney",
               "Magic Prompt que facilita a criação para quem não sabe fazer prompts",
-              "Plano gratuito disponível para uso casual",
+              "Créditos avulsos a partir de US$ 10, sem assinatura obrigatória",
               "Ferramentas de controle de cor excelentes para designers de marcas",
               "Geração rápida e eficiente de logotipos e posters",
             ].map((advantage, index) => (
@@ -263,7 +263,7 @@ export default function IdeogramPage() {
           <h2 className="text-3xl font-bold text-black mb-6">Desvantagens e considerações</h2>
           <div className="grid gap-4">
             {[
-              "Limites diários no plano gratuito podem ser atingidos rapidamente",
+              "Conta nova não recebe créditos gratuitos para gerar; é preciso comprar créditos ou assinar",
               "Imagens são públicas por padrão, exceto nos planos mais caros",
               "Estilos artísticos místicos podem ser menos complexos que no Midjourney",
               "O download de arquivos vetoriais (.svg) ainda é limitado",
@@ -324,7 +324,7 @@ export default function IdeogramPage() {
         {/* CTA */}
         <section className="bg-black rounded-xl p-10 text-white text-center mb-12 shadow-lg">
           <h2 className="text-3xl font-bold mb-4">Crie designs com texto perfeito hoje</h2>
-          <p className="text-lg mb-6 text-zinc-300">Comece a usar o Ideogram gratuitamente e veja a diferença na sua tipografia</p>
+          <p className="text-lg mb-6 text-zinc-300">Explore a galeria gratuitamente e gere com créditos avulsos ou assinatura</p>
           <a
             href="https://ideogram.ai"
             target="_blank"
@@ -342,7 +342,7 @@ export default function IdeogramPage() {
             O Ideogram se consolidou como uma ferramenta indispensável no toolkit de design moderno. Sua capacidade única de integrar texto e imagem com perfeição preenche uma lacuna que outras IAs ainda lutam para resolver.
           </p>
           <p className="text-zinc-700 leading-relaxed">
-            Seja você um designer profissional em busca de prototipagem rápida ou um empreendedor precisando de artes para redes sociais, o Ideogram 2.0 oferece o equilíbrio perfeito entre potência técnica e facilidade de uso.
+            Seja você um designer profissional em busca de prototipagem rápida ou um empreendedor precisando de artes para redes sociais, o Ideogram, hoje no modelo 4.6, oferece o equilíbrio perfeito entre potência técnica e facilidade de uso.
           </p>
         </section>
 
