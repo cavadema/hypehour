@@ -30,6 +30,11 @@ const ferramentas = [
   { nome: "Wondershare PDF", url: "https://pdf.wondershare.com.br/app/home", descricao: "Suite completa de PDFs com IA para editar, resumir e organizar." },
   { nome: "DeepL PDF", url: "https://www.deepl.com/pt-BR/features/document-translation/pdf", descricao: "Tradução de PDFs com preservação de formatação e alta qualidade." },
   { nome: "Smartcat PDF", url: "https://pt.smartcat.com/translate-document/", descricao: "Tradução colaborativa de PDFs com IA e glossários." },
+  {
+    nome: "Matlack",
+    url: "https://matlack.io/pt-br",
+    descricao: "Prepara propostas, orçamentos e PDFs para assinatura eletrônica, com campos de assinatura e acompanhamento de quem abriu ou assinou. Pelo conector MCP, um assistente de IA pode montar o rascunho, mas quem revisa e envia é você. Grátis até 10 envios por mês, sem cartão. Produto recém-lançado: confirme a validade jurídica da assinatura para o seu caso no Brasil antes de usar em contrato importante.",
+  },
 ];
 
 export const metadata = {
