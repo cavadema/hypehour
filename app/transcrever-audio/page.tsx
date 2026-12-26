@@ -78,6 +78,11 @@ const ferramentas = [
     url: "https://audiocleaner.io/",
     descricao: "Reduz ruído de fundo e eco de gravações, com comparação antes/depois e exportação em WAV ou MP3. O teste gratuito rende cerca de 1 minuto e o áudio é processado em nuvem de terceiros — evite enviar gravações sensíveis.",
 },
+{
+    nome: "Pepys Transcribe",
+    url: "https://pepys.co/pt-br",
+    descricao: "Transcreve gravações de entrevistas, reuniões e podcasts a partir de arquivo ou link, com marcações de tempo e exportação em texto e legendas (SRT/VTT). Aceita português, dá 60 minutos grátis no cadastro sem cartão e depois cobra pré-pago, de US$ 0,85 a US$ 1,25 por hora, sem assinatura. Não treina com o seu áudio e apaga a gravação original em cerca de 30 dias.",
+},
 ];
 
 export default function TranscreverAudio() {

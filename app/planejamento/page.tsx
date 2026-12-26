@@ -35,6 +35,11 @@ const ferramentas = [
   { nome: "Plander AI", url: "https://plander.ai/", descricao: "Planejamento com IA para objetivos, tarefas e cronogramas inteligentes." },
   { nome: "MyMap.ai Planning Tool", url: "https://www.mymap.ai/pt/planning-tool", descricao: "Ferramenta de planejamento com IA para mapas mentais, brainstorm e organização." },
   { nome: "Notion", url: "https://www.notion.com/pt", descricao: "Plataforma de organização e produtividade com IA para documentos, tarefas e bases." },
+  {
+    nome: "Donezo Inbox",
+    url: "https://donezoinbox.com/pt-br/",
+    descricao: "Cliente de e-mail para Gmail, Google Workspace e Outlook, com atalhos de teclado e IA opcional para triagem e rascunhos — o envio sempre espera sua aprovação. Uma caixa é grátis; o Pro custa US$ 49/ano e inclui caixas próprias para agentes via MCP/API. Atenção: pede permissões amplas do Google, incluindo ler, organizar e enviar e-mails e ver e alterar sua agenda.",
+  },
 ];
 
 export default function PlanejamentoPage() {
