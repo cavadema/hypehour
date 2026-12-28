@@ -110,7 +110,7 @@ export default function ClipDropPage() {
         <section className="mb-12">
           <h2 className="text-3xl font-bold text-black mb-4">O que é o ClipDrop?</h2>
           <p className="text-zinc-700 leading-relaxed mb-4">
-            ClipDrop é uma plataforma de edição de imagens com IA que nasceu como um aplicativo de "recorte e colagem" inteligente — você fotografa um objeto e o sistema o recorta automaticamente. Com o tempo, evoluiu para uma suite completa com múltiplas ferramentas de IA para diferentes tarefas de edição visual.
+            ClipDrop é uma plataforma de edição de imagens com IA que nasceu como um aplicativo de &quot;recorte e colagem&quot; inteligente — você fotografa um objeto e o sistema o recorta automaticamente. Com o tempo, evoluiu para uma suite completa com múltiplas ferramentas de IA para diferentes tarefas de edição visual.
           </p>
           <p className="text-zinc-700 leading-relaxed">
             Após ser adquirida pela Stability AI, a plataforma ganhou integração nativa com os modelos de geração de imagem da empresa, tornando-se uma das ferramentas mais completas para quem trabalha com imagens e precisa de velocidade sem abrir mão da qualidade.

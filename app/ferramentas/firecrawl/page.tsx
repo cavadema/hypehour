@@ -122,7 +122,7 @@ export default function FirecrawlPage() {
             O <strong>Firecrawl</strong> resolve um dos maiores gargalos para quem constrói aplicações de IA: a coleta de dados de qualidade. Ao contrário de ferramentas de scraping tradicionais, o Firecrawl é focado em entregar conteúdo limpo, sem ruídos de publicidade ou menus, otimizado especificamente para RAG (Retrieval-Augmented Generation).
           </p>
           <p className="text-lg text-zinc-700 leading-relaxed">
-            Seja para alimentar um chatbot, treinar um modelo ou criar uma base de conhecimento, o Firecrawl faz o "sujo" de navegar, lidar com proxies e limpar o código, para que você receba apenas o que importa em formato Markdown ou JSON estruturado.
+            Seja para alimentar um chatbot, treinar um modelo ou criar uma base de conhecimento, o Firecrawl faz o &quot;sujo&quot; de navegar, lidar com proxies e limpar o código, para que você receba apenas o que importa em formato Markdown ou JSON estruturado.
           </p>
         </div>
 
@@ -136,7 +136,7 @@ export default function FirecrawlPage() {
             O grande diferencial do Firecrawl é o seu output. Para uma IA, o Markdown é infinitamente superior ao HTML. Ele preserva a semântica (títulos, listas, tabelas) sem engolir tokens preciosos com tags de design. Isso permite que suas aplicações de RAG sejam mais precisas, pois o contexto enviado à IA é denso e relevante.
           </p>
           <p className="text-zinc-700 leading-relaxed mb-4">
-            Com a funcionalidade de extração estruturada (LLM Extract), o Firecrawl elimina a necessidade de manutenção de código. Se o layout de um site muda, a IA do Firecrawl se adapta. Você apenas define o que quer (ex: "nome do produto", "preço" e "especificações") e recebe os dados prontos, independente de IDs ou classes CSS.
+            Com a funcionalidade de extração estruturada (LLM Extract), o Firecrawl elimina a necessidade de manutenção de código. Se o layout de um site muda, a IA do Firecrawl se adapta. Você apenas define o que quer (ex: &quot;nome do produto&quot;, &quot;preço&quot; e &quot;especificações&quot;) e recebe os dados prontos, independente de IDs ou classes CSS.
           </p>
         </section>
 
@@ -339,7 +339,7 @@ export default function FirecrawlPage() {
             O Firecrawl não é apenas um luxo, mas uma necessidade estratégica para quem deseja escalar aplicações de IA com dados reais e atualizados. Ignorar a qualidade da ingestão de dados hoje é o mesmo que ignorar a indexação do Google há décadas.
           </p>
           <p className="text-zinc-700 leading-relaxed">
-            Ao oferecer dados concretos, limpos e prontos para LLMs, o Firecrawl capacita desenvolvedores a saírem do 'escuro' do HTML bruto e garantirem que sua IA tenha a melhor base de conhecimento possível, moldando o futuro da automação e busca moderna.
+            Ao oferecer dados concretos, limpos e prontos para LLMs, o Firecrawl capacita desenvolvedores a saírem do &apos;escuro&apos; do HTML bruto e garantirem que sua IA tenha a melhor base de conhecimento possível, moldando o futuro da automação e busca moderna.
           </p>
         </section>
 

@@ -67,7 +67,7 @@ export default function RecraftPage() {
         <section className="mb-12">
           <h2 className="text-3xl font-bold text-black mb-4">O que é o Recraft?</h2>
           <p className="text-zinc-700 leading-relaxed mb-4">Recraft é um gerador de imagens com IA projetado especificamente para o fluxo de trabalho de designers. Diferente de geradores genéricos, foca em três áreas críticas para design profissional: fotorrealismo de alta qualidade, geração de vetores SVG editáveis (uma raridade no segmento) e criação de estilos visuais personalizados.</p>
-          <p className="text-zinc-700 leading-relaxed">A funcionalidade de estilo personalizado permite criar um "DNA visual" para uma marca a partir de imagens de referência, garantindo que todas as gerações subsequentes sigam a identidade visual estabelecida.</p>
+          <p className="text-zinc-700 leading-relaxed">A funcionalidade de estilo personalizado permite criar um &quot;DNA visual&quot; para uma marca a partir de imagens de referência, garantindo que todas as gerações subsequentes sigam a identidade visual estabelecida.</p>
         </section>
         <section className="mb-12">
           <h2 className="text-3xl font-bold text-black mb-6">Como funciona</h2>

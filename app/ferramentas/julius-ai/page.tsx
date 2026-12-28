@@ -66,7 +66,7 @@ export default function JuliusAIPage() {
         </div>
         <section className="mb-12">
           <h2 className="text-3xl font-bold text-black mb-4">O que é o Julius AI?</h2>
-          <p className="text-zinc-700 leading-relaxed mb-4">Julius AI é um analista de dados com IA conversacional. Pense nele como um cientista de dados que você pode chamar a qualquer momento: carregue os dados, faça uma pergunta em linguagem natural — "quais produtos tiveram maior crescimento no último trimestre?" — e ele entrega o resultado com gráfico e explicação.</p>
+          <p className="text-zinc-700 leading-relaxed mb-4">Julius AI é um analista de dados com IA conversacional. Pense nele como um cientista de dados que você pode chamar a qualquer momento: carregue os dados, faça uma pergunta em linguagem natural — &quot;quais produtos tiveram maior crescimento no último trimestre?&quot; — e ele entrega o resultado com gráfico e explicação.</p>
           <p className="text-zinc-700 leading-relaxed">Internamente, o Julius executa código Python para processar as análises, mas você nunca precisa ver ou escrever código. Apenas perguntas e respostas.</p>
         </section>
         <section className="mb-12">

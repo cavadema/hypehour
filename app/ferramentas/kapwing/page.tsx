@@ -159,7 +159,7 @@ export default function KapwingPage() {
               </div>
               <div>
                 <h3 className="text-xl font-semibold text-black mb-2">Aplique Ferramentas de IA</h3>
-                <p className="text-zinc-700">Use o 'Subtitles' para legendar, o 'Smart Cut' para remover silêncios ou o 'Magic Clips' para criar cortes virais automaticamente.</p>
+                <p className="text-zinc-700">Use o &apos;Subtitles&apos; para legendar, o &apos;Smart Cut&apos; para remover silêncios ou o &apos;Magic Clips&apos; para criar cortes virais automaticamente.</p>
               </div>
             </div>
             <div className="flex gap-4">

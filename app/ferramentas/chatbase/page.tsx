@@ -130,7 +130,7 @@ export default function ChatbasePage() {
         <section className="mb-12">
           <h2 className="text-3xl font-bold text-black mb-4">O que é o Chatbase?</h2>
           <p className="text-zinc-700 leading-relaxed mb-4">
-            É uma plataforma 'No-Code' de construção de chatbots. Ela atua como uma ponte entre os modelos de linguagem mais avançados do mundo (como o GPT-4 da OpenAI) e os seus documentos privados. O resultado é um assistente de chat inteligente que só responde baseado nas informações que você carregou.
+            É uma plataforma &apos;No-Code&apos; de construção de chatbots. Ela atua como uma ponte entre os modelos de linguagem mais avançados do mundo (como o GPT-4 da OpenAI) e os seus documentos privados. O resultado é um assistente de chat inteligente que só responde baseado nas informações que você carregou.
           </p>
           <p className="text-zinc-700 leading-relaxed mb-4">
             O processo é simples: você fornece a fonte dos dados. Pode ser o link do seu site (ele faz o rastreamento automático de todas as páginas), arquivos PDF de catálogos, manuais de instrução ou apenas uma lista de perguntas e respostas. A IA processa esses dados e cria um banco de dados de conhecimento que é consultado instantaneamente a cada nova conversa.
@@ -332,7 +332,7 @@ export default function ChatbasePage() {
             O Chatbase democratizou o acesso a chatbots inteligentes. É uma ferramenta robusta, fácil de implementar e que entrega resultados imediatos na redução da carga de suporte humano e no aumento da eficiência de atendimento digital.
           </p>
           <p className="text-zinc-700 leading-relaxed">
-            Se você precisa de uma solução que "simplesmente funcione" e que seja capaz de entender seus dados específicos com precisão, o Chatbase é atualmente a melhor escolha custo-benefício do mercado.
+            Se você precisa de uma solução que &quot;simplesmente funcione&quot; e que seja capaz de entender seus dados específicos com precisão, o Chatbase é atualmente a melhor escolha custo-benefício do mercado.
           </p>
         </section>
 

@@ -133,7 +133,7 @@ export default function SynthesiaPage() {
         <section className="mb-12">
           <h2 className="text-3xl font-bold text-black mb-4">O que é o Synthesia?</h2>
           <p className="text-zinc-700 leading-relaxed mb-4">
-            Synthesia é uma plataforma de 'AIVideo' que utiliza inteligência artificial generativa para criar apresentadores digitais. Ela combina visão computacional avançada com síntese de voz para gerar movimentos labiais e expressões faciais perfeitamente sincronizados com o roteiro fornecido pelo usuário.
+            Synthesia é uma plataforma de &apos;AIVideo&apos; que utiliza inteligência artificial generativa para criar apresentadores digitais. Ela combina visão computacional avançada com síntese de voz para gerar movimentos labiais e expressões faciais perfeitamente sincronizados com o roteiro fornecido pelo usuário.
           </p>
           <p className="text-zinc-700 leading-relaxed">
             A plataforma funciona inteiramente no navegador e oferece uma experiência de edição simplificada, permitindo adicionar fundos, textos, formas e mídias de apoio, transformando a criação de vídeos em um processo tão simples quanto montar uma apresentação de slides.

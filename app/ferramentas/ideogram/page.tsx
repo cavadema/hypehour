@@ -162,7 +162,7 @@ export default function IdeogramPage() {
               </div>
               <div>
                 <h3 className="text-xl font-semibold text-black mb-2">Escreva sua ideia</h3>
-                <p className="text-zinc-700">Digite o que deseja no campo de prompt. Se quiser texto na imagem, coloque a frase entre aspas (ex: "Hypehour" neon sign).</p>
+                <p className="text-zinc-700">Digite o que deseja no campo de prompt. Se quiser texto na imagem, coloque a frase entre aspas (ex: &quot;Hypehour&quot; neon sign).</p>
               </div>
             </div>
             <div className="flex gap-4">

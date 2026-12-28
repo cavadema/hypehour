@@ -122,7 +122,7 @@ export default function WillowPage() {
             O <strong>Willow</strong> (também conhecido como Willowvoice) é um assistente de voz projetado para transformar a maneira como escrevemos. Ao contrário do ditado tradicional que apenas converte sons em texto, o Willow utiliza modelos de linguagem avançados para <strong>entender o contexto</strong>, corrigir pontuação e formatar o texto exatamente como você escreveria manualmente.
           </p>
           <p className="text-lg text-zinc-700 leading-relaxed">
-            Seja para responder e-mails no Slack, redigir documentos no Notion ou enviar mensagens rápidas, o Willow oferece uma experiência que muitos descrevem como "mágica". Ele permite que você recupere o tempo gasto digitando e foque apenas no que realmente importa: a clareza da sua mensagem.
+            Seja para responder e-mails no Slack, redigir documentos no Notion ou enviar mensagens rápidas, o Willow oferece uma experiência que muitos descrevem como &quot;mágica&quot;. Ele permite que você recupere o tempo gasto digitando e foque apenas no que realmente importa: a clareza da sua mensagem.
           </p>
         </div>
 
@@ -133,7 +133,7 @@ export default function WillowPage() {
             Willow é uma aplicação multiplataforma (Mac, Windows e iOS) que age como uma interface invisível de ditado. Ele substitui o ditado padrão do sistema por uma engine 50% mais precisa, capaz de lidar com termos técnicos, nomes próprios e nuances de estilo pessoal em tempo real.
           </p>
           <p className="text-zinc-700 leading-relaxed mb-4">
-            O grande diferencial do Willow é sua capacidade de edição. Enquanto você fala, a IA remove vícios de linguagem (como "humm" ou "então"), ajusta a gramática e garante que o tom da mensagem seja mantido. Se você estiver com pressa, o 'AI Mode' pode até expandir comandos curtos em mensagens completas e polidas.
+            O grande diferencial do Willow é sua capacidade de edição. Enquanto você fala, a IA remove vícios de linguagem (como &quot;humm&quot; ou &quot;então&quot;), ajusta a gramática e garante que o tom da mensagem seja mantido. Se você estiver com pressa, o &apos;AI Mode&apos; pode até expandir comandos curtos em mensagens completas e polidas.
           </p>
           <p className="text-zinc-700 leading-relaxed mb-4">
             A ferramenta foi construída com foco em segurança. Para empresas, o Willow oferece conformidade SOC 2 e HIPAA, garantindo que os dados ditados não sejam usados para treinar modelos globais e que a privacidade do usuário seja respeitada através de políticas de retenção zero de dados.
@@ -336,7 +336,7 @@ export default function WillowPage() {
             O Willow não é apenas uma ferramenta de ditado; é um multiplicador de produtividade. Sua capacidade de transformar a fala desestruturada em texto profissional instantaneamente é um salto evolutivo em relação ao que as ferramentas nativas oferecem.
           </p>
           <p className="text-zinc-700 leading-relaxed">
-            Se você sente que gasta energia demais com o teclado, o Willow oferece o melhor retorno sobre investimento para quem busca fluxos de trabalho "voice-first". É a peça final do quebra-cabeça para uma produtividade moderna e sem barreiras.
+            Se você sente que gasta energia demais com o teclado, o Willow oferece o melhor retorno sobre investimento para quem busca fluxos de trabalho &quot;voice-first&quot;. É a peça final do quebra-cabeça para uma produtividade moderna e sem barreiras.
           </p>
         </section>
 

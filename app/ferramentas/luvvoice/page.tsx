@@ -132,7 +132,7 @@ export default function LuvvoicePage() {
             O Luvvoice é uma plataforma especializada em Texto para Fala (TTS - Text to Speech) baseada em inteligência artificial. O diferencial da ferramenta é a sua enorme biblioteca — com mais de 500 vozes — e o uso de redes neurais profundas que garantem que as narrações não soem robóticas, mas sim com a fluidez e a emoção da fala humana rítmica.
           </p>
           <p className="text-zinc-700 leading-relaxed">
-            Muito popular entre produtores de conteúdos para TikTok e canais 'dark' (onde o criador não aparece), o Luvvoice permite transformar roteiros inteiros em arquivos MP3 prontos para uso em segundos, suportando uma vasta gama de idiomas e sotaques regionais autênticos.
+            Muito popular entre produtores de conteúdos para TikTok e canais &apos;dark&apos; (onde o criador não aparece), o Luvvoice permite transformar roteiros inteiros em arquivos MP3 prontos para uso em segundos, suportando uma vasta gama de idiomas e sotaques regionais autênticos.
           </p>
         </section>
 
@@ -209,7 +209,7 @@ export default function LuvvoicePage() {
           <div className="grid gap-6">
             <div className="p-6 bg-white border border-zinc-200 rounded-xl shadow-sm">
               <h3 className="text-xl font-semibold text-black mb-3">Vozes Humanizadas</h3>
-              <p className="text-zinc-700">Diferente de geradores tradicionais, o Luvvoice entende pontuação e entonação, gerando áudios que 'respiram' naturalmente.</p>
+              <p className="text-zinc-700">Diferente de geradores tradicionais, o Luvvoice entende pontuação e entonação, gerando áudios que &apos;respiram&apos; naturalmente.</p>
             </div>
             <div className="p-6 bg-white border border-zinc-200 rounded-xl shadow-sm">
               <h3 className="text-xl font-semibold text-black mb-3">Biblioteca Massiva de Vozes</h3>
@@ -343,7 +343,7 @@ export default function LuvvoicePage() {
         <section className="border-t border-zinc-200 pt-8">
           <h2 className="text-2xl font-bold text-black mb-4">Conclusão</h2>
           <p className="text-zinc-700 leading-relaxed mb-4">
-            O Luvvoice se posiciona como uma ponte essencial para criadores de conteúdo que buscam qualidade sem complexidade. Sua vasta biblioteca de vozes e a precisão da sua inteligência artificial garantem que o usuário tenha em mãos uma "locutora virtual" de alto nível pronta 24h por dia.
+            O Luvvoice se posiciona como uma ponte essencial para criadores de conteúdo que buscam qualidade sem complexidade. Sua vasta biblioteca de vozes e a precisão da sua inteligência artificial garantem que o usuário tenha em mãos uma &quot;locutora virtual&quot; de alto nível pronta 24h por dia.
           </p>
           <p className="text-zinc-700 leading-relaxed">
             Pela sua facilidade, versatilidade de idiomas e modelo acessível, o Luvvoice é sem dúvida uma das ferramentas mais interessantes para quem deseja escalar a produção de conteúdos audiovisuais de forma inteligente e econômica.

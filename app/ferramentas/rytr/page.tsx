@@ -174,7 +174,7 @@ export default function RytrPage() {
               </div>
               <div>
                 <h3 className="text-xl font-semibold text-black mb-2">Gere e edite</h3>
-                <p className="text-zinc-700">Clique em "Ryte for me" e veja a mágica acontecer. Edite o texto gerado diretamente no editor rico da plataforma ou exporte.</p>
+                <p className="text-zinc-700">Clique em &quot;Ryte for me&quot; e veja a mágica acontecer. Edite o texto gerado diretamente no editor rico da plataforma ou exporte.</p>
               </div>
             </div>
           </div>

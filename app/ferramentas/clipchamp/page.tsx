@@ -120,7 +120,7 @@ export default function ClipchampPage() {
         {/* Introdução */}
         <div className="bg-white rounded-xl p-8 mb-10 border border-zinc-200 shadow">
           <p className="text-lg text-zinc-700 leading-relaxed mb-4">
-            O Clipchamp é o editor de vídeo oficial da Microsoft, projetado para democratizar a criação de conteúdo audiovisual. Diferente de editores profissionais complexos, ele aposta na facilidade de uso do "arrastar e soltar" combinada com poderosos recursos de Inteligência Artificial.
+            O Clipchamp é o editor de vídeo oficial da Microsoft, projetado para democratizar a criação de conteúdo audiovisual. Diferente de editores profissionais complexos, ele aposta na facilidade de uso do &quot;arrastar e soltar&quot; combinada com poderosos recursos de Inteligência Artificial.
           </p>
           <p className="text-lg text-zinc-700 leading-relaxed">
             Integrado ao Windows 11 e ao ecossistema Microsoft 365, ele permite criar vídeos para YouTube, TikTok, Instagram e apresentações corporativas em minutos, oferecendo desde legendas automáticas até narração por IA (Text-to-Speech) de alta qualidade.
@@ -175,7 +175,7 @@ export default function ClipchampPage() {
               </div>
               <div>
                 <h3 className="text-xl font-semibold text-black mb-2">Exporte e Compartilhe</h3>
-                <p className="text-zinc-700">Salve seu vídeo em 1080p (HD) gratuitamente sem marca d'água ou envie diretamente para o YouTube, TikTok e OneDrive.</p>
+                <p className="text-zinc-700">Salve seu vídeo em 1080p (HD) gratuitamente sem marca d&apos;água ou envie diretamente para o YouTube, TikTok e OneDrive.</p>
               </div>
             </div>
           </div>
@@ -219,7 +219,7 @@ export default function ClipchampPage() {
             </div>
             <div className="p-6 bg-white border border-zinc-200 rounded-xl shadow-sm">
               <h3 className="text-xl font-semibold text-black mb-3">Speaker Coach</h3>
-              <p className="text-zinc-700">Uma ferramenta de IA que analisa suas gravações de webcam e oferece feedback em tempo real sobre seu ritmo, pausas e palavras de preenchimento ("hum", "tipo").</p>
+              <p className="text-zinc-700">Uma ferramenta de IA que analisa suas gravações de webcam e oferece feedback em tempo real sobre seu ritmo, pausas e palavras de preenchimento (&quot;hum&quot;, &quot;tipo&quot;).</p>
             </div>
             <div className="p-6 bg-white border border-zinc-200 rounded-xl shadow-sm">
               <h3 className="text-xl font-semibold text-black mb-3">Auto Compose</h3>
@@ -340,7 +340,7 @@ export default function ClipchampPage() {
             O Clipchamp acertou em cheio ao equilibrar simplicidade e poder. Ao remover as barreiras técnicas da edição de vídeo e adicionar ferramentas mágicas de IA, ele permite que qualquer pessoa conte suas histórias visualmente com qualidade.
           </p>
           <p className="text-zinc-700 leading-relaxed">
-            Seja você um YouTuber aspirante ou alguém que só quer fazer um vídeo bonito para a família, o Clipchamp é provavelmente a melhor ferramenta gratuita "ponto de partida" disponível hoje.
+            Seja você um YouTuber aspirante ou alguém que só quer fazer um vídeo bonito para a família, o Clipchamp é provavelmente a melhor ferramenta gratuita &quot;ponto de partida&quot; disponível hoje.
           </p>
         </section>
 

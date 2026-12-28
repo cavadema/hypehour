@@ -134,7 +134,7 @@ export default function VidnozPage() {
                         Vidnoz é uma suíte de ferramentas de mídia com IA focada em vídeo. Seu principal produto é o Gerador de Vídeo com IA, que sincroniza perfeitamente o movimento labial (lip-sync) de avatares digitais com qualquer texto ou áudio que você fornecer.
                     </p>
                     <p className="text-zinc-700 leading-relaxed">
-                        Além dos avatares, a plataforma oferece clonagem de voz, "Talking Photo" (fazer fotos estáticas falarem), face swap e remoção de fundo, tudo acessível diretamente pelo navegador.
+                        Além dos avatares, a plataforma oferece clonagem de voz, &quot;Talking Photo&quot; (fazer fotos estáticas falarem), face swap e remoção de fundo, tudo acessível diretamente pelo navegador.
                     </p>
                 </section>
 
@@ -308,7 +308,7 @@ export default function VidnozPage() {
                                 </li>
                                 <li className="flex gap-2">
                                     <span className="text-zinc-700">✕</span>
-                                    <span className="text-zinc-700">Vlogs de estilo de vida "in loco"</span>
+                                    <span className="text-zinc-700">Vlogs de estilo de vida &quot;in loco&quot;</span>
                                 </li>
                                 <li className="flex gap-2">
                                     <span className="text-zinc-700">✕</span>
@@ -337,7 +337,7 @@ export default function VidnozPage() {
                 <section className="border-t border-zinc-200 pt-8">
                     <h2 className="text-2xl font-bold text-black mb-4">Conclusão</h2>
                     <p className="text-zinc-700 leading-relaxed mb-4">
-                        O Vidnoz AI é um divisor de águas para empresas e profissionais que precisam escalar sua produção de vídeo mas não têm orçamento para estúdios ou tempo para gravações. A qualidade dos avatares e a facilidade de uso o colocam como uma das principais opções no mercado de "AI Video Generation".
+                        O Vidnoz AI é um divisor de águas para empresas e profissionais que precisam escalar sua produção de vídeo mas não têm orçamento para estúdios ou tempo para gravações. A qualidade dos avatares e a facilidade de uso o colocam como uma das principais opções no mercado de &quot;AI Video Generation&quot;.
                     </p>
                     <p className="text-zinc-700 leading-relaxed">
                         Se você precisa comunicar, ensinar ou vender através de vídeo e quer agilidade, o Vidnoz é uma ferramenta indispensável no seu arsenal.

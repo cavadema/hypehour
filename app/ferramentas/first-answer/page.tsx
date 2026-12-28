@@ -130,10 +130,10 @@ export default function FirstAnswerPage() {
         <section className="mb-12">
           <h2 className="text-3xl font-bold text-black mb-4">O que é o First Answer?</h2>
           <p className="text-zinc-700 leading-relaxed mb-4">
-            First Answer AI é um hub de inteligência para visibilidade em IA. Ele rastreia interações reais dentro dos principais LLMs do mercado para identificar a frequência, o contexto e a autoridade com que uma marca é mencionada. É a ferramenta essencial para quem quer ganhar o 'Share of Voice' dentro das conversas geradas por inteligência artificial.
+            First Answer AI é um hub de inteligência para visibilidade em IA. Ele rastreia interações reais dentro dos principais LLMs do mercado para identificar a frequência, o contexto e a autoridade com que uma marca é mencionada. É a ferramenta essencial para quem quer ganhar o &apos;Share of Voice&apos; dentro das conversas geradas por inteligência artificial.
           </p>
           <p className="text-zinc-700 leading-relaxed mb-4">
-            Diferente do SEO que luta pelas primeiras posições da SERP, o First Answer luta para que você seja a base da conclusão da IA. Se um usuário pergunta 'Como resolver [Problema X]?', o First Answer ajuda sua marca a ser o exemplo usado pela IA para ilustrar a solução, gerando uma confiança e autoridade sem precedentes.
+            Diferente do SEO que luta pelas primeiras posições da SERP, o First Answer luta para que você seja a base da conclusão da IA. Se um usuário pergunta &apos;Como resolver [Problema X]?&apos;, o First Answer ajuda sua marca a ser o exemplo usado pela IA para ilustrar a solução, gerando uma confiança e autoridade sem precedentes.
           </p>
           <p className="text-zinc-700 leading-relaxed mb-4">
             Não basta apenas ser citado; é preciso ser citado de forma positiva. O First Answer analisa o tom das IA ao falar de você versus seus competidores, permitindo correções de narrativa rápidas e precisas através de ajustes no seu conteúdo público e fontes de autoridade.
@@ -159,7 +159,7 @@ export default function FirstAnswerPage() {
               </div>
               <div>
                 <h3 className="text-xl font-semibold text-black mb-2">Identificação de Competidores</h3>
-                <p className="text-zinc-700">Veja quais marcas estão sendo 'as queridinhas' das IAs e descubra quais fontes de informação elas estão explorando.</p>
+                <p className="text-zinc-700">Veja quais marcas estão sendo &apos;as queridinhas&apos; das IAs e descubra quais fontes de informação elas estão explorando.</p>
               </div>
             </div>
             <div className="flex gap-4">

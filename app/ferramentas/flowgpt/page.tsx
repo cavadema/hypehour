@@ -119,7 +119,7 @@ export default function FlowGPTPage() {
         {/* Introdução */}
         <div className="bg-white rounded-xl p-8 mb-10 border border-zinc-200 shadow">
           <p className="text-lg text-zinc-700 leading-relaxed mb-4">
-            O FlowGPT não é apenas mais uma ferramenta de chat; é o ponto de encontro da comunidade de inteligência artificial generativa. Imagine um "GitHub" para prompts de IA, onde os usuários podem criar, testar e compartilhar instruções complexas que extraem o máximo de modelos como ChatGPT, Claude e Gemini.
+            O FlowGPT não é apenas mais uma ferramenta de chat; é o ponto de encontro da comunidade de inteligência artificial generativa. Imagine um &quot;GitHub&quot; para prompts de IA, onde os usuários podem criar, testar e compartilhar instruções complexas que extraem o máximo de modelos como ChatGPT, Claude e Gemini.
           </p>
           <p className="text-lg text-zinc-700 leading-relaxed">
             Seu grande diferencial é o poder da curadoria comunitária. Através de rankings e competições, o FlowGPT filtra o que há de melhor em engenharia de prompt, oferecendo soluções prontas para marketing, programação, produtividade e entretenimento de forma acessível e organizada.
@@ -136,7 +136,7 @@ export default function FlowGPTPage() {
             Ao entrar na plataforma, você tem acesso a milhares de prompts organizados por categorias. Você pode simplesmente copiar esses prompts para usar onde desejar ou executá-los diretamente no FlowGPT, escolhendo qual modelo de IA deve processar aquela instrução. A plataforma remove a necessidade de ter múltiplas assinaturas pagas, permitindo acesso a modelos premium através de seu próprio sistema de créditos.
           </p>
           <p className="text-zinc-700 leading-relaxed mb-4">
-            Muitas pessoas acham que a IA é limitada, mas geralmente a limitação está na forma como o pedido é feito. O FlowGPT democratiza o "Prompt Engineering" (engenharia de prompt), permitindo que usuários comuns utilizem comandos sofisticados escritos por especialistas para obter resultados profissionais instantaneamente.
+            Muitas pessoas acham que a IA é limitada, mas geralmente a limitação está na forma como o pedido é feito. O FlowGPT democratiza o &quot;Prompt Engineering&quot; (engenharia de prompt), permitindo que usuários comuns utilizem comandos sofisticados escritos por especialistas para obter resultados profissionais instantaneamente.
           </p>
         </section>
 

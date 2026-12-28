@@ -119,7 +119,7 @@ export default function GranolaAiPage() {
                 {/* Introdução */}
                 <div className="bg-white rounded-xl p-8 mb-10 border border-zinc-200 shadow">
                     <p className="text-lg text-zinc-700 leading-relaxed mb-4">
-                        A **Granola AI** representa uma evolução no mercado de assistentes de reunião. Enquanto outros focam em robôs de gravação, a Granola se concentra em você. Ela atua como um bloco de notas 'copiloto' que transforma sua anotações simplificadas em atas de reunião ricas, profissionais e acionáveis.
+                        A **Granola AI** representa uma evolução no mercado de assistentes de reunião. Enquanto outros focam em robôs de gravação, a Granola se concentra em você. Ela atua como um bloco de notas &apos;copiloto&apos; que transforma sua anotações simplificadas em atas de reunião ricas, profissionais e acionáveis.
                     </p>
                     <p className="text-lg text-zinc-700 leading-relaxed">
                         Diferente de qualquer outra ferramenta, ela roda silenciosamente no seu desktop e entende o que você anota e o que está sendo falado. O resultado é um resumo que mantém seu tom de voz e foco pessoal, com a precisão dos modelos de linguagem de elite.
@@ -135,7 +135,7 @@ export default function GranolaAiPage() {
 
                     <h2 className="text-3xl font-bold text-black mb-4">Como a Granola ajuda em reuniões?</h2>
                     <p className="text-zinc-700 leading-relaxed mb-8">
-                        Ao contrário de apenas transcrever, a Granola busca o 'insight'. Ela entende itens de ação, decisões e detalhes técnicos discutidos. Para quem lidera reuniões, ela é a ponte para nunca mais perder tempo reescrevendo anotações após a chamada terminar.
+                        Ao contrário de apenas transcrever, a Granola busca o &apos;insight&apos;. Ela entende itens de ação, decisões e detalhes técnicos discutidos. Para quem lidera reuniões, ela é a ponte para nunca mais perder tempo reescrevendo anotações após a chamada terminar.
                     </p>
 
                     <h2 className="text-3xl font-bold text-black mb-4">O no-bot é o grande diferencial?</h2>

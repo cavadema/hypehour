@@ -130,13 +130,13 @@ export default function BrowserlessPage() {
         <section className="mb-12">
           <h2 className="text-3xl font-bold text-black mb-4">O que é o Browserless?</h2>
           <p className="text-zinc-700 leading-relaxed mb-4">
-            Browserless é uma plataforma de 'Browser-as-a-Service' (BaaS). Ela oferece instâncias de navegadores Chrome otimizadas e prontas para uso via nuvem ou auto-hospedagem (Docker). É a camada que conecta seu código de automação com a internet, lidando com toda a complexidade de hardware e sistema operacional nos bastidores.
+            Browserless é uma plataforma de &apos;Browser-as-a-Service&apos; (BaaS). Ela oferece instâncias de navegadores Chrome otimizadas e prontas para uso via nuvem ou auto-hospedagem (Docker). É a camada que conecta seu código de automação com a internet, lidando com toda a complexidade de hardware e sistema operacional nos bastidores.
           </p>
           <p className="text-zinc-700 leading-relaxed mb-4">
             O grande diferencial do Browserless é sua compatibilidade total. Você não precisa aprender uma nova linguagem ou API proprietária. Se o seu script roda localmente com Puppeteer ou Playwright, ele rodará no Browserless com uma simples mudança de URL. Isso permite uma migração instantânea de scripts locais para a escala global da nuvem.
           </p>
           <p className="text-zinc-700 leading-relaxed mb-4">
-            Diferente de rodar navegadores 'no escuro' em um servidor Linux, o Browserless oferece um debugger visual integrado. Você pode assistir à execução do robô em tempo real, ver onde ele trava e monitorar o consumo de CPU e memória de cada instância individualmente através de um painel administrativo intuitivo.
+            Diferente de rodar navegadores &apos;no escuro&apos; em um servidor Linux, o Browserless oferece um debugger visual integrado. Você pode assistir à execução do robô em tempo real, ver onde ele trava e monitorar o consumo de CPU e memória de cada instância individualmente através de um painel administrativo intuitivo.
           </p>
         </section>
 

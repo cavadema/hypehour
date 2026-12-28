@@ -112,7 +112,7 @@ export default function SidekickerPage() {
                     </div>
                     <div>
                         <h1 className="text-4xl font-bold text-black mb-2">Sidekicker AI</h1>
-                        <p className="text-lg text-zinc-700">O editor 'tudo-em-um' para conteúdos autênticos.</p>
+                        <p className="text-lg text-zinc-700">O editor &apos;tudo-em-um&apos; para conteúdos autênticos.</p>
                     </div>
                 </div>
 
@@ -135,7 +135,7 @@ export default function SidekickerPage() {
 
                     <h2 className="text-3xl font-bold text-black mb-4">Como o Sidekicker detecta e humaniza textos?</h2>
                     <p className="text-zinc-700 leading-relaxed mb-8">
-                        Ele utiliza modelos avançados de NLP (Processamento de Linguagem Natural) para analisar a 'perplexidade' e a 'variância' do texto — marcas registradas da IA. Ao humanizar, ele reestrutura frases e ajusta o vocabulário para imitar o estilo de escrita humano, mantendo o sentido original.
+                        Ele utiliza modelos avançados de NLP (Processamento de Linguagem Natural) para analisar a &apos;perplexidade&apos; e a &apos;variância&apos; do texto — marcas registradas da IA. Ao humanizar, ele reestrutura frases e ajusta o vocabulário para imitar o estilo de escrita humano, mantendo o sentido original.
                     </p>
 
                     <h2 className="text-3xl font-bold text-black mb-4">O Sidekicker AI é gratuito?</h2>
@@ -182,7 +182,7 @@ export default function SidekickerPage() {
                             </div>
                             <div>
                                 <h3 className="text-xl font-semibold text-black mb-2">Humanização Assistida</h3>
-                                <p className="text-zinc-700">Se o score de IA for alto, você pode usar o 'Humanizer' para reescrever trechos específicos, ajustando frases para soarem mais naturais.</p>
+                                <p className="text-zinc-700">Se o score de IA for alto, você pode usar o &apos;Humanizer&apos; para reescrever trechos específicos, ajustando frases para soarem mais naturais.</p>
                             </div>
                         </div>
                         <div className="flex gap-4">
@@ -245,11 +245,11 @@ export default function SidekickerPage() {
                         </div>
                         <div className="p-6 bg-white border border-zinc-200 rounded-xl shadow-sm">
                             <h3 className="text-xl font-semibold text-black mb-3">Modos de Escrita Customizáveis</h3>
-                            <p className="text-zinc-700">Não é apenas sobre 'humanizar', é sobre estilo. Escolha entre tons acadêmicos, criativos ou comerciais.</p>
+                            <p className="text-zinc-700">Não é apenas sobre &apos;humanizar&apos;, é sobre estilo. Escolha entre tons acadêmicos, criativos ou comerciais.</p>
                         </div>
                         <div className="p-6 bg-white border border-zinc-200 rounded-xl shadow-sm">
                             <h3 className="text-xl font-semibold text-black mb-3">Relatório de Probabilidade de IA</h3>
-                            <p className="text-zinc-700">Receba um score visual que indica exatamente quão 'artificial' seu texto parece para outros algoritmos.</p>
+                            <p className="text-zinc-700">Receba um score visual que indica exatamente quão &apos;artificial&apos; seu texto parece para outros algoritmos.</p>
                         </div>
                     </div>
                 </section>
@@ -361,7 +361,7 @@ export default function SidekickerPage() {
                         O Sidekicker AI é uma das ferramentas mais equilibradas para quem vive no limite entre a automação por IA e a necessidade de autenticidade humana. Ao combinar detecção, humanização e plágio no mesmo motor, ele economiza tempo e garante uma qualidade superior de entrega.
                     </p>
                     <p className="text-zinc-700 leading-relaxed">
-                        Embora seu modelo de assinatura exija um compromisso financeiro, o valor agregado para profissionais que dependem de conteúdo original e bem ranqueado é inegável. É, sem dúvida, um dos 'braços direitos' preferidos do criador de conteúdo moderno.
+                        Embora seu modelo de assinatura exija um compromisso financeiro, o valor agregado para profissionais que dependem de conteúdo original e bem ranqueado é inegável. É, sem dúvida, um dos &apos;braços direitos&apos; preferidos do criador de conteúdo moderno.
                     </p>
                 </section>
 

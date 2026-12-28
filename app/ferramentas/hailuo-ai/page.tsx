@@ -130,7 +130,7 @@ export default function HailuoAIPage() {
                 <section className="mb-12">
                     <h2 className="text-3xl font-bold text-black mb-4">O que é o Hailuo AI?</h2>
                     <p className="text-zinc-700 leading-relaxed mb-4">
-                        O Hailuo AI é uma plataforma de 'Text-to-Video' e 'Image-to-Video' que utiliza modelos de inteligência artificial generativa para criar conteúdo visual. Ao contrário de editores de vídeo tradicionais, aqui o conteúdo é criado do zero a partir de descrições em linguagem natural.
+                        O Hailuo AI é uma plataforma de &apos;Text-to-Video&apos; e &apos;Image-to-Video&apos; que utiliza modelos de inteligência artificial generativa para criar conteúdo visual. Ao contrário de editores de vídeo tradicionais, aqui o conteúdo é criado do zero a partir de descrições em linguagem natural.
                     </p>
                     <p className="text-zinc-700 leading-relaxed">
                         A plataforma é alimentada pelos modelos da MiniMax, conhecidos por sua precisão em detalhes como iluminação, texturas e continuidade de objetos, permitindo a criação de cenas complexas que parecem ter sido filmadas por câmeras reais.

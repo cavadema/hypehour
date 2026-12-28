@@ -119,7 +119,7 @@ export default function ExcelmaticPage() {
                 {/* Introdução */}
                 <div className="bg-white rounded-xl p-8 mb-10 border border-zinc-200 shadow">
                     <p className="text-lg text-zinc-700 leading-relaxed mb-4">
-                        O **Excelmatic AI** é uma revolução para quem lida com dados diariamente, seja você um analista financeiro veterano ou um estudante organizando sua primeira planilha. Ele atua como um 'copiloto' de dados que entende suas necessidades e as traduz para a linguagem técnica das planilhas em segundos.
+                        O **Excelmatic AI** é uma revolução para quem lida com dados diariamente, seja você um analista financeiro veterano ou um estudante organizando sua primeira planilha. Ele atua como um &apos;copiloto&apos; de dados que entende suas necessidades e as traduz para a linguagem técnica das planilhas em segundos.
                     </p>
                     <p className="text-lg text-zinc-700 leading-relaxed">
                         A plataforma vai muito além da simples geração de fórmulas. Ela integra visão computacional para converter imagens em tabelas, ferramentas de limpeza de dados para remover ruídos e um motor de análise que gera insights e visualizações automáticas, tornando o Excel dez vezes mais produtivo.
@@ -245,7 +245,7 @@ export default function ExcelmaticPage() {
                         </div>
                         <div className="p-6 bg-white border border-zinc-200 rounded-xl shadow-sm">
                             <h3 className="text-xl font-semibold text-black mb-3">Automated Data Cleaning</h3>
-                            <p className="text-zinc-700">Ferramentas inteligentes para tratar dados 'sujos', corrigindo inconsistências, formats e valores nulos via comandos de voz ou texto.</p>
+                            <p className="text-zinc-700">Ferramentas inteligentes para tratar dados &apos;sujos&apos;, corrigindo inconsistências, formats e valores nulos via comandos de voz ou texto.</p>
                         </div>
                         <div className="p-6 bg-white border border-zinc-200 rounded-xl shadow-sm">
                             <h3 className="text-xl font-semibold text-black mb-3">Erro Detector & Explainer</h3>

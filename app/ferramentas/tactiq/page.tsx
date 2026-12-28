@@ -123,7 +123,7 @@ export default function TactiqPage() {
                         O Tactiq é uma ferramenta de produtividade indispensável para quem passa muito tempo em reuniões. Ele transcreve automaticamente chamadas do Google Meet, Zoom e Microsoft Teams em tempo real, garantindo que você nunca mais perca um detalhe importante ou precise fazer anotações manuais frenéticas.
                     </p>
                     <p className="text-lg text-zinc-700 leading-relaxed">
-                        Usando a tecnologia da OpenAI (GPT), o Tactiq vai além da transcrição: ele identifica itens de ação, resume discussões, destaca decisões importantes e permite fazer perguntas ao "bot" sobre o que foi falado na reunião, transformando conversas em resultados práticos.
+                        Usando a tecnologia da OpenAI (GPT), o Tactiq vai além da transcrição: ele identifica itens de ação, resume discussões, destaca decisões importantes e permite fazer perguntas ao &quot;bot&quot; sobre o que foi falado na reunião, transformando conversas em resultados práticos.
                     </p>
                 </div>
 
@@ -215,7 +215,7 @@ export default function TactiqPage() {
                         </div>
                         <div className="p-6 bg-white border border-zinc-200 rounded-xl shadow-sm">
                             <h3 className="text-xl font-semibold text-black mb-3">AI Meeting Kits</h3>
-                            <p className="text-zinc-700">Kits de prompts predefinidos para gerar resumos específicos, como "Decisões de Design", "Update de Projeto" ou "Follow-up de Vendas".</p>
+                            <p className="text-zinc-700">Kits de prompts predefinidos para gerar resumos específicos, como &quot;Decisões de Design&quot;, &quot;Update de Projeto&quot; ou &quot;Follow-up de Vendas&quot;.</p>
                         </div>
                         <div className="p-6 bg-white border border-zinc-200 rounded-xl shadow-sm">
                             <h3 className="text-xl font-semibold text-black mb-3">Integrações poderosas</h3>
@@ -223,7 +223,7 @@ export default function TactiqPage() {
                         </div>
                         <div className="p-6 bg-white border border-zinc-200 rounded-xl shadow-sm">
                             <h3 className="text-xl font-semibold text-black mb-3">Ask AI (Chat com a reunião)</h3>
-                            <p className="text-zinc-700">Faça perguntas como "O que o João prometeu entregar?" ou "Quais foram os prazos definidos?" e a IA responde baseada na transcrição.</p>
+                            <p className="text-zinc-700">Faça perguntas como &quot;O que o João prometeu entregar?&quot; ou &quot;Quais foram os prazos definidos?&quot; e a IA responde baseada na transcrição.</p>
                         </div>
                         <div className="p-6 bg-white border border-zinc-200 rounded-xl shadow-sm">
                             <h3 className="text-xl font-semibold text-black mb-3">Suporte a múltiplos idiomas</h3>
@@ -337,7 +337,7 @@ export default function TactiqPage() {
                 <section className="border-t border-zinc-200 pt-8">
                     <h2 className="text-2xl font-bold text-black mb-4">Conclusão</h2>
                     <p className="text-zinc-700 leading-relaxed mb-4">
-                        O Tactiq é uma ferramenta essencial para a era do trabalho remoto e híbrido. Ele remove a carga cognitiva de ter que "lembrar e anotar" tudo, permitindo que você participe ativamente das discussões. A qualidade dos resumos e a facilidade de gerar ações pós-reunião pagam o investimento rapidamente em tempo economizado.
+                        O Tactiq é uma ferramenta essencial para a era do trabalho remoto e híbrido. Ele remove a carga cognitiva de ter que &quot;lembrar e anotar&quot; tudo, permitindo que você participe ativamente das discussões. A qualidade dos resumos e a facilidade de gerar ações pós-reunião pagam o investimento rapidamente em tempo economizado.
                     </p>
                     <p className="text-zinc-700 leading-relaxed">
                         Se você usa Google Meet, Zoom ou Teams regularmente, o Tactiq é uma daquelas ferramentas que você instala e se pergunta como viveu sem ela.

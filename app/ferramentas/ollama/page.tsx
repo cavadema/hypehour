@@ -156,7 +156,7 @@ export default function OllamaPage() {
               </div>
               <div>
                 <h3 className="text-xl font-semibold text-black mb-2">Pull de Modelos</h3>
-                <p className="text-zinc-700">Use comandos como "ollama run llama3" para baixar automaticamente os modelos da biblioteca oficial do Ollama.</p>
+                <p className="text-zinc-700">Use comandos como &quot;ollama run llama3&quot; para baixar automaticamente os modelos da biblioteca oficial do Ollama.</p>
               </div>
             </div>
             <div className="flex gap-4">
@@ -222,7 +222,7 @@ export default function OllamaPage() {
             </div>
             <div className="p-6 bg-white border border-zinc-200 rounded-xl shadow-sm">
               <h3 className="text-xl font-semibold text-black mb-3">Customização via Modelfile</h3>
-              <p className="text-zinc-700">Crie suas próprias variantes de modelos definindo a "System Prompt", parâmetros de temperatura e contexto em um arquivo simples.</p>
+              <p className="text-zinc-700">Crie suas próprias variantes de modelos definindo a &quot;System Prompt&quot;, parâmetros de temperatura e contexto em um arquivo simples.</p>
             </div>
             <div className="p-6 bg-white border border-zinc-200 rounded-xl shadow-sm">
               <h3 className="text-xl font-semibold text-black mb-3">Aceleração por GPU</h3>

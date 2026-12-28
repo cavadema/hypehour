@@ -119,7 +119,7 @@ export default function WritesonicPage() {
         {/* Introdução */}
         <div className="bg-white rounded-xl p-8 mb-10 border border-zinc-200 shadow">
           <p className="text-lg text-zinc-700 leading-relaxed mb-4">
-            O <strong>Writesonic</strong> consolidou-se em 2026 como a ferramenta mais completa para equipes que levam o SEO a sério. Não se trata apenas de "gerar texto", mas de criar uma infraestrutura de conteúdo inteligente que aprende com seu site, analisa a concorrência e garante que sua marca seja encontrada tanto no Google quanto nos novos assistentes de IA.
+            O <strong>Writesonic</strong> consolidou-se em 2026 como a ferramenta mais completa para equipes que levam o SEO a sério. Não se trata apenas de &quot;gerar texto&quot;, mas de criar uma infraestrutura de conteúdo inteligente que aprende com seu site, analisa a concorrência e garante que sua marca seja encontrada tanto no Google quanto nos novos assistentes de IA.
           </p>
           <p className="text-lg text-zinc-700 leading-relaxed">
             Com recursos que vão desde o <strong>AI Article Writer 6.0</strong> até o inovador rastreamento de visibilidade GEO, o Writesonic oferece a ponte perfeita entre a produção de alta escala e a precisão estratégica exigida pelo marketing moderno.
@@ -133,7 +133,7 @@ export default function WritesonicPage() {
             Writesonic é um ecossistema de conteúdo baseado em IA que integra as tecnologias mais avançadas (como GPT-4 e Claude) em ferramentas especializadas para diferentes necessidades de marketing. Ele combina escrita de blogs, criação de anúncios, chatbots de atendimento e automação de SEO em uma única interface intuitiva.
           </p>
           <p className="text-zinc-700 leading-relaxed mb-4">
-            O grande diferencial do Writesonic é sua "arquitetura focada em SEO". Suas ferramentas são treinadas para incorporar automaticamente palavras-chave semânticas, estruturas de cabeçalho otimizadas e dados factuais atualizados via integração em tempo real com o Google Search, evitando os problemas comuns de desatualização de outras IAs.
+            O grande diferencial do Writesonic é sua &quot;arquitetura focada em SEO&quot;. Suas ferramentas são treinadas para incorporar automaticamente palavras-chave semânticas, estruturas de cabeçalho otimizadas e dados factuais atualizados via integração em tempo real com o Google Search, evitando os problemas comuns de desatualização de outras IAs.
           </p>
           <p className="text-zinc-700 leading-relaxed mb-4">
             Além do SEO tradicional, o Writesonic introduziu ferramentas de <strong>Generative Engine Optimization (GEO)</strong>. Isso permite que marcas monitorem como estão sendo citadas em modelos como ChatGPT e Gemini, permitindo ajustes estratégicos no conteúdo para garantir maior autoridade nas respostas geradas por IA.

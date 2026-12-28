@@ -168,7 +168,7 @@ export default function InvideoPage() {
               </div>
               <div>
                 <h3 className="text-xl font-semibold text-black mb-2">Refinamento via Chat</h3>
-                <p className="text-zinc-700">Você pode pedir à IA para "mudar a música", "trocar o clip da cena 2" ou "deixar o vídeo mais engraçado" usando comandos de chat.</p>
+                <p className="text-zinc-700">Você pode pedir à IA para &quot;mudar a música&quot;, &quot;trocar o clip da cena 2&quot; ou &quot;deixar o vídeo mais engraçado&quot; usando comandos de chat.</p>
               </div>
             </div>
             <div className="flex gap-4">

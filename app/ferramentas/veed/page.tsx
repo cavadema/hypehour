@@ -133,7 +133,7 @@ export default function VeedPage() {
         <section className="mb-12">
           <h2 className="text-3xl font-bold text-black mb-4">O que é o VEED?</h2>
           <p className="text-zinc-700 leading-relaxed mb-4">
-            O VEED é um estúdio de criação de vídeo 'all-in-one'. Embora sua interface seja simples, ele por trás carrega ferramentas potentes de IA generativa e processamento de linguagem natural. Ele resolve o 'trabalho chato' da edição: remove silêncios, gera legendas perfeitas, traduz diálogos e até melhora a qualidade da voz de gravações caseiras.
+            O VEED é um estúdio de criação de vídeo &apos;all-in-one&apos;. Embora sua interface seja simples, ele por trás carrega ferramentas potentes de IA generativa e processamento de linguagem natural. Ele resolve o &apos;trabalho chato&apos; da edição: remove silêncios, gera legendas perfeitas, traduz diálogos e até melhora a qualidade da voz de gravações caseiras.
           </p>
           <p className="text-zinc-700 leading-relaxed">
             É a ferramenta de escolha para quem precisa de velocidade e consistência na criação de Shorts, Reels, vídeos de treinamento e webinars, oferecendo um equilíbrio perfeito entre facilidade de uso e funcionalidades avançadas.
@@ -159,7 +159,7 @@ export default function VeedPage() {
               </div>
               <div>
                 <h3 className="text-xl font-semibold text-black mb-2">Automatize com IA</h3>
-                <p className="text-zinc-700">Clique em 'Subtitles' para legendar automaticamente ou use o 'Clean Audio' para remover ruídos de fundo instantaneamente.</p>
+                <p className="text-zinc-700">Clique em &apos;Subtitles&apos; para legendar automaticamente ou use o &apos;Clean Audio&apos; para remover ruídos de fundo instantaneamente.</p>
               </div>
             </div>
             <div className="flex gap-4">

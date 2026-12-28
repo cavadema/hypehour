@@ -20,7 +20,7 @@ export default function ExpandableContent() {
                     <li className="flex gap-2"><span className="text-gray-900 font-bold">•</span><span><strong>Cobertura diária rápida:</strong> TLDR AI em inglês ou o Hypehour em português para um resumo de 5 minutos com os principais acontecimentos do mundo de IA — ideal para começar o dia informado.</span></li>
                     <li className="flex gap-2"><span className="text-gray-900 font-bold">•</span><span><strong>Análise técnica semanal:</strong> The Batch de Andrew Ng para perspectiva de um dos maiores especialistas em IA — equilibrando avanços técnicos, impactos práticos e visão de longo prazo.</span></li>
                     <li className="flex gap-2"><span className="text-gray-900 font-bold">•</span><span><strong>Estratégia de negócios:</strong> Stratechery ou Every para entender como IA está transformando modelos de negócio, setores específicos e criando oportunidades para empreendedores e executivos.</span></li>
-                    <li className="flex gap-2"><span className="text-gray-900 font-bold">•</span><span><strong>Novas ferramentas:</strong> There's An AI For That e The Rundown AI para descobrir as ferramentas mais novas e avaliações práticas antes de escolher o que testar.</span></li>
+                    <li className="flex gap-2"><span className="text-gray-900 font-bold">•</span><span><strong>Novas ferramentas:</strong> There&apos;s An AI For That e The Rundown AI para descobrir as ferramentas mais novas e avaliações práticas antes de escolher o que testar.</span></li>
                 </ul>
                 <p>Explore as newsletters de IA listadas abaixo e monte sua curadoria personalizada para se manter atualizado sem sobrecarga de informação.</p>
             </details>

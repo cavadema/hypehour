@@ -120,7 +120,7 @@ export default function SanaPage() {
                 {/* Introdução */}
                 <div className="bg-white rounded-xl p-8 mb-10 border border-zinc-200 shadow">
                     <p className="text-lg text-zinc-700 leading-relaxed mb-4">
-                        A Sana (anteriormente Sana Labs) é uma plataforma de inteligência artificial revolucionária projetada para organizar o caos de informações dentro das empresas. Ela atua como um "cérebro digital" que conecta todas as suas ferramentas (Slack, Drive, Notion, GitHub, etc.) e permite buscar, aprender e criar conteúdo a partir de um único lugar.
+                        A Sana (anteriormente Sana Labs) é uma plataforma de inteligência artificial revolucionária projetada para organizar o caos de informações dentro das empresas. Ela atua como um &quot;cérebro digital&quot; que conecta todas as suas ferramentas (Slack, Drive, Notion, GitHub, etc.) e permite buscar, aprender e criar conteúdo a partir de um único lugar.
                     </p>
                     <p className="text-lg text-zinc-700 leading-relaxed">
                         Diferente de wikis antigas ou LMSs travados, a Sana usa IA generativa de ponta para entender o contexto do seu trabalho, respondendo perguntas complexas com base nos documentos da sua empresa e automatizando a criação de treinamentos e onboarding.
@@ -131,7 +131,7 @@ export default function SanaPage() {
                 <section className="mb-12">
                     <h2 className="text-3xl font-bold text-black mb-4">O que é a Sana?</h2>
                     <p className="text-zinc-700 leading-relaxed mb-4">
-                        A Sana é um ecossistema de gestão do conhecimento impulsionado por IA. Ela resolve o problema do "conhecimento fragmentado" — onde informações cruciais estão espalhadas por dezenas de aplicativos diferentes, difíceis de encontrar.
+                        A Sana é um ecossistema de gestão do conhecimento impulsionado por IA. Ela resolve o problema do &quot;conhecimento fragmentado&quot; — onde informações cruciais estão espalhadas por dezenas de aplicativos diferentes, difíceis de encontrar.
                     </p>
                     <p className="text-zinc-700 leading-relaxed">
                         Ela combina três produtos principais em uma única plataforma:
@@ -172,7 +172,7 @@ export default function SanaPage() {
                             </div>
                             <div>
                                 <h3 className="text-xl font-semibold text-black mb-2">Pergunte e Crie</h3>
-                                <p className="text-zinc-700">Use a barra de busca para encontrar arquivos ou o chat para fazer perguntas ("Qual é a política de reembolso?"). A IA responde citando as fontes.</p>
+                                <p className="text-zinc-700">Use a barra de busca para encontrar arquivos ou o chat para fazer perguntas (&quot;Qual é a política de reembolso?&quot;). A IA responde citando as fontes.</p>
                             </div>
                         </div>
                         <div className="flex gap-4">
@@ -181,7 +181,7 @@ export default function SanaPage() {
                             </div>
                             <div>
                                 <h3 className="text-xl font-semibold text-black mb-2">Agentes em Ação</h3>
-                                <p className="text-zinc-700">Crie agentes que executam tarefas complexas, como "analisar este relatório de vendas e criar uma apresentação de slides resumida".</p>
+                                <p className="text-zinc-700">Crie agentes que executam tarefas complexas, como &quot;analisar este relatório de vendas e criar uma apresentação de slides resumida&quot;.</p>
                             </div>
                         </div>
                     </div>

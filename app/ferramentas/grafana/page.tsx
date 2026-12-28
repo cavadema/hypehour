@@ -326,7 +326,7 @@ export default function GrafanaPage() {
         <section className="border-t border-zinc-200 pt-8">
           <h2 className="text-2xl font-bold text-black mb-4">Conclusão</h2>
           <p className="text-zinc-700 leading-relaxed mb-4">
-            O Grafana deixou de ser apenas uma 'coleção de gráficos bonitos' para se tornar o cérebro da infraestrutura moderna. A integração de IA e Machine Learning não é um luxo, mas uma necessidade para lidar com a complexidade dos sistemas atuais e a explosão de dados de telemetria.
+            O Grafana deixou de ser apenas uma &apos;coleção de gráficos bonitos&apos; para se tornar o cérebro da infraestrutura moderna. A integração de IA e Machine Learning não é um luxo, mas uma necessidade para lidar com a complexidade dos sistemas atuais e a explosão de dados de telemetria.
           </p>
           <p className="text-zinc-700 leading-relaxed">
             Se a sua equipe gasta muito tempo investigando por que um sistema caiu ou tentando entender dashboards confusos, o Grafana Cloud AI é a ferramenta que trará a clareza e a automação necessárias para o seu dia a dia.

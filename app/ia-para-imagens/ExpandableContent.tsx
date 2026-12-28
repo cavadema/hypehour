@@ -7,7 +7,7 @@ export default function ExpandableContent() {
                     A <strong>geração de imagens com IA</strong> democratizou a criação visual de forma sem precedentes. Com ferramentas como <strong>Midjourney, DALL-E 3, Stable Diffusion e Adobe Firefly</strong>, qualquer pessoa pode criar imagens de qualidade profissional a partir de uma descrição em texto — sem precisar de habilidades técnicas de design, câmera fotográfica ou banco de imagens pago. O resultado é uma explosão de criatividade visual acessível a todos.
                 </p>
                 <p className="mb-4">
-                    Para designers, profissionais de marketing e criadores de conteúdo brasileiros, a <strong>IA para geração de imagens</strong> significa acelerar produção visual, reduzir custos com banco de imagens e criar conteúdo verdadeiramente único e personalizado para cada campanha. O domínio da arte de escrever bons prompts — a chamada "engenharia de prompt" — é a habilidade mais valorizada nesse novo cenário criativo.
+                    Para designers, profissionais de marketing e criadores de conteúdo brasileiros, a <strong>IA para geração de imagens</strong> significa acelerar produção visual, reduzir custos com banco de imagens e criar conteúdo verdadeiramente único e personalizado para cada campanha. O domínio da arte de escrever bons prompts — a chamada &quot;engenharia de prompt&quot; — é a habilidade mais valorizada nesse novo cenário criativo.
                 </p>
             </div>
             <details className="group">

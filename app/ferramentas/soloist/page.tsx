@@ -66,7 +66,7 @@ export default function SoloistPage() {
         </div>
         <section className="mb-12">
           <h2 className="text-3xl font-bold text-black mb-4">O que é o Soloist AI?</h2>
-          <p className="text-zinc-700 leading-relaxed mb-4">Soloist AI é um assistente de código com IA especializado em suportar desenvolvedores solo. O nome "soloist" — músico que toca sozinho — reflete a proposta: ser o parceiro técnico que permite que uma única pessoa construa com a velocidade e qualidade de uma equipe.</p>
+          <p className="text-zinc-700 leading-relaxed mb-4">Soloist AI é um assistente de código com IA especializado em suportar desenvolvedores solo. O nome &quot;soloist&quot; — músico que toca sozinho — reflete a proposta: ser o parceiro técnico que permite que uma única pessoa construa com a velocidade e qualidade de uma equipe.</p>
           <p className="text-zinc-700 leading-relaxed">Além de gerar código, entende o contexto do projeto para sugerir arquiteturas, identificar edge cases e ajudar a tomar decisões técnicas que normalmente beneficiariam de um code review.</p>
         </section>
         <section className="mb-12">

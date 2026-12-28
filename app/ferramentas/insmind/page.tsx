@@ -104,7 +104,7 @@ export default function InsMindPage() {
             insMind é uma plataforma web de edição de imagens com IA especializada no segmento de e-commerce. Diferente de editores genéricos, foi projetado especificamente para resolver os desafios de quem precisa fotografar produtos: fundo branco, cenários criativos, alta resolução e processamento de muitas imagens de uma vez.
           </p>
           <p className="text-zinc-700 leading-relaxed">
-            Com a geração de fundos por IA, você descreve em texto o ambiente desejado — "mesa de madeira com plantas ao fundo" — e a IA cria esse cenário em alta definição para o seu produto, sem precisar de um fotógrafo ou estúdio físico.
+            Com a geração de fundos por IA, você descreve em texto o ambiente desejado — &quot;mesa de madeira com plantas ao fundo&quot; — e a IA cria esse cenário em alta definição para o seu produto, sem precisar de um fotógrafo ou estúdio físico.
           </p>
         </section>
 

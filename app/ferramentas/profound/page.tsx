@@ -118,7 +118,7 @@ export default function ProfoundPage() {
         {/* Introdução */}
         <div className="bg-white rounded-xl p-8 mb-10 border border-zinc-200 shadow">
           <p className="text-lg text-zinc-700 leading-relaxed mb-4">
-            O <strong>Profound</strong> posiciona-se em 2026 como a plataforma de referência para empresas que buscam visibilidade total no novo ecossistema de busca por IA. Com um foco agressivo no mercado enterprise, a ferramenta vai além do SEO tradicional, oferecendo o que chamam de "marketing para Superinteligência".
+            O <strong>Profound</strong> posiciona-se em 2026 como a plataforma de referência para empresas que buscam visibilidade total no novo ecossistema de busca por IA. Com um foco agressivo no mercado enterprise, a ferramenta vai além do SEO tradicional, oferecendo o que chamam de &quot;marketing para Superinteligência&quot;.
           </p>
           <p className="text-lg text-zinc-700 leading-relaxed">
             Seja monitorando menções no Grok e Meta AI ou analisando como sua marca é recomendada em experiências de compra integradas (ChatGPT Shopping), o Profound fornece a segurança e os dados necessários para que grandes organizações não percam relevância na transição para a web generativa.
@@ -129,7 +129,7 @@ export default function ProfoundPage() {
         <section className="mb-12">
           <h2 className="text-3xl font-bold text-black mb-4">O que é o Profound?</h2>
           <p className="text-zinc-700 leading-relaxed mb-4">
-            Profound (tryprofound.com) é uma plataforma de monitoramento e otimização de IA (GEO/AEO) projetada para orquestrar a presença de uma marca em múltiplos agentes de IA. Diferente de ferramentas mais simples, o Profound oferece dashboards consolidados para CEOs e diretores de marketing acompanharem o "Sentiment Analysis" e o volume de citações em tempo real nos principais LLMs do mercado.
+            Profound (tryprofound.com) é uma plataforma de monitoramento e otimização de IA (GEO/AEO) projetada para orquestrar a presença de uma marca em múltiplos agentes de IA. Diferente de ferramentas mais simples, o Profound oferece dashboards consolidados para CEOs e diretores de marketing acompanharem o &quot;Sentiment Analysis&quot; e o volume de citações em tempo real nos principais LLMs do mercado.
           </p>
           <p className="text-zinc-700 leading-relaxed">
             Um dos maiores destaques é sua capacidade de monitorar modelos que muitas ferramentas ignoram, como o Grok (xAI) e a Meta AI, garantindo uma visão 360º de como a marca é discutida em redes sociais, chats de suporte e assistentes de voz integrados. Para o varejo, conta ainda com um módulo exclusivo de Shopping Analytics que revela como as IAs posicionam e classificam produtos nas recomendações de compra automatizadas.
@@ -173,7 +173,7 @@ export default function ProfoundPage() {
               </div>
               <div>
                 <h3 className="text-xl font-semibold text-black mb-2">Otimização de Conversão em IA</h3>
-                <p className="text-zinc-700">Acompanhe métricas de 'clicabilidade' e CTR dentro de citações de IA para converter buscas em vendas reais.</p>
+                <p className="text-zinc-700">Acompanhe métricas de &apos;clicabilidade&apos; e CTR dentro de citações de IA para converter buscas em vendas reais.</p>
               </div>
             </div>
           </div>
@@ -346,7 +346,7 @@ export default function ProfoundPage() {
             Em um mundo onde as decisões de consumo estão sendo delegadas a assistentes inteligentes, o Profound oferece a transparência necessária para que as marcas saibam exatamente onde estão e como estão sendo percebidas.
           </p>
           <p className="text-zinc-700 leading-relaxed">
-            Se para o SEO tradicional o Google era a única peça do quebra-cabeça, para o GEO o tabuleiro é muito maior. O Profound fornece os dados precisos para grandes marcas jogarem esse jogo em alto nível e garantirem seu espaço na 'preferência' das máquinas.
+            Se para o SEO tradicional o Google era a única peça do quebra-cabeça, para o GEO o tabuleiro é muito maior. O Profound fornece os dados precisos para grandes marcas jogarem esse jogo em alto nível e garantirem seu espaço na &apos;preferência&apos; das máquinas.
           </p>
         </section>
 

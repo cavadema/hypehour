@@ -119,7 +119,7 @@ export default function CursorPage() {
           </div>
           <div>
             <h1 className="text-4xl font-bold text-black mb-2">Cursor AI</h1>
-            <p className="text-lg text-zinc-700">O editor de código 'AI-first' que está mudando o desenvolvimento</p>
+            <p className="text-lg text-zinc-700">O editor de código &apos;AI-first&apos; que está mudando o desenvolvimento</p>
           </div>
         </div>
 
@@ -137,10 +137,10 @@ export default function CursorPage() {
         <section className="mb-12">
           <h2 className="text-3xl font-bold text-black mb-4">O que é o Cursor?</h2>
           <p className="text-zinc-700 leading-relaxed mb-4">
-            Technicamente, o Cursor é um 'fork' do Visual Studio Code. Isso significa que ele parece e funciona exatamente como o VS Code, suportando as mesmas extensões e atalhos, mas com uma camada profunda de inteligência artificial que entende não apenas o arquivo aberto, mas todo o seu contexto de projeto.
+            Technicamente, o Cursor é um &apos;fork&apos; do Visual Studio Code. Isso significa que ele parece e funciona exatamente como o VS Code, suportando as mesmas extensões e atalhos, mas com uma camada profunda de inteligência artificial que entende não apenas o arquivo aberto, mas todo o seu contexto de projeto.
           </p>
           <p className="text-zinc-700 leading-relaxed mb-4">
-            O grande trunfo do Cursor é o seu sistema de indexação. Ele 'lê' o seu projeto e cria um índice semântico. Quando você pergunta algo no chat, a IA sabe quais componentes chamam qual função, como o banco de dados está estruturado e quais são os tipos definidos, entregando respostas muito mais precisas que um assistente genérico.
+            O grande trunfo do Cursor é o seu sistema de indexação. Ele &apos;lê&apos; o seu projeto e cria um índice semântico. Quando você pergunta algo no chat, a IA sabe quais componentes chamam qual função, como o banco de dados está estruturado e quais são os tipos definidos, entregando respostas muito mais precisas que um assistente genérico.
           </p>
         </section>
 
@@ -291,7 +291,7 @@ export default function CursorPage() {
                 </li>
                 <li className="flex gap-2">
                   <span className="text-black">→</span>
-                  <span className="text-zinc-700">Founders e desenvolvedores solo que precisam 'fazer por três'</span>
+                  <span className="text-zinc-700">Founders e desenvolvedores solo que precisam &apos;fazer por três&apos;</span>
                 </li>
                 <li className="flex gap-2">
                   <span className="text-black">→</span>

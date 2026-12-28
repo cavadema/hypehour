@@ -143,7 +143,7 @@ export default function ShadcnCreatePage() {
         </section>
         <section className="border-t border-zinc-200 pt-8">
           <h2 className="text-2xl font-bold text-black mb-4">Conclusão</h2>
-          <p className="text-zinc-700 leading-relaxed mb-4">O shadcn/ui Create é a resposta natural para a pergunta que todo desenvolvedor que usa a biblioteca já se fez: "como gero um componente dessa biblioteca mais rápido?". Por ser parte do ecossistema oficial, o código gerado é de uma qualidade e consistência que ferramentas externas não conseguem replicar.</p>
+          <p className="text-zinc-700 leading-relaxed mb-4">O shadcn/ui Create é a resposta natural para a pergunta que todo desenvolvedor que usa a biblioteca já se fez: &quot;como gero um componente dessa biblioteca mais rápido?&quot;. Por ser parte do ecossistema oficial, o código gerado é de uma qualidade e consistência que ferramentas externas não conseguem replicar.</p>
           <p className="text-zinc-700 leading-relaxed">Para qualquer desenvolvedor que usa shadcn/ui em projetos Next.js, é uma ferramenta que elimina o trabalho repetitivo de criar componentes básicos e deixa mais tempo para o que realmente diferencia o produto.</p>
         </section>
         <FAQSection />

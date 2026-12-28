@@ -152,7 +152,7 @@ export default function VismePage() {
                 1
               </div>
               <div>
-                <h3 className="text-xl font-semibold text-black mb-2">Escolha o seu 'Prompt'</h3>
+                <h3 className="text-xl font-semibold text-black mb-2">Escolha o seu &apos;Prompt&apos;</h3>
                 <p className="text-zinc-700">Descreva o que sua apresentação deve conter, qual o objetivo e quem é o público.</p>
               </div>
             </div>
@@ -234,7 +234,7 @@ export default function VismePage() {
             </div>
             <div className="p-6 bg-white border border-zinc-200 rounded-xl shadow-sm">
               <h3 className="text-xl font-semibold text-black mb-3">Brand Kit Automatizado</h3>
-              <p className="text-zinc-700">O sistema 'Brand Wizard' configura sua marca na plataforma apenas lendo o URL do seu site corporativo.</p>
+              <p className="text-zinc-700">O sistema &apos;Brand Wizard&apos; configura sua marca na plataforma apenas lendo o URL do seu site corporativo.</p>
             </div>
             <div className="p-6 bg-white border border-zinc-200 rounded-xl shadow-sm">
               <h3 className="text-xl font-semibold text-black mb-3">Análise de Engajamento</h3>
@@ -322,7 +322,7 @@ export default function VismePage() {
                 </li>
                 <li className="flex gap-2">
                   <span className="text-zinc-700">✕</span>
-                  <span className="text-zinc-700">Pessoas que buscam uma solução 100% gratuita sem marca d'água</span>
+                  <span className="text-zinc-700">Pessoas que buscam uma solução 100% gratuita sem marca d&apos;água</span>
                 </li>
                 <li className="flex gap-2">
                   <span className="text-zinc-700">✕</span>

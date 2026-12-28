@@ -119,7 +119,7 @@ export default function WisprFlowPage() {
                 {/* Introdução */}
                 <div className="bg-white rounded-xl p-8 mb-10 border border-zinc-200 shadow">
                     <p className="text-lg text-zinc-700 leading-relaxed mb-4">
-                        O Wispr Flow é uma ferramenta de ditado revolucionária que usa inteligência artificial para permitir que você "escreva com a voz" em velocidade recorde. Diferente dos ditados antigos que erravam tudo, o Flow entende contexto, pontuação e até formatação, transformando pensamentos desorganizados em texto claro e polido.
+                        O Wispr Flow é uma ferramenta de ditado revolucionária que usa inteligência artificial para permitir que você &quot;escreva com a voz&quot; em velocidade recorde. Diferente dos ditados antigos que erravam tudo, o Flow entende contexto, pontuação e até formatação, transformando pensamentos desorganizados em texto claro e polido.
                     </p>
                     <p className="text-lg text-zinc-700 leading-relaxed">
                         Compatível com Mac e Windows, ele funciona sobre qualquer aplicativo — Slack, Notion, Email, VS Code — permitindo que você dite mensagens, e-mails ou documentos inteiros sem tocar no teclado.
@@ -133,7 +133,7 @@ export default function WisprFlowPage() {
                         Wispr Flow é um assistente de escrita por voz que elimina a fricção entre pensar e escrever. Ele usa modelos de linguagem avançados para transcrever sua fala com precisão quase humana, adaptando-se ao seu estilo e vocabulário.
                     </p>
                     <p className="text-zinc-700 leading-relaxed">
-                        Além de transcrever, o Flow atua como um editor inteligente: você pode dar comandos de voz para reescrever frases, mudar o tom (ex: "faça isso soar mais profissional") ou traduzir para outras línguas em tempo real.
+                        Além de transcrever, o Flow atua como um editor inteligente: você pode dar comandos de voz para reescrever frases, mudar o tom (ex: &quot;faça isso soar mais profissional&quot;) ou traduzir para outras línguas em tempo real.
                     </p>
                 </section>
 
@@ -156,7 +156,7 @@ export default function WisprFlowPage() {
                             </div>
                             <div>
                                 <h3 className="text-xl font-semibold text-black mb-2">Fale naturalmente</h3>
-                                <p className="text-zinc-700">Dite suas ideias sem se preocupar com "vírgulas" ou pausas perfeitas. Fale como se estivesse conversando.</p>
+                                <p className="text-zinc-700">Dite suas ideias sem se preocupar com &quot;vírgulas&quot; ou pausas perfeitas. Fale como se estivesse conversando.</p>
                             </div>
                         </div>
                         <div className="flex gap-4">
@@ -165,7 +165,7 @@ export default function WisprFlowPage() {
                             </div>
                             <div>
                                 <h3 className="text-xl font-semibold text-black mb-2">IA formata e transcreve</h3>
-                                <p className="text-zinc-700">O Flow processa sua fala, remove "uhms" e "ahns", adiciona pontuação correta e digita o texto instantaneamente.</p>
+                                <p className="text-zinc-700">O Flow processa sua fala, remove &quot;uhms&quot; e &quot;ahns&quot;, adiciona pontuação correta e digita o texto instantaneamente.</p>
                             </div>
                         </div>
                         <div className="flex gap-4">
@@ -174,7 +174,7 @@ export default function WisprFlowPage() {
                             </div>
                             <div>
                                 <h3 className="text-xl font-semibold text-black mb-2">Edite com a voz</h3>
-                                <p className="text-zinc-700">Selecione o texto e diga "transforme em uma lista" ou "traduza para inglês" para edições rápidas.</p>
+                                <p className="text-zinc-700">Selecione o texto e diga &quot;transforme em uma lista&quot; ou &quot;traduza para inglês&quot; para edições rápidas.</p>
                             </div>
                         </div>
                     </div>
@@ -214,7 +214,7 @@ export default function WisprFlowPage() {
                         </div>
                         <div className="p-6 bg-white border border-zinc-200 rounded-xl shadow-sm">
                             <h3 className="text-xl font-semibold text-black mb-3">Comandos de Voz (Command Mode)</h3>
-                            <p className="text-zinc-700">Aja como um diretor. Selecione um parágrafo e diga "resuma isso" ou "mude o tom para amigável" e a IA executa.</p>
+                            <p className="text-zinc-700">Aja como um diretor. Selecione um parágrafo e diga &quot;resuma isso&quot; ou &quot;mude o tom para amigável&quot; e a IA executa.</p>
                         </div>
                         <div className="p-6 bg-white border border-zinc-200 rounded-xl shadow-sm">
                             <h3 className="text-xl font-semibold text-black mb-3">Suporte Multilíngue (100+ idiomas)</h3>

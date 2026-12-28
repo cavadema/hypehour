@@ -7,7 +7,7 @@ export default function ExpandableContent() {
                     A <strong>IA para professores</strong> chegou para resolver um dos maiores gargalos da educação: o tempo que docentes gastam em tarefas administrativas e repetitivas em vez de ensinar. Com ferramentas como <strong>ChatGPT, Claude, Conker e NotebookLM</strong>, professores brasileiros criam planos de aula, elaboram avaliações, geram atividades diferenciadas e produzem materiais didáticos em uma fração do tempo — liberando energia para o que mais importa: a relação de ensino-aprendizagem.
                 </p>
                 <p className="mb-4">
-                    A questão não é mais "IA vai substituir professores?" — mas sim "como professores que usam IA vão superar os que não usam?" O educador que aprende a usar IA como assistente produz mais conteúdo de qualidade, oferece feedback mais personalizado e tem mais energia para inovar pedagogicamente. O desafio está em integrar eticamente, preparando os alunos para um mundo onde trabalhar com IA é habilidade fundamental.
+                    A questão não é mais &quot;IA vai substituir professores?&quot; — mas sim &quot;como professores que usam IA vão superar os que não usam?&quot; O educador que aprende a usar IA como assistente produz mais conteúdo de qualidade, oferece feedback mais personalizado e tem mais energia para inovar pedagogicamente. O desafio está em integrar eticamente, preparando os alunos para um mundo onde trabalhar com IA é habilidade fundamental.
                 </p>
             </div>
             <details className="group">

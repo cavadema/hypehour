@@ -136,7 +136,7 @@ export default function SmallpptPage() {
             A versatilidade é o ponto forte: você pode usar um tópico curto (prompt), importar documentos (Word, PDF), colar links de páginas da web (URL) ou até converter narrações em áudio diretamente para uma estrutura de apresentação organizada.
           </p>
           <p className="text-zinc-700 leading-relaxed mb-4">
-            O Smallppt adota o modelo freemium. No plano gratuito, você pode testar a ferramenta com um limite de 4 gerações de slides. Planos pagos liberam o uso ilimitado, acesso a modelos de IA superiores e a remoção de marcas d'água.
+            O Smallppt adota o modelo freemium. No plano gratuito, você pode testar a ferramenta com um limite de 4 gerações de slides. Planos pagos liberam o uso ilimitado, acesso a modelos de IA superiores e a remoção de marcas d&apos;água.
           </p>
           <p className="text-zinc-700 leading-relaxed">
             O Smallppt oferece uma opção rara no mercado de IA: o acesso vitalício. Através de um pagamento único, o usuário garante acesso permanente a todos os recursos premium da plataforma, sem a necessidade de assinaturas recorrentes mensais.
@@ -359,7 +359,7 @@ export default function SmallpptPage() {
         <section className="border-t border-zinc-200 pt-8">
           <h2 className="text-2xl font-bold text-black mb-4">Conclusão</h2>
           <p className="text-zinc-700 leading-relaxed mb-4">
-            O Smallppt AI é uma das ferramentas mais completas e versáteis para quem precisa ir além do simples 'texto para slide'. Ao aceitar múltiplos formatos de entrada e oferecer uma suíte de produtividade integrada, ele se torna uma 'central de comando' para qualquer comunicador moderno.
+            O Smallppt AI é uma das ferramentas mais completas e versáteis para quem precisa ir além do simples &apos;texto para slide&apos;. Ao aceitar múltiplos formatos de entrada e oferecer uma suíte de produtividade integrada, ele se torna uma &apos;central de comando&apos; para qualquer comunicador moderno.
           </p>
           <p className="text-zinc-700 leading-relaxed">
             Seja pelo raro plano vitalício ou pela facilidade de uso em português, o Smallppt é uma solução robusta que equilibra perfeitamente poder de processamento de IA com ferramentas práticas do dia a dia.

@@ -133,10 +133,10 @@ export default function BrowseAIPage() {
             Browse AI é uma plataforma de automação e Business Intelligence voltada para web data. Ela funciona como um gravador de ações: você abre o site desejado através da ferramenta, clica nos dados que quer extrair e o robô aprende o padrão. A partir daí, ele pode executar essa tarefa em escala, lidando com captchas, logins e proxies por você.
           </p>
           <p className="text-zinc-700 leading-relaxed mb-4">
-            O coração do Browse AI é seu gravador 'no-code'. Ele utiliza heurísticas avançadas para entender a estrutura das páginas. Se você clica em um preço, ele automaticamente identifica que se trata de uma lista de produtos e sugere extrair todos os itens similares da página, economizando horas de configuração manual.
+            O coração do Browse AI é seu gravador &apos;no-code&apos;. Ele utiliza heurísticas avançadas para entender a estrutura das páginas. Se você clica em um preço, ele automaticamente identifica que se trata de uma lista de produtos e sugere extrair todos os itens similares da página, economizando horas de configuração manual.
           </p>
           <p className="text-zinc-700 leading-relaxed mb-4">
-            Além da extração pontual, o Browse AI brilha no monitoramento. Você pode agendar robôs para 'vigiar' partes específicas de um site. Se um estoque de produto acaba ou o valor de uma ação muda, o robô detecta a diferença e dispara um alerta via e-mail ou Slack, ou integra o dado atualizado diretamente no seu banco de dados via Zapier.
+            Além da extração pontual, o Browse AI brilha no monitoramento. Você pode agendar robôs para &apos;vigiar&apos; partes específicas de um site. Se um estoque de produto acaba ou o valor de uma ação muda, o robô detecta a diferença e dispara um alerta via e-mail ou Slack, ou integra o dado atualizado diretamente no seu banco de dados via Zapier.
           </p>
         </section>
 
@@ -339,7 +339,7 @@ export default function BrowseAIPage() {
             O Browse AI não é apenas um luxo, mas uma necessidade estratégica para a era baseada em dados. Ignorar como os dados da web podem ser automatizados hoje é o mesmo que ignorar o Excel há décadas.
           </p>
           <p className="text-zinc-700 leading-relaxed">
-            Ao oferecer uma plataforma visual, rápida e integrada, o Browse AI capacita empresas de todos os tamanhos a saírem do 'trabalho manual' de copiar dados e garantirem insights competitivos em tempo real, moldando decisões de negócio mais inteligentes.
+            Ao oferecer uma plataforma visual, rápida e integrada, o Browse AI capacita empresas de todos os tamanhos a saírem do &apos;trabalho manual&apos; de copiar dados e garantirem insights competitivos em tempo real, moldando decisões de negócio mais inteligentes.
           </p>
         </section>
 

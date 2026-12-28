@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Script from "next/script";
 import Header from "./components/Header";
 import CookieBanner from "./components/CookieBanner";
 import { Geist, Geist_Mono } from "next/font/google";
@@ -118,14 +119,14 @@ export default function RootLayout({
   return (
     <html lang="pt-BR" suppressHydrationWarning>
       <head>
-        <script
+        <Script
           id="gtag-js"
-          async
           src="https://www.googletagmanager.com/gtag/js?id=G-NYLGH2XQES"
+          strategy="afterInteractive"
         />
-        <script
+        <Script
           id="gtag-init"
-          suppressHydrationWarning
+          strategy="afterInteractive"
           dangerouslySetInnerHTML={{
             __html: `window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-NYLGH2XQES');`,
           }}

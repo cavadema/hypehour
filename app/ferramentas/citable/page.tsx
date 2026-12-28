@@ -66,7 +66,7 @@ export default function CitablePage() {
         </div>
         <section className="mb-12">
           <h2 className="text-3xl font-bold text-black mb-4">O que é o Citable?</h2>
-          <p className="text-zinc-700 leading-relaxed mb-4">Citable representa uma nova categoria de marketing: o GEO (Generative Engine Optimization) ou simplesmente "AI PR". Enquanto o SEO otimiza conteúdos para aparecer nos resultados do Google, o Citable otimiza para aparecer nas respostas geradas por IA — um canal que está crescendo exponencialmente.</p>
+          <p className="text-zinc-700 leading-relaxed mb-4">Citable representa uma nova categoria de marketing: o GEO (Generative Engine Optimization) ou simplesmente &quot;AI PR&quot;. Enquanto o SEO otimiza conteúdos para aparecer nos resultados do Google, o Citable otimiza para aparecer nas respostas geradas por IA — um canal que está crescendo exponencialmente.</p>
           <p className="text-zinc-700 leading-relaxed">A plataforma analisa como os assistentes de IA percebem sua marca, identifica oportunidades de aumento de visibilidade e fornece estratégias para que seu conteúdo seja selecionado como referência nas respostas dos modelos.</p>
         </section>
         <section className="mb-12">

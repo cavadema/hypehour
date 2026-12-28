@@ -17,7 +17,7 @@ export default function ExpandableContent() {
                 </summary>
                 <h2 className="font-semibold text-lg mb-3 text-gray-900 mt-4">Por que usar IA para Analisar seus Dados</h2>
                 <ul className="space-y-3 mb-4">
-                    <li className="flex gap-2"><span className="text-gray-900 font-bold">•</span><span><strong>Análise conversacional:</strong> Pergunte "qual produto mais vendeu em março?" e receba a resposta em segundos, com gráfico incluído.</span></li>
+                    <li className="flex gap-2"><span className="text-gray-900 font-bold">•</span><span><strong>Análise conversacional:</strong> Pergunte &quot;qual produto mais vendeu em março?&quot; e receba a resposta em segundos, com gráfico incluído.</span></li>
                     <li className="flex gap-2"><span className="text-gray-900 font-bold">•</span><span><strong>Detecção automática de padrões:</strong> A IA identifica correlações e anomalias que levariam dias para um analista humano encontrar manualmente.</span></li>
                     <li className="flex gap-2"><span className="text-gray-900 font-bold">•</span><span><strong>Previsões e projeções:</strong> Modelos preditivos estimam vendas, churn de clientes e demanda futura com base no histórico da sua empresa.</span></li>
                     <li className="flex gap-2"><span className="text-gray-900 font-bold">•</span><span><strong>Limpeza e preparação automática:</strong> A IA identifica e corrige inconsistências nos dados, economizando horas de trabalho manual de ETL.</span></li>

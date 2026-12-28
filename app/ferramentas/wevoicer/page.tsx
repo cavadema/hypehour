@@ -133,7 +133,7 @@ export default function WeVoicerPage() {
         <section className="mb-12">
           <h2 className="text-3xl font-bold text-black mb-4">O que é o WeVoicer?</h2>
           <p className="text-zinc-700 leading-relaxed mb-4">
-            O WeVoicer é um motor de Text-to-Speech (TTS) especializado em 'Vozes Humanas de IA'. Ele se diferencia de geradores de voz antigos por captar o ritmo da respiração rítmica e a entonação correta de frases complexas, evitando aquele tom metálico e robótico que muitas plataformas gratuitas ainda possuem.
+            O WeVoicer é um motor de Text-to-Speech (TTS) especializado em &apos;Vozes Humanas de IA&apos;. Ele se diferencia de geradores de voz antigos por captar o ritmo da respiração rítmica e a entonação correta de frases complexas, evitando aquele tom metálico e robótico que muitas plataformas gratuitas ainda possuem.
           </p>
           <p className="text-zinc-700 leading-relaxed">
             A plataforma é amplamente utilizada para criar dublagens rápidas, converter artigos em áudio para acessibilidade e gerar conteúdos dinâmicos para plataformas como YouTube, Instagram e TikTok, onde a qualidade do áudio é fundamental para a retenção do público.
@@ -278,7 +278,7 @@ export default function WeVoicerPage() {
               <ul className="space-y-2">
                 <li className="flex gap-2">
                   <span className="text-black">→</span>
-                  <span className="text-zinc-700">Canais de 'Vaca Caçadora' (Canais Dark) no YouTube</span>
+                  <span className="text-zinc-700">Canais de &apos;Vaca Caçadora&apos; (Canais Dark) no YouTube</span>
                 </li>
                 <li className="flex gap-2">
                   <span className="text-black">→</span>

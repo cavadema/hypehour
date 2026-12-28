@@ -122,7 +122,7 @@ export default function GammaPage() {
             O Gamma é uma das ferramentas de IA mais disruptivas no mercado de produtividade. Diferente do PowerPoint ou Google Slides, que exigem que você comece com uma tela em branco e formate cada elemento, o Gamma utiliza inteligência artificial generativa para criar uma estrutura completa (incluindo texto, layout e imagens) a partir de uma ideia ou prompt.
           </p>
           <p className="text-lg text-zinc-700 leading-relaxed">
-            Seu foco principal é a agilidade e o design moderno. Ele não cria apenas "slides" tradicionais; ele utiliza o conceito de "cartões" (cards) que se adaptam automaticamente a qualquer tela, tornando suas apresentações muito mais fluidas e interativas.
+            Seu foco principal é a agilidade e o design moderno. Ele não cria apenas &quot;slides&quot; tradicionais; ele utiliza o conceito de &quot;cartões&quot; (cards) que se adaptam automaticamente a qualquer tela, tornando suas apresentações muito mais fluidas e interativas.
           </p>
         </div>
 
@@ -171,7 +171,7 @@ export default function GammaPage() {
               </div>
               <div>
                 <h3 className="text-xl font-semibold text-black mb-2">Geração e Ajustes</h3>
-                <p className="text-zinc-700">A IA gera os slides em segundos. Use o chat lateral para pedir alterações ("mude este tema para azul", "adicione mais imagens").</p>
+                <p className="text-zinc-700">A IA gera os slides em segundos. Use o chat lateral para pedir alterações (&quot;mude este tema para azul&quot;, &quot;adicione mais imagens&quot;).</p>
               </div>
             </div>
             <div className="flex gap-4">

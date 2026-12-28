@@ -225,7 +225,7 @@ export default function TemsoPage() {
             </div>
             <div className="p-6 bg-white border border-zinc-200 rounded-xl shadow-sm">
               <h3 className="text-xl font-semibold text-black mb-3">Narrative Insights</h3>
-              <p className="text-zinc-700">Entenda a 'personalidade' que as IAs atribuem à sua marca, permitindo ajustes de branding mais precisos.</p>
+              <p className="text-zinc-700">Entenda a &apos;personalidade&apos; que as IAs atribuem à sua marca, permitindo ajustes de branding mais precisos.</p>
             </div>
             <div className="p-6 bg-white border border-zinc-200 rounded-xl shadow-sm">
               <h3 className="text-xl font-semibold text-black mb-3">Conversational Reporting</h3>
@@ -317,7 +317,7 @@ export default function TemsoPage() {
 
         {/* CTA */}
         <section className="bg-black rounded-xl p-10 text-white text-center mb-12 shadow-lg">
-          <h2 className="text-3xl font-bold mb-4">Sua marca no centro das IA's</h2>
+          <h2 className="text-3xl font-bold mb-4">Sua marca no centro das IA&apos;s</h2>
           <p className="text-lg mb-6 text-zinc-300">Monitore sua visibilidade no ChatGPT e domine o futuro da busca com o Temso</p>
           <a
             href="https://www.temso.ai"
@@ -336,7 +336,7 @@ export default function TemsoPage() {
             O Temso não é apenas um luxo, mas uma necessidade estratégica para a era da inteligência artificial. Ignorar como sua marca é percebida pelos grandes modelos de linguagem hoje é o mesmo que ignorar o Google há 20 anos.
           </p>
           <p className="text-zinc-700 leading-relaxed">
-            Ao oferecer dados concretos sobre AEO e GEO, o Temso capacita equipes de marketing a saírem do 'escuro' e garantirem seu espaço como a solução preferida das inteligências artificiais que moldam as decisões de compra modernas.
+            Ao oferecer dados concretos sobre AEO e GEO, o Temso capacita equipes de marketing a saírem do &apos;escuro&apos; e garantirem seu espaço como a solução preferida das inteligências artificiais que moldam as decisões de compra modernas.
           </p>
         </section>
 

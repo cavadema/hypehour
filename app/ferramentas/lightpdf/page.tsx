@@ -131,7 +131,7 @@ export default function LightPDFPage() {
                 <section className="mb-12">
                     <h2 className="text-3xl font-bold text-black mb-4">O que é o LightPDF?</h2>
                     <p className="text-zinc-700 leading-relaxed mb-4">
-                        LightPDF é uma plataforma "tudo em um" para gestão de documentos PDF. Ele combina as funções tradicionais de edição e conversão de PDFs com recursos modernos de IA generativa. Isso permite não apenas manipular o formato do arquivo, mas também interagir com o conteúdo: fazer perguntas, pedir resumos e extrair dados automaticamente.
+                        LightPDF é uma plataforma &quot;tudo em um&quot; para gestão de documentos PDF. Ele combina as funções tradicionais de edição e conversão de PDFs com recursos modernos de IA generativa. Isso permite não apenas manipular o formato do arquivo, mas também interagir com o conteúdo: fazer perguntas, pedir resumos e extrair dados automaticamente.
                     </p>
                     <p className="text-zinc-700 leading-relaxed">
                         Disponível como serviço online (Web), software para PC e aplicativo móvel, ele garante que você possa trabalhar com seus documentos em qualquer lugar, com sincronização na nuvem.

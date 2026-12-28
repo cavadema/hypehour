@@ -61,12 +61,12 @@ export default function ClawSyndicatePage() {
           </div>
         </div>
         <div className="bg-white rounded-xl p-8 mb-10 border border-zinc-200 shadow">
-          <p className="text-lg text-zinc-700 leading-relaxed mb-4">O Claw Syndicate é uma plataforma de orquestração multi-agente que permite criar equipes de agentes de IA especializados. Cada agente do "sindicato" tem papel e conhecimento definidos, e eles colaboram entre si para executar tarefas que nenhum agente isolado conseguiria com a mesma eficiência.</p>
+          <p className="text-lg text-zinc-700 leading-relaxed mb-4">O Claw Syndicate é uma plataforma de orquestração multi-agente que permite criar equipes de agentes de IA especializados. Cada agente do &quot;sindicato&quot; tem papel e conhecimento definidos, e eles colaboram entre si para executar tarefas que nenhum agente isolado conseguiria com a mesma eficiência.</p>
           <p className="text-lg text-zinc-700 leading-relaxed">Ideal para organizações que precisam automatizar processos que envolvem múltiplas especialidades — como pesquisa, análise, geração de conteúdo e validação — em um único fluxo coordenado.</p>
         </div>
         <section className="mb-12">
           <h2 className="text-3xl font-bold text-black mb-4">O que é o Claw Syndicate?</h2>
-          <p className="text-zinc-700 leading-relaxed mb-4">Claw Syndicate traz o conceito de "sindicato" para agentes de IA: em vez de um único agente generalista, você compõe um grupo de agentes especializados onde cada um domina uma função específica. Um agente pesquisa, outro analisa, outro escreve, outro revisa — e o orquestrador coordena o fluxo entre eles.</p>
+          <p className="text-zinc-700 leading-relaxed mb-4">Claw Syndicate traz o conceito de &quot;sindicato&quot; para agentes de IA: em vez de um único agente generalista, você compõe um grupo de agentes especializados onde cada um domina uma função específica. Um agente pesquisa, outro analisa, outro escreve, outro revisa — e o orquestrador coordena o fluxo entre eles.</p>
           <p className="text-zinc-700 leading-relaxed">Esse modelo multi-agente produz resultados de qualidade superior para tarefas complexas, pois cada passo é executado por um agente otimizado para aquela função específica.</p>
         </section>
         <section className="mb-12">

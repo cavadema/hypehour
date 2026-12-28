@@ -113,7 +113,7 @@ export default function CollovAIPage() {
             Collov AI é uma plataforma americana de design de interiores impulsionada por IA que conecta geração de imagens com comércio de produtos de decoração. O sistema analisa fotos de ambientes reais, aplica estilos decorativos escolhidos pelo usuário e gera versões redesenhadas do espaço mantendo a estrutura arquitetônica original.
           </p>
           <p className="text-zinc-700 leading-relaxed">
-            O diferencial competitivo está na ponte entre inspiração e execução: os produtos que aparecem nos renders gerados pela IA são reais, disponíveis em lojas parceiras, com preços e links de compra — eliminando o gap entre "quero esse visual" e "onde compro esses móveis".
+            O diferencial competitivo está na ponte entre inspiração e execução: os produtos que aparecem nos renders gerados pela IA são reais, disponíveis em lojas parceiras, com preços e links de compra — eliminando o gap entre &quot;quero esse visual&quot; e &quot;onde compro esses móveis&quot;.
           </p>
         </section>
 
@@ -280,7 +280,7 @@ export default function CollovAIPage() {
         <section className="border-t border-zinc-200 pt-8">
           <h2 className="text-2xl font-bold text-black mb-4">Conclusão</h2>
           <p className="text-zinc-700 leading-relaxed mb-4">
-            O Collov AI resolve um problema real de quem quer decorar ou reformar: a distância entre a inspiração visual e a execução prática. Ao integrar produtos reais aos renders gerados por IA, a plataforma transforma o processo de "gostei desse visual" em "posso comprar esses itens agora".
+            O Collov AI resolve um problema real de quem quer decorar ou reformar: a distância entre a inspiração visual e a execução prática. Ao integrar produtos reais aos renders gerados por IA, a plataforma transforma o processo de &quot;gostei desse visual&quot; em &quot;posso comprar esses itens agora&quot;.
           </p>
           <p className="text-zinc-700 leading-relaxed">
             Para o mercado imobiliário, é uma ferramenta poderosa de home staging virtual. Para designers, acelera a apresentação de conceitos. E para quem está decorando a própria casa, simplifica toda a jornada — da inspiração à compra.

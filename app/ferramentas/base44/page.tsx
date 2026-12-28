@@ -213,7 +213,7 @@ export default function Base44Page() {
 
         <section className="border-t border-zinc-200 pt-8">
           <h2 className="text-2xl font-bold text-black mb-4">Conclusão</h2>
-          <p className="text-zinc-700 leading-relaxed mb-4">O Base44 representa o que há de mais avançado em vibe coding: não para na interface. Ao entregar o stack completo com backend real, banco de dados e autenticação, a plataforma elimina o gap entre "ideia" e "produto funcional" de forma mais completa do que a maioria dos concorrentes.</p>
+          <p className="text-zinc-700 leading-relaxed mb-4">O Base44 representa o que há de mais avançado em vibe coding: não para na interface. Ao entregar o stack completo com backend real, banco de dados e autenticação, a plataforma elimina o gap entre &quot;ideia&quot; e &quot;produto funcional&quot; de forma mais completa do que a maioria dos concorrentes.</p>
           <p className="text-zinc-700 leading-relaxed">Para quem quer criar uma ferramenta interna, validar um MVP ou construir um produto simples sem equipe técnica, o Base44 é um dos caminhos mais diretos da descrição à aplicação em produção.</p>
         </section>
 

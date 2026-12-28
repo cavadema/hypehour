@@ -119,7 +119,7 @@ export default function OpusClipPage() {
         {/* Introdução */}
         <div className="bg-white rounded-xl p-8 mb-10 border border-zinc-200 shadow">
           <p className="text-lg text-zinc-700 leading-relaxed mb-4">
-            O Opus Clip é uma ferramenta de IA generativa focada em aumentar a produtividade de produtores de conteúdo e marcas que utilizam vídeos longos (como podcasts, entrevistas e vlogs). Através de algoritmos avançados, ele "assiste" ao vídeo completo, identifica os momentos com maior potencial de viralização e os transforma em clipes curtos perfeitamente editados para redes sociais.
+            O Opus Clip é uma ferramenta de IA generativa focada em aumentar a produtividade de produtores de conteúdo e marcas que utilizam vídeos longos (como podcasts, entrevistas e vlogs). Através de algoritmos avançados, ele &quot;assiste&quot; ao vídeo completo, identifica os momentos com maior potencial de viralização e os transforma em clipes curtos perfeitamente editados para redes sociais.
           </p>
           <p className="text-lg text-zinc-700 leading-relaxed">
             Em vez de gastar horas editando manualmente, o Opus Clip faz o trabalho pesado de corte, reframe (ajuste de tela), legendagem dinâmica e até adição de B-rolls, permitindo que você publique conteúdo diário em poucos minutos.
@@ -130,13 +130,13 @@ export default function OpusClipPage() {
         <section className="mb-12">
           <h2 className="text-3xl font-bold text-black mb-4">O que é o Opus Clip?</h2>
           <p className="text-zinc-700 leading-relaxed mb-4">
-            Opus Clip é uma plataforma baseada em nuvem que automatiza a criação de shorts, reels e tiktoks. Sua grande inovação está no "Virality Score", um sistema que prevê quais trechos do seu vídeo terão melhor performance nas redes, ajudando você a focar no que realmente engaja.
+            Opus Clip é uma plataforma baseada em nuvem que automatiza a criação de shorts, reels e tiktoks. Sua grande inovação está no &quot;Virality Score&quot;, um sistema que prevê quais trechos do seu vídeo terão melhor performance nas redes, ajudando você a focar no que realmente engaja.
           </p>
           <p className="text-zinc-700 leading-relaxed mb-4">
             Basta colar o link de um vídeo do YouTube (ou fazer upload do arquivo) e a IA processa o conteúdo instantaneamente. Ela detecta quem está falando, centraliza o rosto no formato vertical, remove silêncios desnecessários e gera legendas animadas com alta precisão.
           </p>
           <p className="text-zinc-700 leading-relaxed mb-4">
-            Existe um plano gratuito que oferece 60 minutos de processamento mensal. Para recursos profissionais, como exportação em HD sem marca d'água e integração com XML para Adobe Premiere, o plano Pro é altamente recomendado.
+            Existe um plano gratuito que oferece 60 minutos de processamento mensal. Para recursos profissionais, como exportação em HD sem marca d&apos;água e integração com XML para Adobe Premiere, o plano Pro é altamente recomendado.
           </p>
           <p className="text-zinc-700 leading-relaxed mb-4">
             A ferramenta possui suporte total ao português brasileiro e português de Portugal, detectando automaticamente o idioma e criando legendas perfeitas.
@@ -353,7 +353,7 @@ export default function OpusClipPage() {
             O Opus Clip consolidou-se como a ferramenta indispensável para quem deseja dominar os Shorts e Reels. Ao unir tecnologia de entendimento de contexto com design automatizado, ele remove a maior barreira de entrada para novos criadores: o tempo de edição.
           </p>
           <p className="text-zinc-700 leading-relaxed">
-            Se você tem conteúdo longo "parado" no seu canal, o Opus Clip é a chave para dar uma nova vida a esse material e atrair uma audiência massiva através do formato curto.
+            Se você tem conteúdo longo &quot;parado&quot; no seu canal, o Opus Clip é a chave para dar uma nova vida a esse material e atrair uma audiência massiva através do formato curto.
           </p>
         </section>
 

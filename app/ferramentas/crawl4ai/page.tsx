@@ -130,13 +130,13 @@ export default function Crawl4AIPage() {
         <section className="mb-12">
           <h2 className="text-3xl font-bold text-black mb-4">O que é o Crawl4AI?</h2>
           <p className="text-zinc-700 leading-relaxed mb-4">
-            Crawl4AI é um framework de crawling focado em aplicações de inteligência artificial. Ele foi desenhado para resolver o problema da 'internet barulhenta', transformando páginas web complexas e dinâmicas em texto estruturado e limpo. Por ser open-source, ele oferece uma flexibilidade sem precedentes para customização de headers, proxies e comportamentos de navegação.
+            Crawl4AI é um framework de crawling focado em aplicações de inteligência artificial. Ele foi desenhado para resolver o problema da &apos;internet barulhenta&apos;, transformando páginas web complexas e dinâmicas em texto estruturado e limpo. Por ser open-source, ele oferece uma flexibilidade sem precedentes para customização de headers, proxies e comportamentos de navegação.
           </p>
           <p className="text-zinc-700 leading-relaxed mb-4">
             Enquanto ferramentas tradicionais sofrem para escalar, o Crawl4AI é construído sobre bases assíncronas. Ele pode gerenciar centenas de conexões simultâneas e renderizar JavaScript de forma eficiente, permitindo que você construa bases de dados imensas para treinamento de modelos ou busca semântica em questão de horas.
           </p>
           <p className="text-zinc-700 leading-relaxed mb-4">
-            Uma das funcionalidades mais elogiadas é o 'Fit Markdown'. O Crawl4AI não apenas converte tags HTML, ele analisa a estrutura da página para garantir que o Markdown gerado contenha apenas o conteúdo central. Isso resulta em chunks de texto mais coesos e economiza milhares de tokens ao enviar o contexto para o GPT-4 ou Claude.
+            Uma das funcionalidades mais elogiadas é o &apos;Fit Markdown&apos;. O Crawl4AI não apenas converte tags HTML, ele analisa a estrutura da página para garantir que o Markdown gerado contenha apenas o conteúdo central. Isso resulta em chunks de texto mais coesos e economiza milhares de tokens ao enviar o contexto para o GPT-4 ou Claude.
           </p>
         </section>
 

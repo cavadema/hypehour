@@ -120,7 +120,7 @@ export default function ChatPDFPage() {
                 {/* Introdução */}
                 <div className="bg-white rounded-xl p-8 mb-10 border border-zinc-200 shadow">
                     <p className="text-lg text-zinc-700 leading-relaxed mb-4">
-                        O ChatPDF é uma ferramenta revolucionária que transforma a maneira como interagimos com documentos PDF. Imagine poder "conversar" com um livro, artigo acadêmico, manual técnico ou contrato legal como se ele fosse uma pessoa capaz de responder a qualquer pergunta sobre seu conteúdo.
+                        O ChatPDF é uma ferramenta revolucionária que transforma a maneira como interagimos com documentos PDF. Imagine poder &quot;conversar&quot; com um livro, artigo acadêmico, manual técnico ou contrato legal como se ele fosse uma pessoa capaz de responder a qualquer pergunta sobre seu conteúdo.
                     </p>
                     <p className="text-lg text-zinc-700 leading-relaxed">
                         Utilizando modelos avançados de linguagem (como o ChatGPT), o ChatPDF analisa o documento em segundos e permite que você extraia resumos, encontre informações específicas e esclareça dúvidas sem precisar ler centenas de páginas manualmente.
@@ -131,7 +131,7 @@ export default function ChatPDFPage() {
                 <section className="mb-12">
                     <h2 className="text-3xl font-bold text-black mb-4">O que é o ChatPDF?</h2>
                     <p className="text-zinc-700 leading-relaxed mb-4">
-                        ChatPDF é uma aplicação web baseada em inteligência artificial projetada para analisar e interpretar arquivos PDF. Ela funciona como um assistente de leitura inteligente: você faz o upload do arquivo e a IA "lê" o conteúdo instantaneamente, ficando pronta para responder perguntas, criar resumos e explicar conceitos complexos.
+                        ChatPDF é uma aplicação web baseada em inteligência artificial projetada para analisar e interpretar arquivos PDF. Ela funciona como um assistente de leitura inteligente: você faz o upload do arquivo e a IA &quot;lê&quot; o conteúdo instantaneamente, ficando pronta para responder perguntas, criar resumos e explicar conceitos complexos.
                     </p>
                     <p className="text-zinc-700 leading-relaxed">
                         É amplamente utilizado por estudantes, pesquisadores e profissionais que precisam processar, entender e sintetizar grandes volumes de informação de forma rápida e eficiente.
@@ -166,7 +166,7 @@ export default function ChatPDFPage() {
                             </div>
                             <div>
                                 <h3 className="text-xl font-semibold text-black mb-2">Converse com o documento</h3>
-                                <p className="text-zinc-700">Digite perguntas como "Qual a conclusão principal?" ou "Resuma o capítulo 3" e receba respostas instantâneas.</p>
+                                <p className="text-zinc-700">Digite perguntas como &quot;Qual a conclusão principal?&quot; ou &quot;Resuma o capítulo 3&quot; e receba respostas instantâneas.</p>
                             </div>
                         </div>
                         <div className="flex gap-4">

@@ -4,7 +4,7 @@ export default function ExpandableContent() {
         <div className="mb-8 bg-gray-50 rounded-lg p-6 border border-gray-200">
             <div className="text-gray-700 leading-relaxed">
                 <p className="mb-4">
-                    A <strong>IA para planilhas</strong> eliminou a barreira das fórmulas complexas e da programação de macros. Com ferramentas como <strong>Julius AI, Excelmatic e o Copilot para Microsoft 365</strong>, qualquer pessoa pode descrever em português o que precisa — "some os valores de venda por região e crie um gráfico de barras" — e receber a solução completa sem precisar conhecer PROCV, SOMASES ou VBA.
+                    A <strong>IA para planilhas</strong> eliminou a barreira das fórmulas complexas e da programação de macros. Com ferramentas como <strong>Julius AI, Excelmatic e o Copilot para Microsoft 365</strong>, qualquer pessoa pode descrever em português o que precisa — &quot;some os valores de venda por região e crie um gráfico de barras&quot; — e receber a solução completa sem precisar conhecer PROCV, SOMASES ou VBA.
                 </p>
                 <p className="mb-4">
                     Para profissionais brasileiros que trabalham com Excel e Google Sheets no dia a dia, a <strong>IA para planilhas</strong> representa uma economia de horas semanais: análise de dados por chat em linguagem natural, limpeza automática de bases com erros, geração de dashboards sob demanda e criação de scripts de automação a partir de simples descrições do que você quer. O conhecimento técnico profundo deixa de ser obstáculo para usar o verdadeiro poder das planilhas.

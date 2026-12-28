@@ -122,7 +122,7 @@ export default function IntercomPage() {
             A Intercom revolucionou o mercado de atendimento ao cliente com o lançamento do <strong>Fin</strong>, seu agente de IA generativa de última geração. Diferente dos chatbots tradicionais baseados em árvores de decisão rígidas, o Fin utiliza modelos avançados de linguagem para entender o contexto e resolver problemas dos clientes de maneira conversacional.
           </p>
           <p className="text-lg text-zinc-700 leading-relaxed">
-            Seu grande diferencial é a capacidade de "aprender" toda a base de conhecimento de uma empresa em segundos, oferecendo respostas precisas em mais de 45 idiomas e garantindo uma redução drástica no volume de tickets que chegam aos atendentes humanos.
+            Seu grande diferencial é a capacidade de &quot;aprender&quot; toda a base de conhecimento de uma empresa em segundos, oferecendo respostas precisas em mais de 45 idiomas e garantindo uma redução drástica no volume de tickets que chegam aos atendentes humanos.
           </p>
         </div>
 

@@ -7,7 +7,7 @@ export default function ExpandableContent() {
                     <strong>Aprender inglês com IA</strong> nunca foi tão acessível e eficiente para brasileiros. As novas ferramentas de inteligência artificial atuam como professores particulares disponíveis 24 horas: corrigem sua pronúncia em tempo real, explicam erros gramaticais com exemplos contextualizados e criam conversações simuladas sobre os temas que você realmente usa no dia a dia — seja no trabalho, em viagens ou nas redes sociais.
                 </p>
                 <p className="mb-4">
-                    O diferencial da <strong>IA para aprender inglês</strong> está na personalização extrema. Enquanto cursos tradicionais seguem um currículo fixo, a IA adapta cada sessão ao seu nível, identifica seus pontos fracos específicos (como a diferença entre "make" e "do" ou o uso correto dos phrasal verbs) e sugere exercícios direcionados. Isso reduz drasticamente o tempo necessário para atingir fluência conversacional.
+                    O diferencial da <strong>IA para aprender inglês</strong> está na personalização extrema. Enquanto cursos tradicionais seguem um currículo fixo, a IA adapta cada sessão ao seu nível, identifica seus pontos fracos específicos (como a diferença entre &quot;make&quot; e &quot;do&quot; ou o uso correto dos phrasal verbs) e sugere exercícios direcionados. Isso reduz drasticamente o tempo necessário para atingir fluência conversacional.
                 </p>
             </div>
             <details className="group">
