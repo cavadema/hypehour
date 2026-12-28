@@ -1,54 +1,126 @@
 import { ChevronDownIcon } from "@heroicons/react/24/solid";
 
 const faqs = [
-    {
-        "q": "Como a IA pode ajudar com planilhas no Excel e Google Sheets?",
-        "a": "A IA escreve fórmulas complexas a partir de descrições em português, limpa e organiza dados automaticamente, cria gráficos com base em solicitações textuais, identifica erros e anomalias e explica funções que você não conhece."
-    },
-    {
-        "q": "Qual a melhor ferramenta de IA para trabalhar com planilhas?",
-        "a": "Excelmatic, Julius AI e o ChatGPT com Code Interpreter são os mais usados para análise de planilhas por chat. Para Excel especificamente, o Copilot para Microsoft 365 integra IA diretamente na interface do Excel."
-    },
-    {
-        "q": "IA pode escrever fórmulas do Excel para mim?",
-        "a": "Sim. Descreva o que a fórmula precisa fazer em português — 'somar valores da coluna B onde a coluna A contém o texto São Paulo' — e ferramentas como Formula Bot, ChatGPT ou o Copilot do Excel geram a fórmula correta imediatamente."
-    },
-    {
-        "q": "É possível analisar planilhas grandes com IA sem programar?",
-        "a": "Sim. Julius AI e ChatGPT com Code Interpreter permitem fazer upload de planilhas CSV ou Excel e fazer perguntas em linguagem natural — 'qual produto teve maior crescimento em março?' — recebendo análises, gráficos e insights sem escrever código."
-    },
-    {
-        "q": "Como usar IA para criar dashboards no Google Sheets?",
-        "a": "Descreva o dashboard desejado ao Claude ou ChatGPT com o contexto das suas planilhas. A IA sugere a estrutura, as fórmulas necessárias, os tipos de gráfico mais adequados e até gera o script Apps Script para automatizar atualizações."
-    },
-    {
-        "q": "IA pode limpar e organizar dados bagunçados em planilhas?",
-        "a": "Sim. Com Code Interpreter ou ferramentas como Akkio, você faz upload da planilha com dados sujos — formatação inconsistente, células vazias, duplicatas — e a IA aplica regras de limpeza, padroniza formatos e exporta a versão tratada."
-    },
-    {
-        "q": "Como usar Google Sheets com IA (Gemini) integrado?",
-        "a": "Gemini for Google Workspace integra IA diretamente no Google Sheets. Você pode pedir 'crie uma tabela de controle de estoque com as colunas X, Y, Z' ou 'analise essa planilha e me diga quais vendedores estão abaixo da meta' diretamente na interface."
-    },
-    {
-        "q": "IA pode criar macros e scripts VBA para Excel automaticamente?",
-        "a": "Sim. Descreva a automação desejada em português e o ChatGPT, Claude ou Copilot geram o código VBA completo para você copiar e executar no Excel — mesmo sem conhecimento prévio de programação."
-    },
-    {
-        "q": "Como usar IA para previsões e projeções em planilhas?",
-        "a": "Com Julius AI ou o ChatGPT com Code Interpreter, faça upload do histórico de dados e peça previsões: 'projeto a receita dos próximos 6 meses com base nessa série temporal'. A IA aplica modelos estatísticos e explica as premissas."
-    },
-    {
-        "q": "Ferramentas de IA para planilhas funcionam com dados em português?",
-        "a": "Sim. As principais ferramentas reconhecem nomes de meses em português, formatos de datas e números brasileiros (vírgula como separador decimal). Verifique a configuração regional ao importar planilhas para evitar erros de interpretação."
-    },
-    {
-        "q": "É possível conectar planilhas com IAs para atualização automática?",
-        "a": "Sim. Com n8n, Make ou o Google Apps Script, você cria automações que atualizam planilhas automaticamente: dados de CRM, vendas do e-commerce, métricas de redes sociais — tudo consolidado sem trabalho manual."
-    },
-    {
-        "q": "Quanto custa usar IA para trabalhar com planilhas?",
-        "a": "Julius AI tem plano gratuito com limitações e planos pagos a partir de US$20/mês. Excelmatic oferece 10 análises gratuitas. ChatGPT Plus (R$100/mês) com Code Interpreter é uma opção versátil para planilhas e muitas outras tarefas."
-    }
+  {
+    "q": "O que é IA para planilhas?",
+    "a": "IA para planilhas são ferramentas que usam inteligência artificial para criar, editar e analisar planilhas automaticamente."
+  },
+  {
+    "q": "Para que serve uma IA que faz planilha?",
+    "a": "Ela serve para gerar planilhas prontas a partir de comandos em texto, economizando tempo e reduzindo erros."
+  },
+  {
+    "q": "É possível criar planilha com IA sem saber Excel?",
+    "a": "Sim. Basta descrever o que você precisa e a IA cria a estrutura da planilha."
+  },
+  {
+    "q": "IA para criar planilhas funciona no Excel e Google Sheets?",
+    "a": "Sim. Muitas ferramentas são compatíveis com Excel e Google Sheets."
+  },
+  {
+    "q": "Existe IA para criar planilhas grátis?",
+    "a": "Sim. Algumas IAs oferecem planos gratuitos ou testes limitados."
+  },
+  {
+    "q": "Criar planilha com IA é seguro?",
+    "a": "Sim, desde que não sejam inseridos dados sensíveis em ferramentas não confiáveis."
+  },
+  {
+    "q": "IA para planilhas ajuda em análise de dados?",
+    "a": "Sim. Ela pode criar fórmulas, gráficos e análises automaticamente."
+  },
+  {
+    "q": "IA que faz planilha cria fórmulas automaticamente?",
+    "a": "Sim. A IA gera fórmulas com base no objetivo informado."
+  },
+  {
+    "q": "IA para criar planilhas substitui analistas?",
+    "a": "Não. Ela acelera tarefas, mas não substitui a análise humana."
+  },
+  {
+    "q": "IA para planilhas é indicada para empresas?",
+    "a": "Sim. É muito usada em finanças, vendas, marketing e operações."
+  },
+  {
+    "q": "Criar planilha com IA reduz erros manuais?",
+    "a": "Sim. Automatizar fórmulas e estruturas reduz falhas comuns."
+  },
+  {
+    "q": "IA para planilhas pode criar dashboards?",
+    "a": "Sim. Algumas ferramentas geram gráficos e dashboards automaticamente."
+  },
+  {
+    "q": "IA que faz planilha funciona em português?",
+    "a": "Sim. Muitas ferramentas já entendem comandos em português."
+  },
+  {
+    "q": "IA para criar planilhas é útil para estudantes?",
+    "a": "Sim. Ajuda em trabalhos acadêmicos, controle financeiro e organização."
+  },
+  {
+    "q": "Vale a pena usar IA para criar planilhas?",
+    "a": "Sim. Ela aumenta produtividade e facilita o uso de planilhas."
+  },
+  {
+    "q": "Qual a melhor IA para criar planilhas?",
+    "a": "Depende do objetivo, mas ferramentas modernas já oferecem criação automática."
+  },
+  {
+    "q": "IA consegue criar planilha financeira automaticamente?",
+    "a": "Sim. Basta informar o tipo de controle desejado."
+  },
+  {
+    "q": "Dá para criar planilha no Google Sheets com IA?",
+    "a": "Sim. Muitas IAs integram diretamente com o Sheets."
+  },
+  {
+    "q": "IA para planilhas cria fórmulas complexas?",
+    "a": "Sim. Ela pode criar fórmulas avançadas e condicionais."
+  },
+  {
+    "q": "Criar planilha com IA é realmente gratuito?",
+    "a": "Algumas ferramentas oferecem uso gratuito com limitações."
+  },
+  {
+    "q": "IA para criar planilhas funciona offline?",
+    "a": "Não. Normalmente requer conexão com a internet."
+  },
+  {
+    "q": "IA que faz planilha entende dados em texto?",
+    "a": "Sim. Ela converte texto em colunas e fórmulas."
+  },
+  {
+    "q": "IA pode corrigir erros em planilhas existentes?",
+    "a": "Sim. Ela analisa e sugere correções."
+  },
+  {
+    "q": "IA para planilhas ajuda em controle de gastos?",
+    "a": "Sim. É um dos usos mais comuns."
+  },
+  {
+    "q": "Criar planilha com IA economiza quanto tempo?",
+    "a": "Em muitos casos, horas de trabalho manual."
+  },
+  {
+    "q": "IA para planilhas é melhor que templates prontos?",
+    "a": "Sim. Ela cria planilhas personalizadas sob demanda."
+  },
+  {
+    "q": "IA consegue explicar fórmulas de planilhas?",
+    "a": "Sim. Muitas ferramentas explicam o que cada fórmula faz."
+  },
+  {
+    "q": "IA para criar planilhas funciona para equipes?",
+    "a": "Sim. Especialmente quando integrada a ferramentas colaborativas."
+  },
+  {
+    "q": "IA que faz planilha pode gerar gráficos automaticamente?",
+    "a": "Sim. Gráficos são criados com base nos dados."
+  },
+  {
+    "q": "IA para planilhas vale a pena para pequenas empresas?",
+    "a": "Sim. Ajuda a organizar dados sem necessidade de especialistas."
+  }
 ];
 
 function FAQItem({ question, answer, index }: { question: string; answer: string; index: number }) {

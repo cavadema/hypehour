@@ -1,54 +1,126 @@
 import { ChevronDownIcon } from "@heroicons/react/24/solid";
 
 const faqs = [
-    {
-        "q": "Como a IA pode ajudar no design de interiores?",
-        "a": "A IA gera visualizações fotorrealistas de ambientes decorados a partir de fotos de cômodos vazios ou já mobiliados, simula diferentes estilos decorativos, sugere combinações de cores e layouts de mobiliário sem necessidade de renders manuais."
-    },
-    {
-        "q": "Quais as melhores ferramentas de IA para design de interiores?",
-        "a": "Collov AI, Interior AI, RoomGPT, Dzine e Planner 5D com IA são as mais populares. Collov AI se destaca por renders altamente realistas. RoomGPT é excelente para transformar rapidamente um cômodo em diferentes estilos."
-    },
-    {
-        "q": "É possível ver como ficaria meu apartamento decorado antes de comprar os móveis?",
-        "a": "Sim, exatamente para isso servem essas ferramentas. Fotografe seu cômodo, faça upload na plataforma, escolha o estilo desejado (moderno, escandinavo, industrial) e a IA mostra como ficaria com nova decoração em segundos."
-    },
-    {
-        "q": "IA para design de interiores substitui um arquiteto de interiores?",
-        "a": "Para uma visão rápida de possibilidades e exploração de estilos, a IA é excelente. Projetos completos com especificação técnica, compatibilidade estrutural, medições precisas e acompanhamento de obra ainda requerem um profissional habilitado."
-    },
-    {
-        "q": "Ferramentas de IA para interiores funcionam com plantas baixas?",
-        "a": "Algumas sim. Planner 5D e RoomSketcher com IA permitem criar ou importar plantas baixas e gerar visualizações 3D e renders automáticos do ambiente decorado com diferentes configurações de móveis."
-    },
-    {
-        "q": "Como usar IA para escolher paleta de cores para um ambiente?",
-        "a": "Descreva o ambiente, o estilo desejado e a iluminação disponível para ferramentas como ColorMind ou Adobe Color com IA, que sugerem paletas harmônicas. Também é possível pedir ao ChatGPT recomendações com justificativas de design."
-    },
-    {
-        "q": "IA pode ajudar a decorar ambientes pequenos com aproveitamento inteligente do espaço?",
-        "a": "Sim. Ferramentas de design de interiores com IA sugerem layouts que maximizam o aproveitamento de espaços pequenos, indicam móveis multifuncionais adequados e mostram visualizações de como o espaço parecerá mais amplo."
-    },
-    {
-        "q": "Quanto custa usar ferramentas de IA para design de interiores?",
-        "a": "RoomGPT tem plano gratuito com limitações. Collov AI cobra por renderizações a partir de US$9,99/mês. Interior AI oferece trial gratuito. Para uso profissional com alta resolução e múltiplos renders, planos de US$19 a US$49/mês são comuns."
-    },
-    {
-        "q": "Imobiliárias e construtoras usam IA para design de interiores?",
-        "a": "Crescentemente sim. Imobiliárias usam IA para mostrar o potencial de imóveis vazios com diferentes decorações para diferentes perfis de comprador. Construtoras usam para personalizar opções de acabamento em plantas virtuais."
-    },
-    {
-        "q": "É possível criar projeto de decoração completo usando só IA?",
-        "a": "Para ambientes residenciais simples, é possível criar uma visão geral convincente. A IA gera o visual, mas a especificação de materiais, compatibilidade com estrutura existente e orçamento real ainda precisam de avaliação presencial."
-    },
-    {
-        "q": "Como a IA ajuda decoradores de interiores profissionais?",
-        "a": "Acelera dramaticamente a fase de apresentação ao cliente: em vez de renders manuais que levam horas, a IA gera dezenas de variações em minutos para aprovação. Isso libera o decorador para focar na curadoria e no relacionamento com o cliente."
-    },
-    {
-        "q": "IA pode sugerir quais móveis comprar baseado no meu estilo de vida?",
-        "a": "Sim. Plataformas integradas com catálogos de lojas de móveis usam IA para recomendar peças específicas compatíveis com o espaço fotografado e o estilo escolhido, com links diretos para compra."
-    }
+  {
+    "q": "O que é IA para design de interiores?",
+    "a": "IA para design de interiores são ferramentas que usam inteligência artificial para criar, simular e transformar ambientes internos automaticamente."
+  },
+  {
+    "q": "Para que serve o design de interiores com IA?",
+    "a": "Serve para visualizar ambientes, testar estilos e planejar decoração de forma rápida e prática."
+  },
+  {
+    "q": "IA para design de interiores funciona com fotos reais?",
+    "a": "Sim. Muitas ferramentas usam fotos reais do ambiente para gerar novos layouts."
+  },
+  {
+    "q": "Existe IA para design de interiores gratuito?",
+    "a": "Sim. Algumas ferramentas oferecem versões gratuitas ou testes limitados."
+  },
+  {
+    "q": "IA para design de interiores é indicada para leigos?",
+    "a": "Sim. Não é necessário conhecimento técnico em arquitetura ou design."
+  },
+  {
+    "q": "IA para design de interiores substitui um designer profissional?",
+    "a": "Não. Ela auxilia no processo criativo, mas não substitui profissionais."
+  },
+  {
+    "q": "Design de interiores com IA é preciso?",
+    "a": "É bastante preciso para visualização e inspiração, mas não substitui medições técnicas."
+  },
+  {
+    "q": "IA para design de interiores funciona em português?",
+    "a": "Sim. Muitas ferramentas aceitam comandos em português."
+  },
+  {
+    "q": "IA para design de interiores cria projetos completos?",
+    "a": "Ela cria visualizações e sugestões de layout, não projetos executivos."
+  },
+  {
+    "q": "IA para design de interiores ajuda a escolher móveis?",
+    "a": "Sim. Ela sugere móveis, cores e estilos compatíveis."
+  },
+  {
+    "q": "IA para design de interiores é usada por profissionais?",
+    "a": "Sim. Designers usam como apoio criativo e para apresentações."
+  },
+  {
+    "q": "Design de interiores com IA funciona em apartamentos pequenos?",
+    "a": "Sim. É muito útil para otimizar espaços reduzidos."
+  },
+  {
+    "q": "IA para design de interiores pode simular reformas?",
+    "a": "Sim. É possível visualizar mudanças antes de executar a obra."
+  },
+  {
+    "q": "IA para design de interiores funciona online?",
+    "a": "Sim. A maioria das ferramentas funciona via navegador."
+  },
+  {
+    "q": "Vale a pena usar IA para design de interiores?",
+    "a": "Sim. Economiza tempo e ajuda a tomar decisões visuais melhores."
+  },
+  {
+    "q": "Qual a melhor IA para design de interiores?",
+    "a": "Depende do objetivo, mas ferramentas modernas oferecem ótimas simulações."
+  },
+  {
+    "q": "IA consegue decorar um ambiente automaticamente?",
+    "a": "Sim. Basta informar o estilo desejado."
+  },
+  {
+    "q": "Dá para usar IA para design de interiores sem pagar?",
+    "a": "Sim. Algumas plataformas oferecem uso gratuito com limitações."
+  },
+  {
+    "q": "IA para design de interiores funciona em casas e apartamentos?",
+    "a": "Sim. Ela se adapta a diferentes tipos de imóveis."
+  },
+  {
+    "q": "IA para design de interiores cria plantas baixas?",
+    "a": "Geralmente não. O foco é visualização e decoração."
+  },
+  {
+    "q": "IA para design de interiores ajuda em reformas?",
+    "a": "Sim. Permite visualizar mudanças antes da execução."
+  },
+  {
+    "q": "Design de interiores com IA é realista?",
+    "a": "Sim. As imagens geradas são cada vez mais realistas."
+  },
+  {
+    "q": "IA para design de interiores funciona no celular?",
+    "a": "Sim. Muitas ferramentas são mobile-friendly."
+  },
+  {
+    "q": "IA para design de interiores entende estilos específicos?",
+    "a": "Sim. Estilos como moderno, minimalista e industrial são comuns."
+  },
+  {
+    "q": "IA para design de interiores pode sugerir paletas de cores?",
+    "a": "Sim. Ela gera combinações harmoniosas."
+  },
+  {
+    "q": "IA para design de interiores é útil para imobiliárias?",
+    "a": "Sim. É muito usada para staging virtual."
+  },
+  {
+    "q": "IA para design de interiores gera imagens 3D?",
+    "a": "Sim. Algumas ferramentas geram visualizações tridimensionais."
+  },
+  {
+    "q": "IA para design de interiores funciona para cozinhas e banheiros?",
+    "a": "Sim. É muito usada nesses ambientes."
+  },
+  {
+    "q": "IA para design de interiores substitui softwares profissionais?",
+    "a": "Não. Ela complementa softwares técnicos."
+  },
+  {
+    "q": "IA para design de interiores vale a pena para profissionais?",
+    "a": "Sim. Aumenta produtividade e melhora apresentações."
+  }
 ];
 
 function FAQItem({ question, answer, index }: { question: string; answer: string; index: number }) {

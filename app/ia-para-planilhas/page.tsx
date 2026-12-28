@@ -1,10 +1,6 @@
 import { TableCellsIcon } from "@heroicons/react/24/solid";
 import Link from "next/link";
-import ExpandableContent from "./ExpandableContent";
 import FAQSection from "./FAQSection";
-import ComparativoFerramentas from "./ComparativoFerramentas";
-import ComoEscolher from "./ComoEscolher";
-import ProTips from "./ProTips";
 import CategoryPageSchema from "@/app/components/CategoryPageSchema";
 import ToolCard from "@/app/components/ToolCard";
 
@@ -66,18 +62,15 @@ export default function IaParaPlanilhas() {
         <TableCellsIcon className="w-10 h-10 text-gray-900" />
         <h1 className="text-3xl font-bold">IA para Planilhas</h1>
       </div>
-      <ExpandableContent />
+      <p className="mb-8 text-gray-600">
+        As ferramentas de IA para criar planilhas estão mudando a forma como profissionais trabalham com dados. Com uma IA que faz planilha, você automatiza tarefas complexas, gera fórmulas e organiza dados em segundos, no Excel ou no Google Sheets, inclusive com opções grátis.
+      </p>
       <h2 className="text-2xl font-bold mb-6 text-black">Melhores ferramentas de IA para Planilhas</h2>
       <div className="grid gap-6 sm:grid-cols-2">
         {ferramentas.map((ferramenta) => (
           <ToolCard key={ferramenta.nome} nome={ferramenta.nome} url={ferramenta.url} descricao={ferramenta.descricao} />
         ))}
       </div>
-      <div className="mt-12">
-        <ComparativoFerramentas />
-      </div>
-      <ComoEscolher />
-      <ProTips />
       <FAQSection />
 
       

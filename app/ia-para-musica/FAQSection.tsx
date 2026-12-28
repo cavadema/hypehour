@@ -1,54 +1,66 @@
 import { ChevronDownIcon } from "@heroicons/react/24/solid";
 
 const faqs = [
-    {
-        "q": "O que são ferramentas de IA para criar música?",
-        "a": "São sistemas que geram composições musicais originais a partir de descrições em texto, estilos de referência ou humming de melodias. Incluem geradores de música completa, assistentes de composição para músicos e ferramentas de produção que automatizam arranjos e masterização."
-    },
-    {
-        "q": "Quais as melhores ferramentas de IA para criar música em 2026?",
-        "a": "Suno AI e Udio lideram para geração de músicas completas com voz e instrumentos a partir de prompts de texto. Mubert é referência para trilhas sonoras sem direitos. Soundraw permite criar loops personalizáveis. AIVA foca em composição clássica e orquestral."
-    },
-    {
-        "q": "O Suno AI realmente gera músicas completas com letra e vocal?",
-        "a": "Sim. O Suno v4 gera músicas de até 4 minutos com instrumentação, arranjo, letra e vocal sintetizado de qualidade surpreendente. Você descreve o estilo, humor e tema em texto — o sistema compõe e produz tudo automaticamente."
-    },
-    {
-        "q": "Músicas geradas por IA têm direitos autorais?",
-        "a": "A questão legal ainda evolui. No Brasil e nos EUA, obras sem autoria humana criativa significativa não são protegidas pelo direito autoral. Verifique sempre os termos da plataforma usada para entender o que pode fazer com as músicas geradas."
-    },
-    {
-        "q": "Como usar IA para criar trilha sonora de vídeos e podcasts?",
-        "a": "Ferramentas como Mubert, Soundraw e Epidemic Sound com IA geram trilhas customizadas para a duração exata do vídeo, no estilo desejado, sem direitos de uso — eliminando o risco de strikes de copyright em plataformas como YouTube."
-    },
-    {
-        "q": "IA pode ajudar músicos profissionais a compor e arranjar?",
-        "a": "Sim. Ferramentas como Hookpad com IA sugerem progressões de acordes harmônicas, AIVA gera melodias de contra-ponto e assistentes de DAW como o no Ableton sugerem automações e efeitos — potencializando músicos sem substituí-los."
-    },
-    {
-        "q": "É possível criar jingles e música para publicidade com IA?",
-        "a": "Sim, e muitas agências brasileiras já fazem isso. Suno AI, Loudly e ferramentas especializadas em jingles geram composições para anúncios em minutos, com variações para diferentes formatos (rádio, TV, redes sociais) — a um custo muito menor que produção tradicional."
-    },
-    {
-        "q": "IA pode separar vocais e instrumentos de músicas existentes?",
-        "a": "Sim. Ferramentas como Lalal.ai, Moises App e Demucs (open source) separam stems de músicas — vocais, bateria, baixo, guitarra — com qualidade impressionante, útil para remixes, karaokê e estudos de arranjo."
-    },
-    {
-        "q": "Como usar IA para masterizar músicas produzidas por artistas independentes?",
-        "a": "Plataformas como LANDR, Masterchannel e eMastered usam IA para masterização automática profissional a uma fração do custo de um estúdio. Envie o mix, a IA aplica EQ, compressão e limiting otimizados para streaming."
-    },
-    {
-        "q": "Quanto custa usar Suno ou Udio para criar músicas?",
-        "a": "Suno tem plano gratuito com 50 créditos/dia e planos pagos de US$8 a US$24/mês para uso comercial e maior volume. Udio oferece 1.200 gerações gratuitas/mês no plano inicial. Para uso comercial, os planos pagos são necessários."
-    },
-    {
-        "q": "IA consegue criar música em estilos brasileiros como samba, forró e funk?",
-        "a": "Sim. Especificando o gênero musical no prompt — 'samba de roda baiano', 'funk carioca', 'forró pé de serra' — ferramentas como Suno e Udio geram composições reconhecíveis nesses gêneros, com ritmo e instrumentação típicos."
-    },
-    {
-        "q": "Como a IA pode ajudar na prática e ensino de música?",
-        "a": "Apps como Yousician com IA avaliam sua execução em tempo real, identificam erros de ritmo e afinação e sugerem exercícios personalizados. Softwares de acompanhamento como iReal Pro geram backing tracks adaptativos para prática."
-    }
+  {
+    "q": "O que é IA para música?",
+    "a": "IA para música é tecnologia que usa inteligência artificial para gerar melodias, letras, arranjos e vozes automaticamente. Ela aprende padrões musicais e cria composições originais com base em prompts textuais, estilos específicos ou referências sonoras fornecidas pelo usuário."
+  },
+  {
+    "q": "Para que serve a inteligência artificial para música?",
+    "a": "Inteligência artificial para música serve para criar composições, gerar letras, produzir vocais, montar arranjos, criar trilhas sonoras e acelerar processos de produção musical. Ela auxilia músicos, criadores de conteúdo, produtores e pessoas sem conhecimento técnico."
+  },
+  {
+    "q": "Como funciona a IA para criar música?",
+    "a": "IA para criar música funciona analisando grandes bases de dados musicais e usando modelos generativos para produzir melodias, harmonias e letras. O usuário descreve o estilo em um prompt e a ferramenta transforma essa descrição em uma música completa."
+  },
+  {
+    "q": "Como usar IA para fazer música?",
+    "a": "Para usar IA para fazer música, basta escrever um prompt com estilo, ritmo e tema. A IA gera letra, melodia, voz e arranjo automaticamente. Plataformas como Suno e Udio permitem criar músicas completas sem conhecimento de produção musical."
+  },
+  {
+    "q": "Quais são as melhores IAs para música?",
+    "a": "As melhores IAs para música incluem Suno, Udio, AIVA e Soundraw. Elas geram músicas completas, vocais, trilhas instrumentais e até mixagens automáticas. A escolha depende do tipo de projeto e do uso comercial desejado."
+  },
+  {
+    "q": "IA para criar música é boa?",
+    "a": "IA para criar música é eficaz porque gera composições completas com qualidade profissional, incluindo letra, voz, harmonia e mixagem automática. Ela é usada tanto por amadores quanto por músicos profissionais para acelerar processos criativos."
+  },
+  {
+    "q": "IA substitui músicos?",
+    "a": "IA não substitui músicos, porque depende de direção artística humana. Ela automatiza tarefas repetitivas e ajuda na criatividade, mas conceitos como interpretação, emoção e escolha estética continuam sendo responsabilidade dos artistas."
+  },
+  {
+    "q": "É possível criar músicas completas com IA?",
+    "a": "Sim. É possível criar músicas completas com IA, incluindo letra, melodia, instrumentos, arranjos e vocais sintéticos. Ferramentas modernas geram faixas finalizadas prontas para uso em vídeos, jogos, publicidade e plataformas de streaming."
+  },
+  {
+    "q": "IA para música pode imitar estilos de artistas famosos?",
+    "a": "IA para música pode gerar músicas inspiradas em estilos específicos, mas sem copiar vozes ou melodias protegidas por direitos autorais. Ela recria características gerais, como ritmo, harmonia e atmosfera."
+  },
+  {
+    "q": "Posso usar músicas criadas com IA comercialmente?",
+    "a": "Sim, mas depende da plataforma usada. Algumas IAs liberam uso comercial total, enquanto outras exigem licenciamento. É essencial verificar os termos de uso antes de publicar ou monetizar músicas geradas por IA."
+  },
+  {
+    "q": "IA para fazer música é gratuita?",
+    "a": "IA para fazer música pode ser gratuita em planos básicos, mas normalmente com limites de geração. Ferramentas pagas oferecem mais qualidade, velocidade e direitos comerciais. Suno, Udio e AIVA têm versões free e versões premium."
+  },
+  {
+    "q": "Como a IA cria letras de música?",
+    "a": "A IA cria letras de música analisando padrões linguísticos e estruturais de milhares de composições. Ela usa prompts para definir tema, estilo e emoção, gerando letras completas em poucos segundos."
+  },
+  {
+    "q": "IA para música funciona em português?",
+    "a": "IA para música funciona em português e consegue gerar letras e vocais em PT-BR. Ferramentas modernas entendem prompts em português e são capazes de cantar com boa pronúncia e prosódia."
+  },
+  {
+    "q": "Como escolher a melhor IA para criar música?",
+    "a": "Para escolher a melhor IA para criar música, defina o objetivo: músicas completas (Suno, Udio), trilhas instrumentais (AIVA, Soundraw), vocais (Kits.AI), ou mixagem e edição (iZotope). Também verifique direitos comerciais e limitações do plano."
+  },
+  {
+    "q": "IA para música é segura em relação a direitos autorais?",
+    "a": "IA para música é segura quando a plataforma garante que as obras são originais. Porém, cada serviço possui regras próprias de copyright. É importante conferir se a música pode ser usada comercialmente e se há restrições de distribuição."
+  }
 ];
 
 function FAQItem({ question, answer, index }: { question: string; answer: string; index: number }) {

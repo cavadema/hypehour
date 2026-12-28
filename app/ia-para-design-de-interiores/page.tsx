@@ -1,10 +1,6 @@
 import { HomeIcon } from "@heroicons/react/24/solid";
 import Link from "next/link";
-import ExpandableContent from "./ExpandableContent";
 import FAQSection from "./FAQSection";
-import ComparativoFerramentas from "./ComparativoFerramentas";
-import ComoEscolher from "./ComoEscolher";
-import ProTips from "./ProTips";
 import CategoryPageSchema from "@/app/components/CategoryPageSchema";
 import ToolCard from "@/app/components/ToolCard";
 export const metadata = {
@@ -66,18 +62,15 @@ export default function IAParaDesignDeInteriores() {
         <HomeIcon className="w-10 h-10 text-gray-900" />
         <h1 className="text-3xl font-bold">IA para Design de Interiores</h1>
       </div>
-      <ExpandableContent />
+      <p className="mb-8 text-gray-600">
+        As ferramentas de IA para design de interiores facilitam a criação de projetos, da decoração à renderização 3D, ajudando a reimaginar ambientes, testar paletas de cores e estilos como escandinavo, industrial, minimalista ou contemporâneo.
+      </p>
       <h2 className="text-2xl font-bold mb-6 text-black">Melhores ferramentas de IA para Design de Interiores</h2>
       <div className="grid gap-6 sm:grid-cols-2">
         {ferramentas.map((f) => (
           <ToolCard key={f.nome} nome={f.nome} url={f.url} descricao={f.descricao} />
         ))}
       </div>
-      <div className="mt-12">
-        <ComparativoFerramentas />
-      </div>
-      <ComoEscolher />
-      <ProTips />
       <FAQSection />
 
       <CategoryPageSchema

@@ -1,54 +1,66 @@
 import { ChevronDownIcon } from "@heroicons/react/24/solid";
 
 const faqs = [
-    {
-        "q": "Quais as melhores ferramentas de IA para criar apresentações?",
-        "a": "Gamma, Beautiful.ai, Tome, Pitch e SlidesGo com IA são as mais populares. Gamma se destaca por criar apresentações completas a partir de um prompt em segundos, com design profissional automático."
-    },
-    {
-        "q": "O Gamma realmente cria apresentações completas com IA?",
-        "a": "Sim. Você descreve o tema em um prompt, escolhe o estilo visual e o Gamma gera uma apresentação completa com estrutura lógica, textos, ícones e imagens. O resultado pode ser editado e exportado como PDF ou PowerPoint."
-    },
-    {
-        "q": "É possível usar IA para converter um documento Word ou PDF em apresentação?",
-        "a": "Sim. Ferramentas como Gamma, SlidesAI e Beautiful.ai permitem importar documentos e gerar slides automaticamente com os pontos-chave extraídos e organizados visualmente pela IA."
-    },
-    {
-        "q": "IA para apresentações funciona em português?",
-        "a": "Sim. Gamma, Canva com Magic Design e ChatGPT para estruturação de conteúdo funcionam bem em português brasileiro. Descreva o tema em português e as ferramentas geram conteúdo no mesmo idioma."
-    },
-    {
-        "q": "Como usar ChatGPT para criar apresentações no PowerPoint?",
-        "a": "Use o ChatGPT para gerar a estrutura (sumário, tópicos por slide e textos), depois cole o conteúdo no PowerPoint ou use um plugin como SlideSpeak que integra ChatGPT diretamente com o PowerPoint para geração automática."
-    },
-    {
-        "q": "IA pode criar apresentações para pitch de startup?",
-        "a": "Sim. Ferramentas como Tome são muito usadas para pitches — elas conhecem a estrutura padrão (problema, solução, mercado, tração, equipe, pedido) e geram slides com visual limpo e profissional a partir da sua descrição."
-    },
-    {
-        "q": "Apresentações geradas por IA são originais ou genéricas?",
-        "a": "Dependem do prompt. Com informações específicas do seu negócio, dados reais e contexto claro, as apresentações de IA são bastante personalizadas. Sem contexto, ficam genéricas. Quanto mais detalhe você fornecer, melhor o resultado."
-    },
-    {
-        "q": "Como a IA ajuda a melhorar apresentações já existentes?",
-        "a": "Ferramentas de IA podem revisar o fluxo lógico, sugerir melhorias no design visual, simplificar textos longos, gerar dados de apoio e até criar versões alternativas de slides — como um consultor de design e conteúdo disponível a qualquer hora."
-    },
-    {
-        "q": "IA para apresentações é gratuita?",
-        "a": "A maioria oferece plano gratuito com limitações. Gamma tem plano gratuito generoso. Canva com Magic Design também. Para exportações avançadas, remoção de marca d'água e mais customizações, os planos pagos começam a partir de US$8/mês."
-    },
-    {
-        "q": "Qual ferramenta de IA é melhor para apresentações corporativas formais?",
-        "a": "Beautiful.ai é referência para apresentações corporativas elegantes com templates profissionais. Pitch é ótimo para colaboração em equipe. Ambas têm IA que sugere layouts e conteúdo alinhado com o tom empresarial."
-    },
-    {
-        "q": "É possível criar infográficos dentro das apresentações com IA?",
-        "a": "Sim. Ferramentas como Canva com IA e Visme geram infográficos automaticamente a partir de dados, criando visualizações de gráficos, timelines e comparativos com design profissional integrado à apresentação."
-    },
-    {
-        "q": "Como criar apresentações de treinamento ou e-learning com IA?",
-        "a": "Ferramentas como Articulate AI e iSpring Suite com IA permitem criar cursos e treinamentos interativos completos — com quizzes, cenários de simulação e avaliações — a partir de documentos existentes da empresa."
-    }
+  {
+    "q": "O que é uma IA para fazer slides?",
+    "a": "Uma IA para fazer slides é uma ferramenta capaz de gerar automaticamente apresentações completas, criando textos, layouts e imagens a partir de um tema ou prompt digitado pelo usuário, simplificando totalmente o processo de produção de slides."
+  },
+  {
+    "q": "Qual é a melhor IA para criar apresentações?",
+    "a": "As melhores IAs para criar apresentações atualmente são Gamma, Beautiful.ai, Canva com IA, Pitch, PowerPoint Copilot, Google Slides com Gemini e Zoho Show AI, variando conforme o objetivo do usuário, como velocidade, personalização, design ou uso corporativo."
+  },
+  {
+    "q": "Existem IAs para criar apresentações de slides grátis?",
+    "a": "Sim. Existem opções gratuitas como Canva, Gamma, Google Slides com Gemini, Beautiful.ai (período de teste) e alguns recursos gratuitos do PowerPoint Copilot, todas com funcionalidades suficientes para criar apresentações completas sem custo."
+  },
+  {
+    "q": "Como funciona uma ferramenta de IA para criar apresentações?",
+    "a": "A ferramenta recebe um tema, texto ou documento e, com base nisso, gera automaticamente a estrutura dos tópicos, os textos principais, o design visual, o layout dos slides, imagens complementares e até infográficos, permitindo edição manual caso o usuário deseje ajustar."
+  },
+  {
+    "q": "Qual é a IA mais rápida para fazer slides automaticamente?",
+    "a": "As IAs mais rápidas para gerar apresentações completas em poucos segundos são Gamma e Canva, que criam slides com textos, imagens, design e estrutura praticamente prontos para uso."
+  },
+  {
+    "q": "Existe IA que cria apresentação a partir de texto, artigo ou PDF?",
+    "a": "Sim. Ferramentas como Gamma, Canva, PowerPoint Copilot, Beautiful.ai e Google Gemini conseguem transformar textos longos, PDFs, artigos, documentos e resumos em apresentações prontas automaticamente."
+  },
+  {
+    "q": "Posso usar IA para criar apresentações profissionais?",
+    "a": "Sim. A maioria dessas ferramentas gera apresentações com qualidade profissional, sendo usadas para reuniões empresariais, propostas comerciais, pitches, aulas, treinamentos, trabalhos acadêmicos e eventos corporativos. Entre as mais indicadas para uso profissional estão Pitch, Beautiful.ai e Canva."
+  },
+  {
+    "q": "Qual IA cria apresentações com melhor design?",
+    "a": "As IAs que se destacam no design são Beautiful.ai, Gamma e Pitch, que oferecem modelos modernos, animações elegantes e ajustes automáticos que deixam os slides visualmente equilibrados e profissionais."
+  },
+  {
+    "q": "IA para criar apresentação é melhor que usar PowerPoint manualmente?",
+    "a": "Para quem prioriza rapidez, sim. A IA cria automaticamente a estrutura, organiza os textos, ajusta o design e gera imagens, economizando horas de trabalho. Depois, o usuário ainda pode exportar e finalizar tudo no PowerPoint, se desejar."
+  },
+  {
+    "q": "Tem IA que cria slides com imagens e gráficos automaticamente?",
+    "a": "Sim. Plataformas como Gamma, Canva e Beautiful.ai geram gráficos, tabelas, ilustrações e imagens automaticamente com base no conteúdo inserido pelo usuário."
+  },
+  {
+    "q": "Posso baixar a apresentação criada pela IA em PowerPoint (PPT)?",
+    "a": "Sim. A maioria das ferramentas permite exportar os slides em formatos como PPTX, PDF ou imagens, especialmente Canva, Gamma e Beautiful.ai."
+  },
+  {
+    "q": "IA para criar apresentações funciona para estudar e fazer trabalhos?",
+    "a": "Sim. Estudantes usam essas ferramentas para criar resumos, apresentações de livros, seminários, TCCs e trabalhos escolares com rapidez. As opções mais populares para estudos são Canva, Google Slides e Gamma."
+  },
+  {
+    "q": "IA para criar slides é segura?",
+    "a": "Sim, desde que você utilize plataformas confiáveis. Ferramentas como Canva, Microsoft Copilot, Google Gemini, Gamma e Beautiful.ai seguem padrões de segurança e privacidade que protegem os dados enviados pelos usuários."
+  },
+  {
+    "q": "Qual IA cria apresentação no estilo PowerPoint tradicional?",
+    "a": "As melhores opções para quem prefere o estilo tradicional do PowerPoint são PowerPoint Copilot, Canva (com exportação para PPT) e Google Slides, que mantêm layouts mais clássicos e fáceis de editar."
+  },
+  {
+    "q": "Qual IA é melhor para apresentações em português?",
+    "a": "As ferramentas que melhor compreendem e geram conteúdo em português são Gamma, Canva, Microsoft Copilot e Google Gemini, garantindo textos mais naturais e bem estruturados no idioma."
+  }
 ];
 
 function FAQItem({ question, answer, index }: { question: string; answer: string; index: number }) {

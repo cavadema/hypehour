@@ -1,7 +1,3 @@
-import ExpandableContent from "./ExpandableContent";
-import ComoEscolher from "./ComoEscolher";
-import ProTips from "./ProTips";
-import ComparativoFerramentas from "./ComparativoFerramentas";
 import { VideoCameraIcon } from "@heroicons/react/24/solid";
 import Link from "next/link";
 import FAQSection from "./FAQSection";
@@ -377,7 +373,9 @@ export default function IaParaCriarVideos() {
                 <VideoCameraIcon className="w-10 h-10 text-gray-900" />
                 <h1 className="text-3xl font-bold">IA para Criar Vídeos</h1>
             </div>
-      <ExpandableContent />
+      <p className="mb-8 text-gray-600">
+        Ferramentas de inteligência artificial para revolucionar sua produção de vídeo: geração a partir de texto, avatares, edição automática e muito mais.
+      </p>
             <h2 className="text-2xl font-bold mb-6 text-black">Melhores ferramentas de IA para Criar Vídeos</h2>
             <div className="grid gap-6 sm:grid-cols-2">
                 {ferramentas.map((ferramenta) => (
@@ -385,11 +383,6 @@ export default function IaParaCriarVideos() {
                 ))}
             </div>
 
-      <div className="mt-12">
-        <ComparativoFerramentas />
-      </div>
-      <ComoEscolher />
-      <ProTips />
             <FAQSection />
 
             
