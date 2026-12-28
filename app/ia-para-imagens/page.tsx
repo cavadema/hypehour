@@ -294,6 +294,11 @@ const ferramentas = [
         url: "https://image-describer.app",
         descricao: "Descreve imagens com IA em vários modos — descrição geral, OCR, texto alternativo e imagem para prompt — com saída em português e sem cadastro. A interface é em inglês e a imagem é processada em serviço de terceiros: não envie conteúdo sensível e confira o resultado.",
     },
+    {
+        nome: "Raphael AI",
+        url: "https://raphael.app/pt",
+        descricao: "Reúne vários modelos de imagem e vídeo, como Nano Banana, Seedream, GPT Image, Kling e Veo, numa interface só em português, com remoção de fundo, upscale e edição. Dá para usar grátis sem cadastro e o Pro custa US$ 20/mês ou US$ 144/ano.",
+    },
 ];
 
 export const metadata = {
