@@ -22,7 +22,6 @@ export default function ExpandableContent() {
                     <li className="flex gap-2"><span className="text-gray-900 font-bold">•</span><span><strong>Hackathons e workshops:</strong> Prefira eventos com componentes práticos onde você sai com algo construído — projetos nascidos em hackathons de IA geram portfólio real e conexões duradouras.</span></li>
                     <li className="flex gap-2"><span className="text-gray-900 font-bold">•</span><span><strong>Conteúdo online pós-evento:</strong> A maioria das conferências publica vídeos das palestras no YouTube — acompanhe os canais de NeurIPS, ICLR e Google DeepMind para acesso gratuito ao conteúdo de ponta.</span></li>
                 </ul>
-                <p>Confira abaixo os principais eventos, conferências e hackathons de IA listados na nossa curadoria — do nível iniciante ao pesquisador avançado.</p>
             </details>
         </div>
     );

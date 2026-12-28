@@ -2,12 +2,12 @@ import { ChevronDownIcon } from "@heroicons/react/24/solid";
 
 const faqs = [
     {
-        "q": "Quais são os maiores eventos de IA no Brasil em 2026?",
-        "a": "AI Summit São Paulo, CPBR (Campus Party Brasil), The Developer's Conference com trilha de IA, BrazilJS com conteúdo de IA e eventos regionais organizados por grupos de Machine Learning Brasil são os principais do calendário nacional."
+        "q": "Quais são os principais eventos de IA no Brasil em 2027?",
+        "a": "Já têm data: WITSA Global AI Summit (16 e 17 de fevereiro, Rio), GITEX AI Latam (16 e 17 de março, São Paulo), AI Executive Summit (13 de abril, São Paulo), AI Festival da StartSe (12 e 13 de maio, São Paulo), AI Cities Summit Latam (20 e 21 de maio, Rio), Web Summit Rio (14 a 17 de junho) e AI Brasil Experience (27 de outubro, São Paulo). A IA Conference Brasil também terá edição em 2027, ainda sem data."
     },
     {
         "q": "Quais eventos internacionais de IA são referência mundial?",
-        "a": "NeurIPS, ICML e ICLR são as conferências acadêmicas de maior prestígio. Para o lado prático e de negócios, o AI Summit Global (Londres/Nova York), Davos Tech Summit e VivaTech Paris movimentam a indústria."
+        "a": "NeurIPS, ICML e ICLR são as conferências acadêmicas de maior prestígio. Para negócios, a agenda de 2027 inclui HumanX e Ai4 em Las Vegas, The AI Summit em Londres, World Summit AI em Amsterdã e The AI Conference em São Francisco."
     },
     {
         "q": "Existem eventos de IA online e gratuitos para brasileiros?",
@@ -51,7 +51,7 @@ const faqs = [
     },
     {
         "q": "Qual é o maior evento de IA do Brasil hoje?",
-        "a": "A IA Conference Brasil se posiciona como o maior evento de inteligência artificial do Brasil, reunindo especialistas, cases reais e tendências do setor. O AI Summit Brasil é outro evento nacional de destaque, focado em transformar conhecimento em vantagem competitiva. Ambos acontecem anualmente e são referência no calendário brasileiro de IA para quem busca networking e atualização profissional."
+        "a": "Não há um ranking oficial, e mais de um evento se apresenta como o maior do país. A IA Conference Brasil e o AI Festival da StartSe, ambos em São Paulo, estão entre os mais conhecidos. Em tecnologia de forma geral, o Web Summit Rio também reúne muito conteúdo de IA."
     }
 ];
 
