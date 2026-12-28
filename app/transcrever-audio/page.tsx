@@ -83,6 +83,11 @@ const ferramentas = [
     url: "https://pepys.co/pt-br",
     descricao: "Transcreve gravações de entrevistas, reuniões e podcasts a partir de arquivo ou link, com marcações de tempo e exportação em texto e legendas (SRT/VTT). Aceita português, dá 60 minutos grátis no cadastro sem cartão e depois cobra pré-pago, de US$ 0,85 a US$ 1,25 por hora, sem assinatura. Não treina com o seu áudio e apaga a gravação original em cerca de 30 dias.",
 },
+{
+    nome: "VidFoil AI",
+    url: "https://vidfoil.app/",
+    descricao: "Extrai legendas embutidas na imagem do vídeo e converte vídeos ou links do YouTube em transcrição e notas estruturadas em Markdown para Notion e Obsidian, exportando SRT, VTT, ASS ou TXT. Dá 50 créditos sem cadastro para testar e pacotes a partir de US$ 4.",
+},
 ];
 
 export default function TranscreverAudio() {

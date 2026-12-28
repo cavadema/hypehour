@@ -334,6 +334,11 @@ const ferramentas = [
         url: "https://www.flux-3-ai.net/",
         descricao: "Interface independente, sem vínculo com a Black Forest Labs, para criar imagens e vídeos no navegador a partir de texto ou imagens de referência, com plano gratuito de créditos iniciais.",
     },
+    {
+        nome: "SceneMixer",
+        url: "https://scenemixer.com/",
+        descricao: "Transforma romance ou roteiro em curta, animação ou série vertical com IA, mantendo visual e voz dos personagens entre episódios e permitindo refazer só um plano, como um final alternativo. Conta nova ganha 50 créditos para começar e as assinaturas partem de US$ 7,99/mês.",
+    },
 ];
 
 export const metadata = {
