@@ -38,7 +38,7 @@ export default function PoliticaDePrivacidade() {
             </div>
 
             <div className="prose prose-blue max-w-none text-gray-700">
-                <p>Última atualização: {new Date().toLocaleDateString('pt-BR')}</p>
+                <p>Última atualização: 31/05/2026</p>
 
                 <p>
                     A sua privacidade é importante para nós. É política do Hypehour respeitar a sua privacidade em relação a qualquer informação sua que possamos coletar no site <Link href="/">Hypehour</Link>, e outros sites que possuímos e operamos.

@@ -38,7 +38,7 @@ export default function TermosDeServico() {
             </div>
 
             <div className="prose prose-blue max-w-none text-gray-700">
-                <p>Última atualização: {new Date().toLocaleDateString('pt-BR')}</p>
+                <p>Última atualização: 02/12/2025</p>
 
                 <h2 className="text-2xl font-semibold mt-8 mb-4 text-gray-900">1. Termos</h2>
                 <p>
