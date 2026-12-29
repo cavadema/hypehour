@@ -10,6 +10,7 @@
 .conteudo img { height: auto; max-width: 100%; border-radius: 0.75rem; }
 .conteudo code { background: #f3f4f6; border-radius: 0.25rem; padding: 0.1rem 0.35rem; font-size: 0.9em; }
 .conteudo h4 { color: #111827; font-weight: 600; margin-top: 1.5rem; }
+@media (min-width: 640px) { .conteudo h2 { font-size: 1.75rem; } }
 /* O cabeçalho do site é fixo: sem isto ele cobre o título ao clicar no sumário. */
 .conteudo :is(h2, h3, h4) { scroll-margin-top: 6rem; }
 .conteudo :global(.lexical-table-container) { overflow-x: auto; }

@@ -1,5 +1,7 @@
 import Link from "next/link";
 import lastmod from "@/data/lastmod.json";
+import { listarPosts } from "@/cms/posts";
+import CartaoPost from "./blog/CartaoPost";
 import {
   AcademicCapIcon,
   ArchiveBoxIcon,
@@ -163,7 +165,9 @@ const itemListJsonLd = {
   })),
 };
 
-export default function Home() {
+export default async function Home() {
+  const posts = (await listarPosts()).slice(0, 3);
+
   return (
     <div className="flex flex-col items-center w-full min-h-screen bg-[#f7f8fa] font-sans -mt-20">
       <script
@@ -221,6 +225,31 @@ export default function Home() {
           </a>
         </div>
       </section>
+
+      {/* Posts mais recentes do blog. Sem posts publicados, a seção não aparece. */}
+      {posts.length > 0 && (
+        <section className="w-full max-w-5xl mx-auto py-12 px-4">
+          <div className="flex items-center justify-between mb-6">
+            <h2 className="apify-section-title flex items-center gap-2">
+              <BookOpenIcon className="w-6 h-6 text-gray-700" />
+              Do nosso blog
+            </h2>
+            <Link href="/blog" className="hidden md:inline-flex text-black text-sm font-medium hover:underline">
+              Ver todos os posts
+            </Link>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {posts.map((post) => (
+              <CartaoPost key={post.id} post={post} nivel="h3" />
+            ))}
+          </div>
+          <div className="mt-4 md:hidden">
+            <Link href="/blog" className="text-black text-sm font-medium hover:underline">
+              Ver todos os posts
+            </Link>
+          </div>
+        </section>
+      )}
 
       {/* IA para Criar Planilhas */}
       <section className="w-full max-w-5xl mx-auto py-12 px-4">

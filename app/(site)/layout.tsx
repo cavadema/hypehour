@@ -294,6 +294,7 @@ export default function RootLayout({
                   <h3 className="font-semibold mb-2 text-sm text-zinc-900">Seções</h3>
                   <ul className="space-y-2 text-xs text-zinc-700">
                     <li><a href="/sobre-nos" className="hover:underline">Sobre Nós</a></li>
+                    <li><Link href="/blog" className="hover:underline">Blog</Link></li>
                     <li><Link href="/contato" className="hover:underline">Contato</Link></li>
                     <li><Link href="/termos" className="hover:underline">Termos de Serviço</Link></li>
                     <li><Link href="/privacidade" className="hover:underline">Política de Privacidade</Link></li>

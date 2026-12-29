@@ -36,7 +36,7 @@ export default async function Artigo({ post }: { post: Post }) {
   });
 
   return (
-    <div className="max-w-3xl mx-auto py-10 px-4">
+    <div className="max-w-[44rem] mx-auto py-10 px-4">
       <nav className="flex items-center gap-2 text-sm text-zinc-500 mb-6" aria-label="Breadcrumb">
         <Link href="/" className="hover:text-black transition-colors">Home</Link>
         <span>/</span>
@@ -50,8 +50,8 @@ export default async function Artigo({ post }: { post: Post }) {
           {nomeCategoria(post.categoria) && (
             <p className="text-sm font-medium text-gray-600 mb-2">{nomeCategoria(post.categoria)}</p>
           )}
-          <h1 className="text-3xl sm:text-4xl font-bold leading-tight mb-4">{post.titulo}</h1>
-          <p className="text-lg text-gray-600 mb-4">{post.resumo}</p>
+          <h1 className="text-3xl sm:text-[2.5rem] font-bold leading-tight sm:leading-[1.15] mb-4 text-balance">{post.titulo}</h1>
+          <p className="text-lg sm:text-xl sm:leading-8 text-gray-600 mb-4">{post.resumo}</p>
           <p className="text-sm text-gray-500">
             Por <span className="font-medium text-gray-900">{autor?.nome ?? "Equipe Hypehour"}</span>
             {publicado && (
@@ -77,7 +77,7 @@ export default async function Artigo({ post }: { post: Post }) {
               alt={capa.alt}
               width={capa.width}
               height={capa.height}
-              sizes="(min-width: 768px) 736px, 100vw"
+              sizes="(min-width: 768px) 672px, 100vw"
               preload
               className="w-full h-auto rounded-xl"
             />
@@ -111,7 +111,7 @@ export default async function Artigo({ post }: { post: Post }) {
 
         {!!post.faq?.length && (
           <section className="mt-12" aria-labelledby="perguntas-frequentes">
-            <h2 id="perguntas-frequentes" className="text-2xl font-bold mb-4 text-gray-900">Perguntas frequentes</h2>
+            <h2 id="perguntas-frequentes" className="text-2xl sm:text-[1.75rem] font-bold mb-4 text-gray-900">Perguntas frequentes</h2>
             <div className="bg-white rounded-xl border border-gray-200 px-5">
               {post.faq.map((f, i) => (
                 <details key={f.id ?? i} className="border-b border-gray-200 last:border-0 py-4" open={i === 0}>

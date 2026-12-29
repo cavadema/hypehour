@@ -26,6 +26,7 @@ export default function Header() {
             <li><Link href="/ia-para-fazer-ata-reuniao" className="hover:text-black transition-colors">Ata de Reunião</Link></li>
             <li><Link href="/ferramenta-de-deteccao-de-ia" className="hover:text-black transition-colors">Detecção de IA</Link></li>
             <li><Link href="/ia-para-pdf" className="hover:text-black transition-colors">PDF</Link></li>
+            <li><Link href="/blog" className="hover:text-black transition-colors">Blog</Link></li>
 
             {/* Dropdown Outras IAs */}
             <li className="relative group">
@@ -95,6 +96,7 @@ export default function Header() {
                 <li><Link href="/ia-para-fazer-ata-reuniao" className="block py-2" onClick={() => setOpen(false)}>Ata de Reunião</Link></li>
                 <li><Link href="/ferramenta-de-deteccao-de-ia" className="block py-2" onClick={() => setOpen(false)}>Detecção de IA</Link></li>
                 <li><Link href="/ia-para-pdf" className="block py-2" onClick={() => setOpen(false)}>PDF</Link></li>
+                <li><Link href="/blog" className="block py-2" onClick={() => setOpen(false)}>Blog</Link></li>
 
                 <li className="border-t border-zinc-100 pt-2 mt-2 font-semibold text-zinc-400 text-sm">Outras IAs</li>
                 <li><Link href="/inteligencia-artificial-para-advogados" className="block py-2 pl-4" onClick={() => setOpen(false)}>Advogados</Link></li>

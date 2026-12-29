@@ -189,6 +189,9 @@ export interface Post {
         id?: string | null;
       }[]
     | null;
+  /**
+   * Opcional. Prefira links no próprio texto; use a lista só em posts com muitas referências.
+   */
   fontes?:
     | {
         titulo: string;

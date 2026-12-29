@@ -8,7 +8,7 @@ export default function CartaoPost({ post, nivel: Titulo = "h2" }: { post: Post;
   return (
     <Link
       href={`/blog/${post.slug}`}
-      className="block bg-white rounded-xl shadow hover:shadow-lg transition border border-gray-100 overflow-hidden"
+      className="block h-full bg-white rounded-xl shadow hover:shadow-lg transition border border-gray-100 overflow-hidden"
     >
       {capa && (
         <Image
@@ -25,7 +25,7 @@ export default function CartaoPost({ post, nivel: Titulo = "h2" }: { post: Post;
           {[nomeCategoria(post.categoria), dataPorExtenso(post.publicadoEm)].filter(Boolean).join(" · ")}
         </p>
         <Titulo className="font-semibold text-lg mb-1">{post.titulo}</Titulo>
-        <p className="text-gray-500 text-sm">{post.resumo}</p>
+        <p className="text-gray-500 text-sm line-clamp-3">{post.resumo}</p>
       </div>
     </Link>
   );

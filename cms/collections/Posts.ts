@@ -11,6 +11,7 @@ const caminhoInterno = (v: unknown) =>
 /** Atualiza as páginas do blog e o sitemap. Fora do Next.js (ex.: scripts) não há cache a limpar. */
 function atualizarSite(slugs: (string | null | undefined)[]) {
   try {
+    revalidatePath("/"); // Cards do blog na página inicial.
     revalidatePath("/blog");
     // Os outros posts mostram este em "Leia também".
     revalidatePath("/blog/[slug]", "page");
@@ -60,8 +61,10 @@ export const Posts: CollectionConfig = {
       },
     ],
     beforeValidate: [
-      ({ data }) => {
-        if (data && !data.slug && data.titulo) data.slug = gerarSlug(data.titulo);
+      ({ data, originalDoc }) => {
+        // Mudar o título não muda o endereço de um post que já existe.
+        if (data && data.slug === undefined && originalDoc?.slug) data.slug = originalDoc.slug;
+        else if (data && !data.slug && data.titulo) data.slug = gerarSlug(data.titulo);
         else if (data?.slug) data.slug = gerarSlug(data.slug);
         return data;
       },
@@ -140,6 +143,7 @@ export const Posts: CollectionConfig = {
               name: "fontes",
               labels: { singular: "Fonte", plural: "Fontes" },
               type: "array",
+              admin: { description: "Opcional. Prefira links no próprio texto; use a lista só em posts com muitas referências." },
               fields: [
                 { name: "titulo", label: "Título", type: "text", required: true },
                 { name: "url", label: "Endereço", type: "text", required: true, validate: enderecoExterno },
