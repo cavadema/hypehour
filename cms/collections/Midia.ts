@@ -8,7 +8,8 @@ export const Midia: CollectionConfig = {
   admin: { group: "Blog" },
   access: { create: logado, read: () => true, update: logado, delete: logado },
   upload: {
-    staticDir: path.resolve(process.cwd(), ".cms/midia"),
+    // Com o Blob nada é gravado aqui, mas o Payload olha a pasta para não repetir nomes de arquivo.
+    staticDir: path.resolve(process.cwd(), process.env.BLOB_READ_WRITE_TOKEN ? ".cms/midia-nuvem" : ".cms/midia"),
     mimeTypes: ["image/png", "image/jpeg", "image/webp", "image/avif"],
     imageSizes: [
       { name: "card", width: 640, height: 360, position: "centre" },

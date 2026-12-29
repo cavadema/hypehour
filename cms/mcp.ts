@@ -4,6 +4,7 @@ import { APIError, type PayloadRequest } from "payload";
 // O plugin MCP ainda usa os tipos do zod 3.
 import { z } from "zod/v3";
 import { recursosEditor } from "./editor";
+import { LIMITE_IMAGEM } from "./limites";
 import { gerarSlug } from "./slug";
 
 type Ferramenta = NonNullable<NonNullable<Parameters<typeof mcpPlugin>[0]["mcp"]>["tools"]>[number];
@@ -68,7 +69,6 @@ const urlPainel = (req: PayloadRequest, id: number | string) =>
 
 // Só bancos de imagens gratuitos. A lista fechada também impede baixar algo de outro endereço.
 const BANCOS_DE_IMAGENS = ["images.unsplash.com", "images.pexels.com"];
-const LIMITE_IMAGEM = 15 * 1024 * 1024;
 
 async function baixarImagem(endereco: string) {
   const url = new URL(endereco);
@@ -79,9 +79,9 @@ async function baixarImagem(endereco: string) {
   const mimetype = r.headers.get("content-type")?.split(";")[0] ?? "";
   const ext = { "image/jpeg": "jpg", "image/png": "png", "image/webp": "webp" }[mimetype];
   if (!r.ok || !ext) throw new APIError("O endereço não devolveu uma imagem.", 400);
-  if (Number(r.headers.get("content-length")) > LIMITE_IMAGEM) throw new APIError("Imagem maior que 15 MB.", 400);
+  if (Number(r.headers.get("content-length")) > LIMITE_IMAGEM) throw new APIError("Imagem maior que 4 MB.", 400);
   const data = Buffer.from(await r.arrayBuffer());
-  if (data.length > LIMITE_IMAGEM) throw new APIError("Imagem maior que 15 MB.", 400);
+  if (data.length > LIMITE_IMAGEM) throw new APIError("Imagem maior que 4 MB.", 400);
   return { data, mimetype, ext, size: data.length };
 }
 

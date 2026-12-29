@@ -15,7 +15,7 @@ const eslintConfig = defineConfig([
     // Gerados pelo Payload:
     "app/(payload)/**",
     "payload-types.ts",
-    "cms/migrations/**",
+    "cms/migrations*/**",
   ]),
 ]);
 

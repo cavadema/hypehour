@@ -13,16 +13,21 @@
     "generate:types": "payload generate:types",
     "generate:importmap": "payload generate:importmap",
     "dev:cms": "payload migrate && next dev -p 3100",
-    "cms:nova-migracao": "payload migrate:create",
-    "cms:migrar": "payload migrate"
+    "vercel-build": "node scripts/cms-nuvem.mjs migrar && npm run build",
+    "cms:nova-migracao": "node scripts/cms-nova-migracao.mjs",
+    "cms:migrar": "payload migrate",
+    "cms:exportar": "payload run scripts/cms-exportar.ts",
+    "cms:nuvem": "node scripts/cms-nuvem.mjs"
   },
   "dependencies": {
     "@heroicons/react": "^2.2.0",
+    "@payloadcms/db-postgres": "^3.97.0",
     "@payloadcms/db-sqlite": "^3.97.0",
     "@payloadcms/next": "^3.97.0",
     "@payloadcms/plugin-mcp": "^3.97.0",
     "@payloadcms/plugin-seo": "^3.97.0",
     "@payloadcms/richtext-lexical": "^3.97.0",
+    "@payloadcms/storage-vercel-blob": "^3.97.0",
     "@payloadcms/translations": "^3.97.0",
     "@payloadcms/ui": "^3.97.0",
     "graphql": "^16.16.0",
@@ -45,5 +50,10 @@
     "tailwindcss": "^4.3.5",
     "typescript": "~6.0"
   },
-  "type": "module"
+  "type": "module",
+  "overrides": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "dompurify": "^3.5.2",
+    "happy-dom": "^21.0.4"
+  }
 }
