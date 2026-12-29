@@ -1,7 +1,7 @@
 import { readFileSync, writeFileSync, readdirSync, existsSync } from "fs";
 import { join } from "path";
 
-const APP_DIR = join(process.cwd(), "app");
+const APP_DIR = join(process.cwd(), "app/(site)");
 const SKIP = new Set(["ferramentas", "components", "contato", "sobre-nos", "termos", "privacidade", "planejamento"]);
 
 const categories = readdirSync(APP_DIR, { withFileTypes: true })

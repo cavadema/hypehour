@@ -12,6 +12,9 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Gerados pelo Payload:
+    "app/(payload)/**",
+    "payload-types.ts",
   ]),
 ]);
 

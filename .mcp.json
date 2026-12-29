@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "hypehour-cms": {
+      "type": "http",
+      "url": "http://localhost:3100/api/mcp",
+      "headersHelper": "node scripts/cms-mcp-headers.mjs"
+    }
+  }
+}

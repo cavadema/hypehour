@@ -1,10 +1,11 @@
 import { MetadataRoute } from "next";
 import fs from "fs";
 import path from "path";
+import { listarPosts } from "@/cms/posts";
 
 const BASE_URL = "https://www.hypehour.com.br";
 
-const EXCLUDED_DIRS = new Set(["components", "ferramentas", "api"]);
+const EXCLUDED_DIRS = new Set(["ferramentas", "blog"]);
 
 // Datas reais de última alteração (último commit que tocou a pasta da página),
 // geradas por scripts/generate-lastmod.mjs e commitadas em data/lastmod.json.
@@ -16,8 +17,8 @@ function lastModFor(route: string): string | undefined {
   return LASTMOD[route];
 }
 
-export default function sitemap(): MetadataRoute.Sitemap {
-  const appDir = path.join(process.cwd(), "app");
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  const appDir = path.join(process.cwd(), "app", "(site)");
 
   const categoryDirs = fs
     .readdirSync(appDir, { withFileTypes: true })
@@ -31,6 +32,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     .filter((d) => d.isDirectory())
     .filter((d) => fs.existsSync(path.join(toolsDir, d.name, "page.tsx")))
     .map((d) => d.name);
+
+  // O blog só entra no sitemap quando houver post publicado.
+  const posts = await listarPosts();
 
   return [
     {
@@ -48,6 +52,22 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...toolDirs.map((slug) => ({
       url: `${BASE_URL}/ferramentas/${slug}`,
       lastModified: lastModFor(`/ferramentas/${slug}`),
+      changeFrequency: "monthly" as const,
+      priority: 0.6,
+    })),
+    ...(posts.length
+      ? [
+          {
+            url: `${BASE_URL}/blog`,
+            lastModified: posts.map((p) => p.updatedAt).sort().at(-1),
+            changeFrequency: "weekly" as const,
+            priority: 0.8,
+          },
+        ]
+      : []),
+    ...posts.map((post) => ({
+      url: `${BASE_URL}/blog/${post.slug}`,
+      lastModified: post.updatedAt,
       changeFrequency: "monthly" as const,
       priority: 0.6,
     })),

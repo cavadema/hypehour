@@ -1,7 +1,7 @@
 import { readFileSync, writeFileSync } from "fs";
 import { join } from "path";
 
-const TOOLS_DIR = join(process.cwd(), "app/ferramentas");
+const TOOLS_DIR = join(process.cwd(), "app/(site)/ferramentas");
 
 // Real ratings from G2, Capterra, Trustpilot, Product Hunt
 const REAL_RATINGS = {

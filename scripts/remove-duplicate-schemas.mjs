@@ -1,7 +1,7 @@
 import { readFileSync, writeFileSync, readdirSync } from "fs";
 import { join } from "path";
 
-const TOOLS_DIR = join(process.cwd(), "app/ferramentas");
+const TOOLS_DIR = join(process.cwd(), "app/(site)/ferramentas");
 
 // Matches the Organization + WebSite blocks that duplicate what's in layout.tsx
 const DUPLICATE_SCHEMA_BLOCK = /\s*\{\s*"@type":\s*"Organization",\s*"@id":\s*"https:\/\/www\.hypehour\.com\.br\/#organization",\s*"name":\s*"Hypehour",\s*"url":\s*"https:\/\/www\.hypehour\.com\.br",\s*\},\s*\{\s*"@type":\s*"WebSite",\s*"@id":\s*"https:\/\/www\.hypehour\.com\.br\/#website",\s*"name":\s*"Hypehour",\s*"url":\s*"https:\/\/www\.hypehour\.com\.br",\s*"publisher":\s*\{\s*"@id":\s*"https:\/\/www\.hypehour\.com\.br\/#organization"\s*\},\s*\},/g;

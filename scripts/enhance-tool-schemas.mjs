@@ -3,7 +3,7 @@ import path from "path";
 import { fileURLToPath } from "url";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const ferramentasDir = path.join(__dirname, "../app/ferramentas");
+const ferramentasDir = path.join(__dirname, "../app/(site)/ferramentas");
 const BASE_URL = "https://www.hypehour.com.br";
 
 const SKIP = new Set(["cursor"]); // already fully done

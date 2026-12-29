@@ -11,7 +11,10 @@ import fs from "node:fs";
 import path from "node:path";
 
 const root = process.cwd();
-const appDir = path.join(root, "app");
+// As páginas ficam no grupo de rotas (site); antes de 29/12/2026 ficavam direto em app/.
+const SITE = "app/(site)";
+const appDir = path.join(root, SITE);
+const oldPath = (rel) => rel.replace(`${SITE}/`, "app/");
 const outFile = path.join(root, "data", "lastmod.json");
 const gitRaw = (...args) => execFileSync("git", args, { cwd: root, encoding: "utf8" });
 const git = (...args) => gitRaw(...args).trim();
@@ -29,29 +32,32 @@ try {
 // Data local (formato YYYY-MM-DD), a mesma base usada pelo git em %cs.
 const today = new Date().toLocaleDateString("sv-SE");
 const dirty = gitRaw("status", "--porcelain", "--untracked-files=all", "--", "app")
-  .split("\n").filter(Boolean).map((l) => l.slice(3).replace(/^"|"$/g, ""));
+  .split("\n").filter(Boolean)
+  // Arquivo só movido de pasta ("R  antigo -> novo") não conta como alteração.
+  .filter((l) => !l.startsWith("R  "))
+  .map((l) => l.slice(3).split(" -> ").pop().replace(/^"|"$/g, ""));
 const isDirty = (p) => dirty.some((d) => d === p || d.startsWith(p.endsWith("/") ? p : p + "/"));
 
 function dateFor(rel) {
   if (isDirty(rel)) return today;
-  const d = git("log", "-1", "--format=%cs", "--", rel);
+  const d = git("log", "-1", "-M100%", "--diff-filter=AMDT", "--format=%cs", "--", rel, oldPath(rel));
   return d || today;
 }
 
 function creationDateFor(relPage) {
-  const d = git("log", "--diff-filter=A", "--format=%cs", "--", relPage).split("\n").filter(Boolean);
+  const d = git("log", "--diff-filter=A", "--format=%cs", "--", relPage, oldPath(relPage)).split("\n").filter(Boolean);
   return d.length ? d[d.length - 1] : today;
 }
 
-const EXCLUDED = new Set(["components", "ferramentas", "api"]);
+const EXCLUDED = new Set(["ferramentas", "blog"]);
 const dirsWithPage = (base) =>
   fs.readdirSync(base, { withFileTypes: true })
     .filter((e) => e.isDirectory() && fs.existsSync(path.join(base, e.name, "page.tsx")))
     .map((e) => e.name);
 
-const out = { "/": dateFor("app/page.tsx") };
-for (const s of dirsWithPage(appDir).filter((s) => !EXCLUDED.has(s))) out[`/${s}`] = dateFor(`app/${s}/`);
-for (const s of dirsWithPage(path.join(appDir, "ferramentas"))) out[`/ferramentas/${s}`] = creationDateFor(`app/ferramentas/${s}/page.tsx`);
+const out = { "/": dateFor(`${SITE}/page.tsx`) };
+for (const s of dirsWithPage(appDir).filter((s) => !EXCLUDED.has(s))) out[`/${s}`] = dateFor(`${SITE}/${s}/`);
+for (const s of dirsWithPage(path.join(appDir, "ferramentas"))) out[`/ferramentas/${s}`] = creationDateFor(`${SITE}/ferramentas/${s}/page.tsx`);
 
 const sorted = Object.fromEntries(Object.entries(out).sort(([a], [b]) => a.localeCompare(b)));
 fs.mkdirSync(path.dirname(outFile), { recursive: true });
