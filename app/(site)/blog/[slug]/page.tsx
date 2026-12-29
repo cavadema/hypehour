@@ -1,14 +1,20 @@
 import type { Metadata } from "next";
-import Image from "next/image";
-import Link from "next/link";
 import { notFound } from "next/navigation";
-import { RichText } from "@payloadcms/richtext-lexical/react";
-import { buscarPost, dataPorExtenso, imagem, listarPosts, nomeCategoria, SITE_URL } from "@/cms/posts";
-import estilos from "./post.module.css";
+import {
+  absoluta,
+  buscarPost,
+  dadosAutor,
+  datas,
+  imagemSocial,
+  listarPosts,
+  nomeCategoria,
+  textosSeo,
+  urlPost,
+} from "@/cms/posts";
+import Artigo from "../Artigo";
+import { schemaPost } from "./schema";
 
 type Props = { params: Promise<{ slug: string }> };
-
-const absoluta = (url: string) => new URL(url, SITE_URL).toString();
 
 export async function generateStaticParams() {
   return (await listarPosts()).map(({ slug }) => ({ slug: slug! }));
@@ -17,27 +23,29 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const post = await buscarPost((await params).slug);
   if (!post) return {};
-  const title = post.meta?.title || post.titulo;
-  const description = post.meta?.description || post.resumo;
-  const url = `${SITE_URL}/blog/${post.slug}`;
-  const capa = imagem(post.meta?.image || post.capa, "capa");
-  const images = [{ url: capa ? absoluta(capa.url) : `${SITE_URL}/logo.png` }];
+  const { title, description, ogTitle, ogDescription } = textosSeo(post);
+  const { publicado, atualizado } = datas(post);
+  const social = imagemSocial(post);
+  const images = [{ ...social, url: absoluta(social.url) }];
+  const autor = dadosAutor(post.autor);
   return {
-    title,
+    title: { absolute: title },
     description,
-    alternates: { canonical: url },
+    authors: autor ? [{ name: autor.nome, url: autor.perfil || undefined }] : [{ name: "Hypehour" }],
+    alternates: { canonical: urlPost(post) },
     openGraph: {
-      title,
-      description,
-      url,
+      title: ogTitle,
+      description: ogDescription,
+      url: urlPost(post),
       siteName: "Hypehour",
       images,
       locale: "pt_BR",
       type: "article",
-      publishedTime: post.publicadoEm || undefined,
-      modifiedTime: post.updatedAt,
+      publishedTime: publicado,
+      modifiedTime: atualizado,
+      section: nomeCategoria(post.categoria),
     },
-    twitter: { card: "summary_large_image", title, description, images, creator: "@hypehourbr" },
+    twitter: { card: "summary_large_image", title: ogTitle, description: ogDescription, images, creator: "@hypehourbr" },
   };
 }
 
@@ -45,63 +53,14 @@ export default async function PaginaPost({ params }: Props) {
   const post = await buscarPost((await params).slug);
   if (!post) notFound();
 
-  const url = `${SITE_URL}/blog/${post.slug}`;
-  const capa = imagem(post.capa, "capa");
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BlogPosting",
-        headline: post.titulo,
-        description: post.resumo,
-        url,
-        mainEntityOfPage: url,
-        inLanguage: "pt-BR",
-        datePublished: post.publicadoEm,
-        dateModified: post.updatedAt,
-        ...(capa && { image: absoluta(capa.url) }),
-        author: { "@type": "Organization", name: "Hypehour", url: SITE_URL },
-        publisher: { "@type": "Organization", name: "Hypehour", url: SITE_URL },
-      },
-      {
-        "@type": "BreadcrumbList",
-        itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
-          { "@type": "ListItem", position: 2, name: "Blog", item: `${SITE_URL}/blog` },
-          { "@type": "ListItem", position: 3, name: post.titulo, item: url },
-        ],
-      },
-    ],
-  };
-
   return (
-    <article className="max-w-3xl mx-auto py-10 px-4">
+    <>
       <script
         type="application/ld+json"
         // O "<" é escapado porque o texto vem do CMS e não pode fechar a tag script.
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaPost(post)).replace(/</g, "\\u003c") }}
       />
-      <nav className="flex items-center gap-2 text-sm text-zinc-500 mb-6" aria-label="Breadcrumb">
-        <Link href="/" className="hover:text-black transition-colors">Home</Link>
-        <span>/</span>
-        <Link href="/blog" className="hover:text-black transition-colors">Blog</Link>
-      </nav>
-      <p className="text-sm text-gray-500 mb-2">
-        {[nomeCategoria(post.categoria), dataPorExtenso(post.publicadoEm)].filter(Boolean).join(" · ")}
-      </p>
-      <h1 className="text-3xl sm:text-4xl font-bold mb-4">{post.titulo}</h1>
-      <p className="text-lg text-gray-600 mb-8">{post.resumo}</p>
-      {capa && (
-        <Image
-          src={capa.url}
-          alt={capa.alt}
-          width={capa.width}
-          height={capa.height}
-          preload
-          className="w-full h-auto rounded-xl mb-8"
-        />
-      )}
-      <RichText data={post.conteudo} className={estilos.conteudo} />
-    </article>
+      <Artigo post={post} />
+    </>
   );
 }

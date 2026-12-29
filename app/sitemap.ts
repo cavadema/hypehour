@@ -1,7 +1,7 @@
 import { MetadataRoute } from "next";
 import fs from "fs";
 import path from "path";
-import { listarPosts } from "@/cms/posts";
+import { datas, listarPosts } from "@/cms/posts";
 
 const BASE_URL = "https://www.hypehour.com.br";
 
@@ -59,7 +59,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       ? [
           {
             url: `${BASE_URL}/blog`,
-            lastModified: posts.map((p) => p.updatedAt).sort().at(-1),
+            lastModified: posts.map((p) => datas(p).atualizado ?? "").sort().at(-1),
             changeFrequency: "weekly" as const,
             priority: 0.8,
           },
@@ -67,7 +67,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       : []),
     ...posts.map((post) => ({
       url: `${BASE_URL}/blog/${post.slug}`,
-      lastModified: post.updatedAt,
+      lastModified: datas(post).atualizado,
       changeFrequency: "monthly" as const,
       priority: 0.6,
     })),

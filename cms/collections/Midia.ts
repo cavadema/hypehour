@@ -13,6 +13,11 @@ export const Midia: CollectionConfig = {
     imageSizes: [
       { name: "card", width: 640, height: 360, position: "centre" },
       { name: "capa", width: 1200, height: 675, position: "centre" },
+      // Compartilhamento em redes sociais.
+      { name: "og", width: 1200, height: 630, position: "centre" },
+      // Proporções extras que o Google recomenda para artigos.
+      { name: "retrato43", width: 1200, height: 900, position: "centre" },
+      { name: "quadrada", width: 1200, height: 1200, position: "centre" },
     ],
     adminThumbnail: "card",
   },

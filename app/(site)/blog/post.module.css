@@ -9,3 +9,10 @@
 .conteudo blockquote { border-left: 4px solid #e5e7eb; padding-left: 1rem; color: #4b5563; }
 .conteudo img { height: auto; max-width: 100%; border-radius: 0.75rem; }
 .conteudo code { background: #f3f4f6; border-radius: 0.25rem; padding: 0.1rem 0.35rem; font-size: 0.9em; }
+.conteudo h4 { color: #111827; font-weight: 600; margin-top: 1.5rem; }
+/* O cabeçalho do site é fixo: sem isto ele cobre o título ao clicar no sumário. */
+.conteudo :is(h2, h3, h4) { scroll-margin-top: 6rem; }
+.conteudo :global(.lexical-table-container) { overflow-x: auto; }
+.conteudo table { width: 100%; min-width: 32rem; background: #fff; font-size: 1rem; line-height: 1.5; }
+.conteudo :is(th, td) { border-color: #e5e7eb !important; padding: 0.75rem !important; text-align: left; vertical-align: top; }
+.conteudo th { background: #f3f4f6; color: #111827; font-weight: 600; }

@@ -70,6 +70,7 @@ export interface Config {
   collections: {
     posts: Post;
     categorias: Categoria;
+    autores: Autore;
     midia: Midia;
     users: User;
     'payload-mcp-api-keys': PayloadMcpApiKey;
@@ -82,6 +83,7 @@ export interface Config {
   collectionsSelect: {
     posts: PostsSelect<false> | PostsSelect<true>;
     categorias: CategoriasSelect<false> | CategoriasSelect<true>;
+    autores: AutoresSelect<false> | AutoresSelect<true>;
     midia: MidiaSelect<false> | MidiaSelect<true>;
     users: UsersSelect<false> | UsersSelect<true>;
     'payload-mcp-api-keys': PayloadMcpApiKeysSelect<false> | PayloadMcpApiKeysSelect<true>;
@@ -148,12 +150,23 @@ export interface PayloadMcpApiKeyAuthOperations {
  */
 export interface Post {
   id: number;
+  /**
+   * É o H1 da página. O título para o Google fica na aba SEO.
+   */
   titulo: string;
   /**
    * Aparece na lista do blog e no início do post.
    */
   resumo: string;
+  /**
+   * Responda à pergunta principal do post em 40 a 60 palavras. Ajuda a aparecer nos trechos em destaque.
+   */
+  respostaRapida?: string | null;
+  /**
+   * Horizontal, com pelo menos 1200 px de largura.
+   */
   capa?: (number | null) | Midia;
+  legendaCapa?: string | null;
   conteudo: {
     root: {
       type: string;
@@ -169,15 +182,37 @@ export interface Post {
     };
     [k: string]: unknown;
   };
+  faq?:
+    | {
+        pergunta: string;
+        resposta: string;
+        id?: string | null;
+      }[]
+    | null;
+  fontes?:
+    | {
+        titulo: string;
+        url: string;
+        id?: string | null;
+      }[]
+    | null;
   /**
-   * Vazio = gerado pelo título. Evite mudar depois de publicar.
+   * Links internos para as categorias e ferramentas do site.
    */
-  slug?: string | null;
-  categoria?: (number | null) | Categoria;
+  paginasRelacionadas?:
+    | {
+        titulo: string;
+        /**
+         * Ex.: /ia-para-planilhas
+         */
+        caminho: string;
+        id?: string | null;
+      }[]
+    | null;
   /**
-   * Preenchido ao publicar.
+   * Vazio = os mais recentes da mesma categoria.
    */
-  publicadoEm?: string | null;
+  postsRelacionados?: (number | Post)[] | null;
   meta?: {
     title?: string | null;
     description?: string | null;
@@ -185,7 +220,23 @@ export interface Post {
      * Maximum upload file size: 12MB. Recommended file size for images is <500KB.
      */
     image?: (number | null) | Midia;
+    ogTitulo?: string | null;
+    ogDescricao?: string | null;
   };
+  /**
+   * Vazio = gerado pelo título. Evite mudar depois de publicar.
+   */
+  slug?: string | null;
+  autor?: (number | null) | Autore;
+  categoria?: (number | null) | Categoria;
+  /**
+   * Preenchido ao publicar.
+   */
+  publicadoEm?: string | null;
+  /**
+   * Mude só quando revisar o conteúdo de verdade. É a data que o Google recebe.
+   */
+  atualizadoEm?: string | null;
   updatedAt: string;
   createdAt: string;
   _status?: ('draft' | 'published') | null;
@@ -228,7 +279,56 @@ export interface Midia {
       filesize?: number | null;
       filename?: string | null;
     };
+    og?: {
+      url?: string | null;
+      width?: number | null;
+      height?: number | null;
+      mimeType?: string | null;
+      filesize?: number | null;
+      filename?: string | null;
+    };
+    retrato43?: {
+      url?: string | null;
+      width?: number | null;
+      height?: number | null;
+      mimeType?: string | null;
+      filesize?: number | null;
+      filename?: string | null;
+    };
+    quadrada?: {
+      url?: string | null;
+      width?: number | null;
+      height?: number | null;
+      mimeType?: string | null;
+      filesize?: number | null;
+      filename?: string | null;
+    };
   };
+}
+/**
+ * Quem assina os posts. Use pessoas reais.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "autores".
+ */
+export interface Autore {
+  id: number;
+  nome: string;
+  /**
+   * Ex.: Fundador do Hypehour
+   */
+  cargo?: string | null;
+  /**
+   * Experiência com o assunto, em uma ou duas frases.
+   */
+  bio?: string | null;
+  foto?: (number | null) | Midia;
+  /**
+   * Ex.: LinkedIn. Começa com https://
+   */
+  perfil?: string | null;
+  updatedAt: string;
+  createdAt: string;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -301,7 +401,7 @@ export interface PayloadMcpApiKey {
   };
   'payload-mcp-tool'?: {
     /**
-     * Cria um post do blog como RASCUNHO, com o conteúdo em Markdown. Nunca publica.
+     * Cria um post do blog como RASCUNHO, com o conteúdo em Markdown (aceita tabelas). Nunca publica. Não invente testes, preços ou números: o que não foi verificado deve ficar marcado como [CONFERIR].
      */
     criarRascunho?: boolean | null;
     /**
@@ -348,6 +448,10 @@ export interface PayloadLockedDocument {
     | ({
         relationTo: 'categorias';
         value: number | Categoria;
+      } | null)
+    | ({
+        relationTo: 'autores';
+        value: number | Autore;
       } | null)
     | ({
         relationTo: 'midia';
@@ -420,18 +524,46 @@ export interface PayloadMigration {
 export interface PostsSelect<T extends boolean = true> {
   titulo?: T;
   resumo?: T;
+  respostaRapida?: T;
   capa?: T;
+  legendaCapa?: T;
   conteudo?: T;
-  slug?: T;
-  categoria?: T;
-  publicadoEm?: T;
+  faq?:
+    | T
+    | {
+        pergunta?: T;
+        resposta?: T;
+        id?: T;
+      };
+  fontes?:
+    | T
+    | {
+        titulo?: T;
+        url?: T;
+        id?: T;
+      };
+  paginasRelacionadas?:
+    | T
+    | {
+        titulo?: T;
+        caminho?: T;
+        id?: T;
+      };
+  postsRelacionados?: T;
   meta?:
     | T
     | {
         title?: T;
         description?: T;
         image?: T;
+        ogTitulo?: T;
+        ogDescricao?: T;
       };
+  slug?: T;
+  autor?: T;
+  categoria?: T;
+  publicadoEm?: T;
+  atualizadoEm?: T;
   updatedAt?: T;
   createdAt?: T;
   _status?: T;
@@ -442,6 +574,19 @@ export interface PostsSelect<T extends boolean = true> {
  */
 export interface CategoriasSelect<T extends boolean = true> {
   nome?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "autores_select".
+ */
+export interface AutoresSelect<T extends boolean = true> {
+  nome?: T;
+  cargo?: T;
+  bio?: T;
+  foto?: T;
+  perfil?: T;
   updatedAt?: T;
   createdAt?: T;
 }
@@ -476,6 +621,36 @@ export interface MidiaSelect<T extends boolean = true> {
               filename?: T;
             };
         capa?:
+          | T
+          | {
+              url?: T;
+              width?: T;
+              height?: T;
+              mimeType?: T;
+              filesize?: T;
+              filename?: T;
+            };
+        og?:
+          | T
+          | {
+              url?: T;
+              width?: T;
+              height?: T;
+              mimeType?: T;
+              filesize?: T;
+              filename?: T;
+            };
+        retrato43?:
+          | T
+          | {
+              url?: T;
+              width?: T;
+              height?: T;
+              mimeType?: T;
+              filesize?: T;
+              filename?: T;
+            };
+        quadrada?:
           | T
           | {
               url?: T;

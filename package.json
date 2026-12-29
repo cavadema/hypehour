@@ -12,7 +12,9 @@
     "payload": "payload",
     "generate:types": "payload generate:types",
     "generate:importmap": "payload generate:importmap",
-    "dev:cms": "next dev -p 3100"
+    "dev:cms": "payload migrate && next dev -p 3100",
+    "cms:nova-migracao": "payload migrate:create",
+    "cms:migrar": "payload migrate"
   },
   "dependencies": {
     "@heroicons/react": "^2.2.0",
