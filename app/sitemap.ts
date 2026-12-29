@@ -3,6 +3,10 @@ import fs from "fs";
 import path from "path";
 import { datas, listarPosts } from "@/cms/posts";
 
+// Publicar um post avisa o sitemap (cms/collections/Posts.ts), mas na Vercel o aviso
+// não teve efeito. Com o prazo, ele se atualiza sozinho em até uma hora.
+export const revalidate = 3600;
+
 const BASE_URL = "https://www.hypehour.com.br";
 
 const EXCLUDED_DIRS = new Set(["ferramentas", "blog"]);
