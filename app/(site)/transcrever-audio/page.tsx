@@ -88,6 +88,11 @@ const ferramentas = [
     url: "https://vidfoil.app/",
     descricao: "Extrai legendas embutidas na imagem do vídeo e converte vídeos ou links do YouTube em transcrição e notas estruturadas em Markdown para Notion e Obsidian, exportando SRT, VTT, ASS ou TXT. Dá 50 créditos sem cadastro para testar e pacotes a partir de US$ 4.",
 },
+{
+    nome: "WhisperAI",
+    url: "https://whisperai.com/pt/transcrever-audio-em-texto",
+    descricao: "Transcreve áudio em português identificando quem fala, com exportação em Word, PDF e legendas (SRT/VTT) e arquivos de até 5 GB. O plano gratuito dá 5 minutos por mês sem cartão e o Premium custa US$ 14,99/mês por 120 minutos.",
+},
 ];
 
 export default function TranscreverAudio() {
