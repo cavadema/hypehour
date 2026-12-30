@@ -55,7 +55,7 @@ const ferramentas = [
   {
       nome: "ImageSVG",
       url: "https://imagesvg.com/pt-BR/developers",
-      descricao: "Converte imagens PNG, JPEG ou WebP em SVG editável (logos, ícones e ilustrações planas) dentro do ChatGPT, por conexão personalizada. Exige conta ImageSVG, e o plano gratuito permite até 3 imagens por dia e 15 por mês.",
+      descricao: "Converte imagens PNG, JPEG ou WebP em SVG editável (logos, ícones e ilustrações planas) dentro do ChatGPT, por conexão personalizada. É necessário conectar uma conta ImageSVG; usuários cadastrados têm uma cota gratuita de conversões — consulte os limites atuais em imagesvg.com/pt-BR/pricing.",
   },
   {
     nome: "Design Arena",
@@ -106,6 +106,11 @@ const ferramentas = [
     nome: "Figroot (plugin)",
     url: "https://www.figma.com/pt-br/comunidade/plugin/1486825259782611959/figroot-free-figma-to-code-react-tailwind-css-html-css-plugin",
     descricao: "Plugin Figma que converte layouts em código React/Tailwind/HTML/CSS usando IA."
+  },
+  {
+    nome: "Grid Maker",
+    url: "https://gridmakering.com/",
+    descricao: "Coloca uma grade personalizável sobre uma foto de referência para desenhar com proporção, ajustando linhas, colunas, cor e opacidade. Grátis e sem cadastro, processa a imagem localmente no navegador e exporta em PNG ou JPG."
   },
 ];
 
