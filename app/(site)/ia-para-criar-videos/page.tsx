@@ -335,6 +335,11 @@ const ferramentas = [
         url: "https://scenemixer.com/",
         descricao: "Transforma romance ou roteiro em curta, animação ou série vertical com IA, mantendo visual e voz dos personagens entre episódios e permitindo refazer só um plano, como um final alternativo. Conta nova ganha 50 créditos para começar e as assinaturas partem de US$ 7,99/mês.",
     },
+    {
+        nome: "CreamClip",
+        url: "https://creamclip.com/pt/",
+        descricao: "Transforma roteiro ou capítulo em curta ou série com elenco consistente entre episódios. Conta nova ganha 50 créditos, com pacotes a partir de US$ 1,99 e assinaturas a partir de US$ 9,99/mês. ⚠️ 18+: posicionamento adulto (\"uncensored\", histórias R-rated), com verificação de idade.",
+    },
 ];
 
 export const metadata = {
