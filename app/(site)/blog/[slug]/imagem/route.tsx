@@ -4,6 +4,7 @@ import { buscarPost, listarPosts, nomeCategoria } from "@/cms/posts";
 
 // Imagem de compartilhamento usada quando o post não tem capa.
 export const dynamic = "force-static";
+export const revalidate = 3600;
 
 export async function generateStaticParams() {
   return (await listarPosts()).map(({ slug }) => ({ slug: slug! }));

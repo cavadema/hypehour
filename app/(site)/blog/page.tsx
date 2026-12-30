@@ -3,6 +3,9 @@ import Link from "next/link";
 import { listarPosts, SITE_URL } from "@/cms/posts";
 import CartaoPost from "./CartaoPost";
 
+// Os posts programados aparecem quando a página se refaz.
+export const revalidate = 3600;
+
 const titulo = "Blog de Inteligência Artificial";
 const descricao = "Testes, comparações e guias práticos de ferramentas de inteligência artificial, em português.";
 const imagens = [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Hypehour" }];

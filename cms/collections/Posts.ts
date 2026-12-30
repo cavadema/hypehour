@@ -188,7 +188,11 @@ export const Posts: CollectionConfig = {
       name: "publicadoEm",
       label: "Publicado em",
       type: "date",
-      admin: { position: "sidebar", description: "Preenchido ao publicar." },
+      admin: {
+        position: "sidebar",
+        description: "Vazio = agora. Com data futura, o post aparece no site em até 1 hora depois do horário.",
+        date: { pickerAppearance: "dayAndTime", displayFormat: "dd/MM/yyyy HH:mm" },
+      },
     },
     {
       name: "atualizadoEm",

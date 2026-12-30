@@ -14,6 +14,9 @@ import {
 import Artigo from "../Artigo";
 import { schemaPost } from "./schema";
 
+// Os posts programados aparecem quando a página se refaz.
+export const revalidate = 3600;
+
 type Props = { params: Promise<{ slug: string }> };
 
 export async function generateStaticParams() {

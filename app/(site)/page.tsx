@@ -31,6 +31,9 @@ import {
   WrenchScrewdriverIcon
 } from "@heroicons/react/24/solid";
 
+// Os posts programados aparecem quando a página se refaz.
+export const revalidate = 3600;
+
 const faqJsonLd = {
   "@context": "https://schema.org",
   "@type": "FAQPage",

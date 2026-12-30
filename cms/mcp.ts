@@ -25,6 +25,7 @@ const camposOpcionais = {
   fontes: z.array(z.object({ titulo: z.string().min(3), url: z.string().url() })).max(15).optional().describe("Opcional: prefira links no texto. Só páginas realmente consultadas. [] apaga a lista"),
   paginasRelacionadas: z.array(z.object({ titulo: z.string().min(3), caminho: z.string().regex(/^\/[a-z0-9/-]+$/) })).max(8).optional().describe("Páginas existentes do Hypehour, ex.: /ia-para-planilhas"),
   slug: z.string().regex(/^[a-z0-9-]{3,80}$/).optional().describe("Endereço curto do post. Não mude em post já publicado"),
+  publicarEm: z.string().datetime({ offset: true }).optional().describe("Data programada, ex.: 2027-01-02T08:00:00-03:00. Só vale depois que uma pessoa publicar pelo painel"),
   categoriaId: z.number().int().optional().describe("Número da categoria, obtido com findCategorias"),
   capa: z
     .object({
@@ -44,6 +45,7 @@ type Opcionais = {
   fontes?: { titulo: string; url: string }[];
   paginasRelacionadas?: { titulo: string; caminho: string }[];
   slug?: string;
+  publicarEm?: string;
   categoriaId?: number;
   capa?: { url: string; alt: string; credito: string };
   metaTitulo?: string;
@@ -54,6 +56,7 @@ function dadosOpcionais({ metaTitulo, metaDescricao, ...a }: Opcionais) {
   return {
     ...(a.respostaRapida && { respostaRapida: a.respostaRapida }),
     ...(a.slug && { slug: a.slug }),
+    ...(a.publicarEm && { publicadoEm: new Date(a.publicarEm).toISOString() }),
     ...(a.categoriaId && { categoria: a.categoriaId }),
     ...(a.faq && { faq: a.faq }),
     ...(a.fontes && { fontes: a.fontes }),
