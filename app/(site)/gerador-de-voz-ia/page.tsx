@@ -62,6 +62,11 @@ const ferramentas = [
 
   { nome: "Lovevoice", url: "https://lovevoice.ai/", descricao: "Gerador de voz a partir de texto ou documentos (PDF, TXT, DOC), com centenas de vozes em dezenas de idiomas, ajuste de velocidade e tom e download em MP3. Freemium com pacotes avulsos em dólar; confira o preço no checkout." },
   { nome: "VoiceTestLab", url: "https://voicetestlab.com/", descricao: "Testes gratuitos de voz e canto no navegador — extensão vocal, tipo de voz, afinação e ouvido — processados localmente, sem cadastro. Em inglês; as funções de IA usam créditos pagos, então avalie antes de comprar." },
+  {
+    nome: "Alari",
+    url: "https://alari.app/pt",
+    descricao: "App de manifestação com IA: escreva sua meta ou desejo e receba uma história em primeira pessoa, escrita e narrada por IA, com afirmações e um desafio de 21 dias para manter o foco. Exemplos grátis sem conta; a personalização é por assinatura.",
+  },
 ];
 
 export default function GeradorDeVozIA() {
