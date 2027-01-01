@@ -40,6 +40,11 @@ const ferramentas = [
     url: "https://donezoinbox.com/pt-br/",
     descricao: "Cliente de e-mail para Gmail, Google Workspace e Outlook, com atalhos de teclado e IA opcional para triagem e rascunhos — o envio sempre espera sua aprovação. Uma caixa é grátis; o Pro custa US$ 49/ano e inclui caixas próprias para agentes via MCP/API. Atenção: pede permissões amplas do Google, incluindo ler, organizar e enviar e-mails e ver e alterar sua agenda.",
   },
+  {
+    nome: "CoContext",
+    url: "https://cocontext.app/pt-br/",
+    descricao: "Memória compartilhada entre chats de IA via MCP: salve o contexto importante numa conversa e continue em outra, como do ChatGPT para o Claude, ou divida a pesquisa com outra pessoa, cada uma no seu chat. Gratuito, com login pelo Google.",
+  },
 ];
 
 export default function PlanejamentoPage() {
